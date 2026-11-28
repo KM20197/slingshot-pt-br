@@ -70,7 +70,31 @@ test('L1b preserves Ada card and loader; generated card differs only by approved
   }
   assert.equal(restored,adaCard(translated));
   const loader=html=>html.match(/<script id="ada-loader">[\s\S]*?<\/script>/)[0];
-  assert.equal(loader(patched),loader(translated));assert.equal(loader(generated),loader(translated));
+  function loaderScript(html){return html.match(/<script id="ada-loader">([\s\S]*?)<\/script>/)[1];}
+  function loaderTables(html){
+    const script=loaderScript(html),found={};
+    walk.ancestor(acorn.parse(script,{ecmaVersion:'latest'}),{VariableDeclarator(node,ancestors){
+      if(!['PATHWAY_TABLE','NEUTRAL_RELABELS'].includes(node.id?.name))return;
+      if(!ancestors.some(ancestor=>/Function/.test(ancestor.type)))return;
+      found[node.id.name]={value:vm.runInNewContext('('+script.slice(node.init.start,node.init.end)+')'),start:node.start,end:node.end};
+    }});
+    assert.ok(found.PATHWAY_TABLE&&found.NEUTRAL_RELABELS);
+    return {script,found};
+  }
+  function withoutTables({script,found}){
+    const ranges=[found.PATHWAY_TABLE,found.NEUTRAL_RELABELS].sort((a,b)=>a.start-b.start);
+    let result='',position=0;
+    for(const range of ranges){result+=script.slice(position,range.start)+'<TABELA>';position=range.end;}
+    return result+script.slice(position);
+  }
+  const relabelCatalogue=JSON.parse(fs.readFileSync('locales/pathway-relabels.pt-BR.json','utf8'));
+  const translatedLoader=loaderTables(translated),generatedLoader=loaderTables(generated);
+  assert.deepEqual(JSON.parse(JSON.stringify(generatedLoader.found.PATHWAY_TABLE.value)),relabelCatalogue.pathwayTable);
+  assert.deepEqual(JSON.parse(JSON.stringify(generatedLoader.found.NEUTRAL_RELABELS.value)),relabelCatalogue.neutralRelabels);
+  assert.equal(withoutTables(generatedLoader),withoutTables(translatedLoader));
+  assert.equal(loader(patched),loader(translated));
+  const {apply:applyRelabels}=require('../tools/pathway-relabel-patch.cjs');
+  assert.equal(loader(generated),loader(applyRelabels(translated)));
 });
 test('actual founder renderer offers exactly the three approved IDs without mutating saved profiles', () => {
   const env=environment(),before=JSON.stringify(data.FOUNDER_PROFILES);

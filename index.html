@@ -13798,7 +13798,7 @@ const VENTURE_MARKETS = {
     marketOpp: { value: 1400, potential: 3, challenge: 3, risk: "mid" },
     description: "Pessoas que pagam por apoio com sono, estresse e a rotina comum; depois, empregadores e serviços de saúde",
     levels: [
-      { threshold: 20, name: "Fundamentos do mercado", insight: "Filas de espera do NHS levam as pessoas a buscar alternativas e empregadores gastam com o bem-estar dos funcionários. O custo de alcance é baixo, e um estudo publicado vai mais longe do que um anúncio.", bonus: null },
+      { threshold: 20, name: "Fundamentos do mercado", insight: "Filas de espera da rede pública levam as pessoas a buscar alternativas, e empregadores gastam com bem-estar. O custo de alcance é baixo, e um estudo publicado vai mais longe do que um anúncio.", bonus: null },
       { threshold: 40, name: "Perfis de compradores", insight: "Pessoas estressadas e com insônia, quem reavalia a meia-idade, os que lutam em silêncio. Adotam com base em evidências e na palavra de amigos, e desconfiam de promessas exageradas.", bonus: { type: "acquisition", value: 10 } },
       { threshold: 60, name: "Barreiras à adoção", insight: "Um quarto dos usuários sai a cada trimestre, todos alegam os mesmos benefícios, uma afirmação exagerada volta o foco contra você e médicos continuam céticos até que os dados sejam irrefutáveis.", bonus: { type: "acquisition", value: 10 } },
       { threshold: 80, name: "Fatores de valor", insight: "Um efeito real e comprovado por evidências e um hábito que sobrevive à segunda-feira. Confiança e segurança vendem mais do que recursos chamativos.", bonus: { type: "acquisition", value: 10 } },
@@ -13836,10 +13836,10 @@ const VENTURE_MARKETS = {
       name: "Percurso clínico baseado em evidências",
       marketOpp: { value: 900, potential: 3, challenge: 3, risk: "high" },
       shortDesc: "Tornar-se uma ferramenta com evidências e possível de prescrever.",
-      description: "Levar o produto por ensaios até o padrão aceito pelo NHS e seguradoras, integrando-o a percursos de cuidado.",
+      description: "Levar o produto por testes até o padrão aceito pela rede pública e por operadoras, integrando-o a rotinas de bem-estar.",
       pivotType: "customer",
       levels: [
-        { threshold: 25, name: "Pesquisa de mercado", insight: "Ferramentas digitais com evidência podem entrar nos caminhos do NHS e formulários de seguradoras. NICE e ORCHA definem o padrão." },
+        { threshold: 25, name: "Pesquisa de mercado", insight: "Ferramentas digitais com evidência podem entrar em rotinas da rede pública e em programas de operadoras. Órgãos de avaliação e certificação definem o padrão." },
         { threshold: 50, name: "Necessidades do comprador", insight: "Prova com padrão clínico, segurança, e integração em encaminhamento. Compradores comissionados compram resultados." },
         { threshold: 75, name: "Requisitos", insight: "Trials, segurança clínica e trabalho regulatório, e um parceiro de care pathway. Um líder regulatório é essencial." },
         { threshold: 100, name: "Validação", insight: "Um piloto de ICB e uma conversa com seguradora. Lento de conquistar, duradouro uma vez obtido." }
@@ -13919,7 +13919,7 @@ const VENTURE_MARKETS = {
       levels: [
         { threshold: 25, name: "Pesquisa de mercado", insight: "Empresas reguladas e órgãos públicos precisam de prova de que um modelo é seguro para implantar. Assurance é onde confiança, e o dinheiro, se move." },
         { threshold: 50, name: "Necessidades do comprador", insight: "Independência, metodologia reconhecida, e evidência que um regulador aceitará." },
-        { threshold: 75, name: "Requisitos", insight: "Suítes de testes, metodologia de assurance, e credibilidade junto a órgãos de normas (NCSC-facing)." },
+        { threshold: 75, name: "Requisitos", insight: "Suítes de testes, metodologia de garantia e credibilidade junto a órgãos de normas." },
         { threshold: 100, name: "Validação", insight: "Uma empresa regulada e um auditor engajados. Confiança é o produto, e é lento de conquistar." }
       ],
       teamFit: { dev: true, sci: true, mkt: false, hr: false },
@@ -14010,13 +14010,13 @@ const VENTURE_MARKETS = {
         name: "Governo e defesa",
         marketOpp: { value: 520, potential: 3, challenge: 4, risk: "high" },
         shortDesc: "Setor público e infraestrutura crítica.",
-        description: "Órgãos governamentais, NHS e infraestrutura nacional crítica — estável, mas lento.",
+        description: "Órgãos públicos e infraestrutura nacional crítica — estável, mas lento.",
         pivotType: "customer",
         levels: [
           { threshold: 25, name: "Visão geral do mercado", insight: "£520M em cibersegurança no setor público do Reino Unido. Ciclos longos (18-24 meses) mas contratos multi-anuais muito sticky." },
-          { threshold: 50, name: "Realidade das compras públicas", insight: "Listagem em G-Cloud essencial. Certificação NCSC é enorme diferencial. Muitas vezes exigem residência de dados somente no Reino Unido." },
+          { threshold: 50, name: "Realidade das compras públicas", insight: "Catálogo de compras públicas essencial. Avaliação de segurança cibernética é grande diferencial. Muitas vezes exigem residência de dados no país." },
           { threshold: 75, name: "Requisitos de segurança", insight: "Pode exigir staff com clearance SC. Opções de implantação air-gapped. Extenso requisito de auditoria e pen-test." },
-          { threshold: 100, name: "Ponto de entrada", insight: "Councils locais e NHS trusts movem-se mais rápido que governo central. Dois councils expressaram interesse em piloto." }
+          { threshold: 100, name: "Ponto de entrada", insight: "Órgãos locais e hospitais públicos movem-se mais rápido que o governo central. Dois órgãos locais expressaram interesse em piloto." }
         ],
         teamFit: { dev: true, sci: true, mkt: false, hr: false },
         teamGap: "Necessita de experiência em vendas ao setor público e, possivelmente, credenciais de segurança",
@@ -14028,40 +14028,40 @@ const VENTURE_MARKETS = {
   aether: {
     current: {
       id: "nhs",
-      name: "NHS e saúde pública",
+      name: "Rede pública de saúde",
       marketOpp: { value: 2100, potential: 3, challenge: 3, risk: "mid" },
-      description: "Organizações do NHS e órgãos de saúde pública que buscam ferramentas de diagnóstico e descoberta de medicamentos com IA",
+      description: "Organizações da rede pública de saúde que buscam apoio administrativo e organização de fluxo com IA",
       levels: [
-        { threshold: 20, name: "Fundamentos do mercado", insight: "Mercado de AI para saúde no UK de £2.1B. O NHS é sensível a preço, mas enorme. Fragmentado em mais de 200 trusts.", bonus: null },
-        { threshold: 40, name: "Perfis de compradores", insight: "Diretores médicos e chief clinical information officers decidem. Departamentos de IT controlam o acesso. O processo de compras é lento.", bonus: { type: "acquisition", value: 10 } },
-        { threshold: 60, name: "Barreiras à adoção", insight: "Certificação da MHRA é crítica. Avaliação DTAC é obrigatória. Estudos de validação clínica são necessários. Ciclos de adoção de 12-24 meses.", bonus: { type: "acquisition", value: 10 } },
-        { threshold: 80, name: "Fatores de valor", insight: "Desfechos para o paciente superam economia de custos na mensagem. Integração com sistemas EPR existentes (Epic, Cerner) é essencial.", bonus: { type: "acquisition", value: 10 } },
-        { threshold: 100, name: "Domínio de compras", insight: "Acordos-quadro (NHS SBS) agilizam compras. Academic health science networks são um bom ponto de entrada.", bonus: { type: "acquisition", value: 10 } }
+        { threshold: 20, name: "Fundamentos do mercado", insight: "Mercado nacional de apoio administrativo à saúde, de R$ 2,1 bilhões. A rede pública é sensível a preço, mas ampla. Fragmentada em mais de 200 unidades.", bonus: null },
+        { threshold: 40, name: "Perfis de compradores", insight: "Diretores de operações e gestores de informação decidem. Departamentos de TI controlam o acesso. O processo de compras é lento.", bonus: { type: "acquisition", value: 10 } },
+        { threshold: 60, name: "Barreiras à adoção", insight: "Certificação da autoridade setorial é crítica. Avaliação de conformidade é obrigatória. Estudos de validação operacional são necessários. Ciclos de adoção de 12 a 24 meses.", bonus: { type: "acquisition", value: 10 } },
+        { threshold: 80, name: "Fatores de valor", insight: "Ganhos de eficiência superam economia de custos na mensagem. Integração com sistemas de gestão existentes é essencial.", bonus: { type: "acquisition", value: 10 } },
+        { threshold: 100, name: "Domínio de compras", insight: "Acordos-quadro de compras públicas agilizam contratações. Redes de pesquisa setoriais são um bom ponto de entrada.", bonus: { type: "acquisition", value: 10 } }
       ],
       customerInsights: [
-        { threshold: 20, name: "Initial Conversations", insight: "Os clínicos são curiosos, mas cautelosos. Já viram exageros em torno de AI antes. Querem ver evidências, não promessas.", bonus: null },
-        { threshold: 40, name: "Key Pain Points", insight: "A carga de trabalho é esmagadora. Qualquer coisa que economize tempo sem acrescentar risco chama a atenção. Burnout é real.", bonus: { type: "retention", value: 10 } },
-        { threshold: 60, name: "Common Objections", insight: "'Como sei que é seguro?', 'E se deixar algo passar?', 'Quem é responsável?'. É necessária uma história de validação sólida.", bonus: { type: "retention", value: 10 } },
-        { threshold: 80, name: "Buying Process", insight: "É necessário um defensor clínico, depois a aprovação de IT e, em seguida, procurement. Ciclo de 12 a 24 meses. Piloto essencial.", bonus: { type: "expansion", value: 10 } },
-        { threshold: 100, name: "Champion Profiles", insight: "Consultores voltados à inovação, clínicos mais jovens e nativos digitais, diretores clínicos sob pressão.", bonus: { type: "expansion", value: 10 } }
+        { threshold: 20, name: "Conversas iniciais", insight: "As equipes são curiosas, mas cautelosas. Já viram exageros em torno de IA antes. Querem ver evidências, não promessas.", bonus: null },
+        { threshold: 40, name: "Principais pontos de dor", insight: "A carga de trabalho é esmagadora. Qualquer coisa que economize tempo sem acrescentar risco chama a atenção. Burnout é real.", bonus: { type: "retention", value: 10 } },
+        { threshold: 60, name: "Objeções comuns", insight: "'Como sei que é seguro?', 'E se deixar algo passar?', 'Quem é responsável?'. É necessária uma história de validação sólida.", bonus: { type: "retention", value: 10 } },
+        { threshold: 80, name: "Processo de compra", insight: "É necessário um defensor interno, depois a aprovação de TI e, em seguida, compras. Ciclo de 12 a 24 meses. Piloto essencial.", bonus: { type: "expansion", value: 10 } },
+        { threshold: 100, name: "Perfis de defensores", insight: "Gestores voltados à inovação, profissionais mais jovens e nativos digitais, diretores de operações sob pressão.", bonus: { type: "expansion", value: 10 } }
       ]
     },
     alternatives: [
       {
         id: "pharma",
-        name: "Parcerias farmacêuticas",
+        name: "Licenciamento empresarial",
         marketOpp: { value: 4000, potential: 3, challenge: 3, risk: "high" },
-        shortDesc: "Fazer parceria com farmacêuticas para descoberta de medicamentos.",
-        description: "Licenciar sua plataforma de IA à indústria farmacêutica para descoberta de medicamentos, trocando independência por financiamento.",
+        shortDesc: "Licenciar a plataforma para grandes empresas de tecnologia.",
+        description: "Licenciar sua plataforma de IA a grandes empresas de tecnologia, trocando independência por financiamento.",
         pivotType: "customer",
         levels: [
-          { threshold: 25, name: "Pesquisa de mercado", insight: "Big Pharma gasta £4B+ anualmente em parcerias de AI. Principais alvos: AstraZeneca, GSK, Novartis." },
-          { threshold: 50, name: "Modelos de parceria", insight: "Opções: pagamentos por milestone, equity stakes, co-development. Pharma quer exclusividade em áreas terapêuticas." },
-          { threshold: 75, name: "Requisitos", insight: "Precisa de alvos validados, IP limpo, histórico de publicações. Querem ver validação em laboratório." },
-          { threshold: 100, name: "Validação", insight: "Conversas iniciais com 2 times de BD de farmacêuticas. Querem ver proof-of-concept em área terapêutica específica." }
+          { threshold: 25, name: "Pesquisa de mercado", insight: "Grandes grupos empresariais investem bilhões por ano em parcerias de IA. Principais alvos: empresas de grande porte." },
+          { threshold: 50, name: "Modelos de parceria", insight: "Opções: pagamentos por etapa, participação societária, codesenvolvimento. O parceiro quer exclusividade em áreas de atuação." },
+          { threshold: 75, name: "Requisitos", insight: "Precisa de casos de uso validados, propriedade intelectual definida e histórico de entregas. Querem ver validação técnica." },
+          { threshold: 100, name: "Validação", insight: "Conversas iniciais com duas equipes de desenvolvimento de negócios. Querem ver prova de conceito em área específica." }
         ],
         teamFit: { dev: true, sci: true, mkt: false, hr: true },
-        teamGap: "Necessita de experiência em desenvolvimento de negócios farmacêuticos ou assessoria",
+        teamGap: "Necessita de experiência em desenvolvimento de negócios ou assessoria",
         funderView: "positive",
         funderComment: "Reduz bastante o risco do negócio se você fechar uma parceria."
       },
@@ -14069,13 +14069,13 @@ const VENTURE_MARKETS = {
         id: "private",
         name: "Saúde privada",
         marketOpp: { value: 12000, potential: 4, challenge: 2, risk: "mid" },
-        shortDesc: "Hospitais e clínicas privadas.",
-        description: "Prestadores privados de saúde que podem avançar mais rápido e pagar mais que o NHS.",
+        shortDesc: "Redes privadas de bem-estar e serviços.",
+        description: "Prestadores privados de saúde que podem avançar mais rápido e pagar mais que a rede pública.",
         pivotType: "customer",
         levels: [
-          { threshold: 25, name: "Pesquisa de mercado", insight: "Mercado de saúde privada de £12B no Reino Unido. Principais players: Bupa, Spire, HCA, Nuffield. Decisões mais rápidas que NHS." },
-          { threshold: 50, name: "Necessidades do comprador", insight: "Foco em experiência e resultados do paciente. Dispostos a pagar prêmio por tecnologia de ponta. Menos burocracia." },
-          { threshold: 75, name: "Requisitos", insight: "Ainda precisa de MHRA mas processo mais rápido. Compliance com CQC. Integração com sistemas EPR privados." },
+          { threshold: 25, name: "Pesquisa de mercado", insight: "Mercado nacional de saúde privada de R$ 12 bilhões. Principais grupos: operadoras e redes hospitalares privadas. Decisões mais rápidas que na rede pública." },
+          { threshold: 50, name: "Necessidades do comprador", insight: "Foco em experiência e resultados do usuário. Dispostos a pagar prêmio por tecnologia de ponta. Menos burocracia." },
+          { threshold: 75, name: "Requisitos", insight: "Ainda requer autoridade setorial, mas o processo é mais rápido. Conformidade com órgão de qualidade. Integração com sistemas de gestão existentes." },
           { threshold: 100, name: "Validação", insight: "Discussões de piloto com um grupo hospitalar privado. Ciclos de venda típicos de 3-6 meses." }
         ],
         teamFit: { dev: true, sci: true, mkt: true, hr: true },
@@ -14085,16 +14085,16 @@ const VENTURE_MARKETS = {
       },
       {
         id: "diagnostics",
-        name: "Plataforma de diagnóstico",
+        name: "Plataforma de organização de fluxos",
         marketOpp: { value: 800, potential: 2, challenge: 3, risk: "high" },
-        shortDesc: "Fazer um pivô de terapêutica para diagnóstico.",
-        description: "Focar em diagnóstico com IA, em vez de descoberta de medicamentos — percurso regulatório mais rápido.",
+        shortDesc: "Fazer um pivô de serviços para uma plataforma de organização de fluxos.",
+        description: "Focar em organização de fluxos com IA, em vez de licenciamento de tecnologia — percurso regulatório mais rápido.",
         pivotType: "problem",
         levels: [
-          { threshold: 25, name: "Pesquisa de mercado", insight: "Mercado de AI em diagnósticos de £800M no Reino Unido. Caminho regulatório mais rápido que terapêuticos. Classificação SaMD." },
-          { threshold: 50, name: "Áreas de oportunidade", insight: "Radiologia AI saturada. Patologia, oftalmologia, dermatologia menos saturadas. Point-of-care emergindo." },
-          { threshold: 75, name: "Requisitos", insight: "Marcação UKCA obrigatória. Estudos de validação clínica. Integração com sistemas PACS/imagem." },
-          { threshold: 100, name: "Validação", insight: "Conversas com dois NHS trusts sobre piloto de AI em patologia. Caminho de 6-12 meses até implantação." }
+          { threshold: 25, name: "Pesquisa de mercado", insight: "Mercado nacional de organização de fluxos com IA, de R$ 800 milhões. Caminho regulatório mais rápido que o de licenciamento. Classificação setorial." },
+          { threshold: 50, name: "Áreas de oportunidade", insight: "Segmentos de análise de imagem saturados. Outros nichos menos saturados. Soluções de ponto de atendimento emergindo." },
+          { threshold: 75, name: "Requisitos", insight: "Certificação setorial obrigatória. Estudos de validação operacional. Integração com sistemas de gestão existentes." },
+          { threshold: 100, name: "Validação", insight: "Conversas com dois órgãos públicos sobre piloto de IA administrativa. Caminho de 6 a 12 meses até implantação." }
         ],
         teamFit: { dev: true, sci: false, mkt: true, hr: true },
         teamGap: "Precisaria redirecionar as capacidades de pesquisa",
@@ -14418,7 +14418,7 @@ const VENTURE_MARKETS = {
   legal: {
     current: {
       id: "law_firms",
-      name: "Escritórios de advocacia do Reino Unido",
+      name: "Escritórios de advocacia nacionais",
       marketOpp: { value: 890, potential: 3, challenge: 3, risk: "mid" },
       description: "Escritórios de advocacia que buscam análise de contratos e pesquisa jurídica com IA",
       levels: [
@@ -14496,7 +14496,7 @@ const VENTURE_MARKETS = {
   edu: {
     current: {
       id: "schools",
-      name: "Escolas do Reino Unido",
+      name: "Escolas nacionais",
       marketOpp: { value: 780, potential: 2, challenge: 2, risk: "mid" },
       description: "Escolas de ensino fundamental e médio que buscam ferramentas de aprendizagem personalizada com IA",
       levels: [
@@ -14743,7 +14743,7 @@ const PIVOT_MILESTONES = {
     customer: [
       { 
         id: "healthcare_nhs", name: "NHS AI Platform", 
-        desc: "Diagnóstico com IA para organizações do NHS — mercado regulado valoriza rigor de pesquisa.",
+        desc: "Apoio administrativo com IA para a rede pública de saúde — mercado regulado valoriza rigor de pesquisa.",
         difficulty: "balanced", time: 5, focus: ["sci", "mkt"],
         threshold: { sci: 62, mkt: 50, dev: 45 },
         icon: "🏥", reward: { cash: 200, val: 400 },
@@ -14764,7 +14764,7 @@ const PIVOT_MILESTONES = {
         icon: "💎", reward: { cash: 300, val: 600 },
         transfer: { sci: 75, dev: 65, mkt: 25 },
         startingProgress: 24,
-        notes: "O setor privado avança mais rápido que o NHS. As margens são maiores, mas o mercado é menor.",
+        notes: "O setor privado avança mais rápido que a rede pública. As margens são maiores, mas o mercado é menor.",
         nameOptions: [
           { name: "EliteHealth AI", fit: "high", salesImpact: -5, brandImpact: +15, stakeholder: "Sales & Marketing Lead", quote: "Premium positioning for premium customers. Name signals quality." },
           { name: "Aether Premium", fit: "medium", salesImpact: 0, brandImpact: +10, stakeholder: "Investor", quote: "Builds on existing brand while targeting upmarket." },
@@ -14792,7 +14792,7 @@ const PIVOT_MILESTONES = {
     niche: [
       { 
         id: "healthcare_specialist", name: "Healthcare AI Specialist", 
-        desc: "Foco profundo em diagnóstico para o NHS — dominar completamente esse segmento.",
+        desc: "Foco profundo em apoio administrativo para a rede pública de saúde — dominar completamente esse segmento.",
         difficulty: "conservative", time: 4, focus: ["sci", "mkt"],
         threshold: { sci: 58, mkt: 48, dev: 42 },
         icon: "🎯", reward: { cash: 120, val: 300 },
@@ -30975,39 +30975,7 @@ const GENERIC_EVENTS = {
 
 const RIVALS = {
   aether: [
-    { 
-      id: "nexagen",
-      name: "CambridgeBio AI", 
-      style: "methodical", 
-      logo: "🧬", 
-      desc: "Cambridge spinout, Wellcome-backed", 
-      scores: { sci: 18, dev: 12, mkt: 14 }, 
-      status: "active", 
-      funded: "Series B",
-      location: "Cambridge, UK",
-      founded: "2021",
-      employees: 45,
-      ceo: {
-        name: "Dr. Eleanor Blackwood",
-        photo: "👩‍🔬",
-        background: "Former Sanger Institute group leader, Nature papers on genomics, Cambridge PhD and postdoc",
-        personality: "Rigorous scientist who learned to speak VC. Bridges academia and industry. Demands peer review before any claim.",
-        quote: "We're not building hype, we're building cures. The science has to be bulletproof."
-      },
-      team: [
-        { role: "CSO", name: "Prof. James Thornton", desc: "Cambridge MRC Laboratory, still runs his group" },
-        { role: "CTO", name: "Priya Sharma", desc: "Ex-DeepMind Health, scaled ML infrastructure at Isomorphic" },
-        { role: "VP Partnerships", name: "Oliver Grant", desc: "Former AstraZeneca BD, deep pharma network" }
-      ],
-      funder: { name: "Helix Partners + Meridian Health Foundation", type: "UK Life Sciences Specialists", raised: "£65M Series B" },
-      milestones: [
-        { name: "MHRA scientific advice meeting", status: "complete", quarter: 3 },
-        { name: "Pharma partnership signed", status: "in-progress", quarter: null },
-        { name: "First clinical candidate", status: "planned", quarter: null }
-      ],
-      strengths: ["World-class research pedigree", "Strong pharma relationships", "Cambridge ecosystem"],
-      weaknesses: ["UK biotech funding gaps", "Slow regulatory pathway", "Academic culture friction"]
-    },
+    {"id":"nexagen","name":"NexoBio AI","style":"methodical","logo":"🧬","desc":"Equipe de pesquisa aplicada em organização de fluxo, com base em Campinas","scores":{"sci":18,"dev":12,"mkt":14},"status":"active","funded":"Série B","location":"Campinas, SP","founded":"2021","employees":45,"ceo":{"name":"Dra. Eleanor Blackwood","photo":"👩‍🔬","background":"Ex-líder de grupo em instituto de pesquisa aplicada; doutorado em métodos quantitativos e publicações sobre eficiência de processos.","personality":"Pesquisadora rigorosa que aprendeu a dialogar com investidores. Exige evidência antes de qualquer promessa.","quote":"Não vendemos entusiasmo; entregamos processo. A operação precisa funcionar todos os dias."},"team":[{"role":"CSO","name":"Prof. James Thornton","desc":"Coordena grupo de pesquisa aplicada em métodos de organização"},{"role":"CTO","name":"Priya Sharma","desc":"Ex-empresa de software de gestão, especialista em infraestrutura de dados"},{"role":"Diretor de Parcerias","name":"Oliver Grant","desc":"Ex-empresa de distribuição, rede comercial consolidada"}],"funder":{"name":"Helix Partners + Meridian Capital","type":"Investidores de tecnologia","raised":"R$ 65 milhões em Série B"},"milestones":[{"name":"Consulta prévia à autoridade sanitária","status":"complete","quarter":3},{"name":"Parceria comercial assinada","status":"in-progress","quarter":null},{"name":"Primeiro projeto-piloto em operação","status":"planned","quarter":null}],"strengths":["Histórico de pesquisa aplicada","Relações comerciais consolidadas","Ecossistema de inovação"],"weaknesses":["Lacunas de financiamento em tecnologia","Ciclo regulatório longo","Atrito entre cultura acadêmica e operação"]},
     { 
       id: "alphaomics",
       name: "AlphaOmics", 
@@ -31379,72 +31347,8 @@ const RIVALS = {
     }
   ],
   cyber: [
-    { 
-      id: "sentinelix",
-      name: "GCHQ Cyber Ventures", 
-      style: "methodical", 
-      logo: "🛡️", 
-      desc: "Cheltenham insiders, government contracts", 
-      scores: { sci: 14, dev: 16, mkt: 16 }, 
-      status: "active", 
-      funded: "Series B",
-      location: "Cheltenham, UK",
-      founded: "2020",
-      employees: 90,
-      ceo: {
-        name: "Colonel (Ret.) Richard Morrison",
-        photo: "👨‍✈️",
-        background: "Former NCSC deputy director, GCHQ veteran. Sandhurst, Imperial cybersecurity fellowship.",
-        personality: "Military precision meets startup speed. Runs company like a mission. Clearances open doors.",
-        quote: "Nation-state threats require nation-state defenses. We're the private sector's special forces."
-      },
-      team: [
-        { role: "CTO", name: "Dr. Sarah Webb", desc: "Ex-GCHQ technical director, AI/ML security" },
-        { role: "VP Government", name: "Robert Thompson", desc: "Former BAE Systems, knows every Whitehall department" },
-        { role: "Chief Scientist", name: "Dr. Michael Chen", desc: "Bristol CyberSec lab, zero-day research" }
-      ],
-      funder: { name: "UK Cyber Accelerator + Shield Capital", type: "Strategic + VC", raised: "£55M Series B" },
-      milestones: [
-        { name: "Crown Commercial Service framework", status: "complete", quarter: 2 },
-        { name: "MOD contract", status: "complete", quarter: 4 },
-        { name: "Five Eyes partnership", status: "in-progress", quarter: null }
-      ],
-      strengths: ["Government relationships", "Cleared workforce", "Trust and credibility"],
-      weaknesses: ["Slow sales cycles", "Compliance overhead", "Talent poaching by agencies"]
-    },
-    { 
-      id: "cyberfortress",
-      name: "CyberFortress", 
-      style: "cautious", 
-      logo: "🏰", 
-      desc: "Dutch pragmatism, European backbone", 
-      scores: { sci: 16, dev: 14, mkt: 12 }, 
-      status: "active", 
-      funded: "Series A",
-      location: "Amsterdam, Netherlands",
-      founded: "2019",
-      employees: 45,
-      ceo: {
-        name: "Dr. Erik van der Berg",
-        photo: "👨‍💻",
-        background: "Former NCSC Netherlands, Europol cyber advisor. Built national threat detection infrastructure.",
-        personality: "Direct Dutch honesty. Tells clients exactly what's wrong. No upselling, just facts.",
-        quote: "Security theater is worse than no security. We only sell what actually works."
-      },
-      team: [
-        { role: "CTO", name: "Dr. Anna de Vries", desc: "TU Delft, cryptography and secure systems" },
-        { role: "VP Engineering", name: "Peter Jansen", desc: "Ex-Booking.com, scaled security at 1M+ transactions/day" },
-        { role: "Head of EU Sales", name: "Maria Schmidt", desc: "Former SAP, knows enterprise Europe" }
-      ],
-      funder: { name: "Nordic Ventures + Summit Peak Capital", type: "European VC", raised: "€30M Series A" },
-      milestones: [
-        { name: "NIS2 compliance platform", status: "complete", quarter: 3 },
-        { name: "10 EU critical infrastructure clients", status: "in-progress", quarter: null },
-        { name: "UK expansion post-Brexit", status: "planned", quarter: null }
-      ],
-      strengths: ["EU regulatory expertise", "Critical infrastructure focus", "Trusted brand"],
-      weaknesses: ["Limited US presence", "Smaller scale than US competitors", "Conservative sales approach"]
-    },
+    {"id":"sentinelix","name":"SentinelIX","style":"methodical","logo":"🛡️","desc":"Equipe de segurança cibernética com contratos corporativos","scores":{"sci":14,"dev":16,"mkt":16},"status":"active","funded":"Série B","location":"Brasília, DF","founded":"2020","employees":90,"ceo":{"name":"Cel. (Ref.) Richard Morrison","photo":"👨‍✈️","background":"Ex-analista sênior de segurança cibernética do setor público. Formação em gestão de riscos e certificação setorial.","personality":"Precisão operacional com ritmo de startup. Trata cada contrato como uma missão. A experiência institucional abre portas.","quote":"Ameaças sofisticadas exigem defesa disciplinada. Segurança não é teatro."},"team":[{"role":"CTO","name":"Dra. Sarah Webb","desc":"Ex-equipe técnica de segurança de grande banco, segurança de IA e ML"},{"role":"Diretor de Relações Governamentais","name":"Robert Thompson","desc":"Ex-integrador de sistemas, conhece o ciclo de compras públicas"},{"role":"Diretor Científico","name":"Dr. Michael Chen","desc":"Laboratório de pesquisa em segurança, análise de vulnerabilidades"}],"funder":{"name":"Aceleradora Setorial + Shield Capital","type":"Estratégico + VC","raised":"R$ 55 milhões em Série B"},"milestones":[{"name":"Catálogo de compras públicas concluído","status":"complete","quarter":2},{"name":"Contrato corporativo assinado","status":"complete","quarter":4},{"name":"Parceria internacional em andamento","status":"in-progress","quarter":null}],"strengths":["Relações com compradores públicos","Equipe com certificações","Credibilidade e confiança"],"weaknesses":["Ciclos de venda longos","Custo de conformidade","Disputa por talentos"]},
+    {"id":"cyberfortress","name":"CyberFortress","style":"cautious","logo":"🏰","desc":"Pragmatismo operacional, base de clientes ampla","scores":{"sci":16,"dev":14,"mkt":12},"status":"active","funded":"Série A","location":"São Paulo, SP","founded":"2019","employees":45,"ceo":{"name":"Dr. Erik van der Berg","photo":"👨‍💻","background":"Ex-analista de segurança cibernética de instituição financeira europeia. Assessor de riscos digitais e experiência em infraestrutura de detecção de ameaças.","personality":"Franqueza direta. Diz ao cliente exatamente o que está errado. Sem discurso de venda, apenas fatos.","quote":"Teatro de segurança é pior do que nenhuma segurança. Só vendemos o que funciona de fato."},"team":[{"role":"CTO","name":"Dra. Anna de Vries","desc":"Universidade técnica, criptografia e sistemas seguros"},{"role":"Diretor de Engenharia","name":"Peter Jansen","desc":"Ex-marketplace global, segurança em mais de 1 milhão de transações por dia"},{"role":"Diretor de Vendas Internacionais","name":"Maria Schmidt","desc":"Ex-empresa de software corporativo, conhece o mercado europeu"}],"funder":{"name":"Nordic Ventures + Summit Peak Capital","type":"VC europeu","raised":"R$ 30 milhões em Série A"},"milestones":[{"name":"Plataforma de conformidade setorial","status":"complete","quarter":3},{"name":"10 clientes de infraestrutura crítica","status":"in-progress","quarter":null},{"name":"Expansão nacional","status":"planned","quarter":null}],"strengths":["Experiência em conformidade setorial","Foco em infraestrutura crítica","Marca confiável"],"weaknesses":["Presença limitada fora da Europa","Escala menor que concorrentes globais","Abordagem comercial conservadora"]},
     { 
       id: "cyberark",
       name: "Kidon Cyber", 
@@ -31895,73 +31799,9 @@ const RIVALS = {
 const PIVOT_RIVALS = {
   aether: {
     // NHS → Private Wellness Market
-    customer: { 
-      id: "wellnessai",
-      name: "WellnessAI", 
-      style: "aggressive", 
-      logo: "🧘", 
-      desc: "Consumer health AI, VC-backed growth machine", 
-      scores: { sci: 10, dev: 16, mkt: 22 }, 
-      status: "active", 
-      funded: "Series C",
-      location: "San Francisco, CA",
-      founded: "2020",
-      employees: 180,
-      ceo: {
-        name: "Dr. Maya Patel",
-        photo: "👩‍💼",
-        background: "Former Noom Chief Product Officer, Stanford behavioral science PhD. Built products used by 10M consumers.",
-        personality: "Consumer-obsessed growth leader. A/B tests everything. More marketer than scientist now.",
-        quote: "Healthcare is a consumer product now. We're not building for doctors, we're building for people."
-      },
-      team: [
-        { role: "CTO", name: "Jason Liu", desc: "Ex-Calm, scaled to 100M downloads" },
-        { role: "Chief Medical Officer", name: "Dr. Sarah Cohen", desc: "Former One Medical, consumer health credibility" },
-        { role: "VP Growth", name: "Marcus Johnson", desc: "Peloton alumni, subscription growth expert" }
-      ],
-      funder: { name: "Catalyst Partners + Summit Ventures", type: "Consumer Tech VCs", raised: "$150M Series C" },
-      milestones: [
-        { name: "5M active users", status: "complete", quarter: 3 },
-        { name: "Employer wellness contracts", status: "in-progress", quarter: null },
-        { name: "International expansion", status: "planned", quarter: null }
-      ],
-      strengths: ["Massive consumer traction", "Strong brand", "Subscription revenue"],
-      weaknesses: ["Thin on clinical evidence", "High churn rate", "Regulatory scrutiny coming"]
-    },
+    customer: {"id":"wellnessai","name":"WellnessAI","style":"aggressive","logo":"🧘","desc":"Bem-estar digital para consumidores, crescimento com capital de risco","scores":{"sci":10,"dev":16,"mkt":22},"status":"active","funded":"Série C","location":"São Paulo, SP","founded":"2020","employees":180,"ceo":{"name":"Dr. Maya Patel","photo":"👩‍💼","background":"Ex-diretora de produto de empresa de bem-estar digital, formação em ciências do comportamento. Construiu produtos usados por milhões de consumidores.","personality":"Líder de crescimento obcecada pelo consumidor. Testa tudo com A/B. Hoje é mais marketing do que ciência.","quote":"Bem-estar é um produto de consumo. Não construímos para especialistas, construímos para as pessoas."},"team":[{"role":"CTO","name":"Jason Liu","desc":"Ex-aplicativo de bem-estar, escala para milhões de downloads"},{"role":"Diretora de Bem-Estar","name":"Dr. Sarah Cohen","desc":"Ex-rede de bem-estar digital, credibilidade junto ao consumidor"},{"role":"Diretor de Crescimento","name":"Marcus Johnson","desc":"Ex-empresa de assinaturas, especialista em crescimento por assinatura"}],"funder":{"name":"Catalyst Partners + Summit Ventures","type":"Fundos de capital de risco em tecnologia de consumo","raised":"R$ 150 milhões em Série C"},"milestones":[{"name":"5 milhões de usuários ativos","status":"complete","quarter":3},{"name":"Contratos de bem-estar com empregadores","status":"in-progress","quarter":null},{"name":"Expansão internacional","status":"planned","quarter":null}],"strengths":["Tração massiva junto ao consumidor","Marca forte","Receita por assinatura"],"weaknesses":["Pouca evidência de resultados","Alta taxa de cancelamento","Escrutínio regulatório à vista"]},
     // Diagnostic AI → Clinical Decision Support
-    problem: { 
-      id: "clinicalminds",
-      name: "ClinicalMinds", 
-      style: "methodical", 
-      logo: "🏥", 
-      desc: "NHS veteran team, clinical workflow experts", 
-      scores: { sci: 16, dev: 14, mkt: 14 }, 
-      status: "active", 
-      funded: "Series B",
-      location: "London (Kings Cross)",
-      founded: "2019",
-      employees: 65,
-      ceo: {
-        name: "Dr. James Okonkwo",
-        photo: "👨‍⚕️",
-        background: "Former NHS England Chief Clinical Information Officer. 20 years as practicing physician before tech.",
-        personality: "Clinician first, entrepreneur second. Every feature justified by patient outcomes. Trusted by NHS.",
-        quote: "Doctors don't want AI that replaces them. They want AI that makes them better doctors."
-      },
-      team: [
-        { role: "CTO", name: "Dr. Priya Sharma", desc: "Ex-DeepMind Health, clinical AI specialist" },
-        { role: "Chief Medical Officer", name: "Prof. Richard Blackwood", desc: "Oxford, still sees patients weekly" },
-        { role: "VP NHS Sales", name: "Sarah Mitchell", desc: "Former NHS Digital, knows every trust" }
-      ],
-      funder: { name: "Helix Partners + Thames Valley Ventures", type: "UK Life Sciences", raised: "£45M Series B" },
-      milestones: [
-        { name: "NICE evidence review", status: "complete", quarter: 2 },
-        { name: "20 NHS trust deployments", status: "in-progress", quarter: null },
-        { name: "Private hospital expansion", status: "planned", quarter: null }
-      ],
-      strengths: ["Deep NHS relationships", "Clinical credibility", "Evidence-based approach"],
-      weaknesses: ["Slow sales cycles", "NHS budget constraints", "Limited international presence"]
-    }
+    problem: {"id":"clinicalminds","name":"FluxoMinds","style":"methodical","logo":"🗂️","desc":"Equipe experiente em rotinas administrativas da rede pública de saúde","scores":{"sci":16,"dev":14,"mkt":14},"status":"active","funded":"Série B","location":"São Paulo, SP","founded":"2019","employees":65,"ceo":{"name":"Dr. James Okonkwo","photo":"👨‍💼","background":"Ex-coordenador de sistemas de informação da rede pública de saúde. Vinte anos em gestão de serviços antes de migrar para a tecnologia.","personality":"Gestor primeiro, empreendedor depois. Cada recurso é justificado por ganhos de eficiência. Referência entre compradores da rede pública.","quote":"Gestores não querem software que substitua sua equipe. Querem ferramentas que organizem o trabalho."},"team":[{"role":"CTO","name":"Dra. Priya Sharma","desc":"Ex-empresa de software de gestão, especialista em fluxos administrativos"},{"role":"Diretor de Operações","name":"Prof. Richard Blackwood","desc":"Referência em gestão de serviços, atua em projetos de melhoria contínua"},{"role":"Diretor de Vendas para a Rede Pública","name":"Sarah Mitchell","desc":"Ex-gerente de compras públicas, conhece o ciclo de contratação da rede"}],"funder":{"name":"Helix Partners + Horizonte Ventures","type":"Investidores de tecnologia","raised":"R$ 45 milhões em Série B"},"milestones":[{"name":"Avaliação de conformidade do órgão setorial","status":"complete","quarter":2},{"name":"20 implantações em hospitais públicos","status":"in-progress","quarter":null},{"name":"Expansão para a rede privada","status":"planned","quarter":null}],"strengths":["Relações consolidadas na rede pública","Credibilidade administrativa","Abordagem baseada em dados operacionais"],"weaknesses":["Ciclos de venda longos","Restrições orçamentárias da rede pública","Presença internacional limitada"]}
   },
   
   vanguard: {
@@ -72325,7 +72165,7 @@ const game = new Game();
 </div>
 <script id="ada-loader">
 (function(){
-const PATHWAY_TABLE={"combos": {"food+health": {"a": "voed", "b": "aether", "relabels": [["On the Shelf", "Into the Clinic"]]}, "food+climate": {"a": "voed", "b": "terra", "relabels": []}, "food+robotics": {"a": "voed", "b": "vanguard", "relabels": [["On the Shelf", "Onto the Line"]]}, "food+learning": {"a": "voed", "b": "edu", "relabels": [["On the Shelf", "On the Curriculum"]]}, "food+law": {"a": "voed", "b": "legal", "relabels": []}, "food+tools": {"a": "voed", "b": "avam", "relabels": [["On the Shelf", "Others Build On It"]]}, "food+wellbeing": {"a": "voed", "b": "sorgente", "relabels": []}, "robotics+sport": {"a": "vanguard", "b": "arene", "relabels": [["Warehouse Pilot", "First Club Fitted"], ["Major Logistics Partner", "A League Deal"]]}, "health+sport": {"a": "aether", "b": "arene", "relabels": [["NHS Research Partnership", "First Club's Medical Team"]]}, "health+wellbeing": {"a": "aether", "b": "sorgente", "relabels": [["First Paying Customer", "First Paying Members"]]}, "money+sport": {"a": "quant", "b": "arene", "relabels": [["First Fund Partnership", "First Club's Recruitment Desk"]]}, "money+wellbeing": {"a": "quant", "b": "sorgente", "relabels": [["First Fund Partnership", "First Distribution Deal"]]}, "creative+sport": {"a": "dream", "b": "arene", "relabels": [["First Brand Partnership", "First Broadcast Deal"]]}, "creative+tools": {"a": "dream", "b": "avam", "relabels": [["First Brand Partnership", "First Studio Deal"]]}, "creative+wellbeing": {"a": "dream", "b": "sorgente", "relabels": []}, "security+sport": {"a": "cyber", "b": "arene", "relabels": [["Government Pilot", "First League's Integrity Unit"]]}, "security+tools": {"a": "cyber", "b": "avam", "relabels": [["Government Pilot", "First Builder Integrated"]]}, "security+wellbeing": {"a": "cyber", "b": "sorgente", "relabels": [["Government Pilot", "First Homes Live"], ["Critical Infrastructure", "Guards at Scale"]]}, "law+sport": {"a": "legal", "b": "arene", "relabels": [["Law Firm Pilot", "First Club's Legal Desk"]]}, "law+wellbeing": {"a": "legal", "b": "sorgente", "relabels": [["Law Firm Pilot", "Advice-Charity Pilot"]]}, "law+tools": {"a": "legal", "b": "avam", "relabels": [["Law Firm Pilot", "First Rightsholder Signs"]]}, "learning+sport": {"a": "edu", "b": "arene", "relabels": [["School Pilot", "First Academy Programme"], ["MAT Partnership", "A Governing-Body Deal"]]}, "learning+wellbeing": {"a": "edu", "b": "sorgente", "relabels": [["School Pilot", "Home Pilot"]]}, "learning+tools": {"a": "edu", "b": "avam", "relabels": [["School Pilot", "First Teachers Building On It"]]}, "sport+tools": {"a": "arene", "b": "avam", "relabels": [["Live on Air", "Others Build On It"]]}, "sport+wellbeing": {"a": "arene", "b": "sorgente", "relabels": [["First Club", "First Community Programme"]]}}, "borrowed": {"construction": {"pool": "vanguard", "relabels": [["Warehouse Pilot", "First Site Live"], ["Major Logistics Partner", "Major Contractor Deal"], ["Warehouse & Logistics", "Construction"], ["40% faster warehouse pick rates", "40% faster site handling rates"]]}, "manufacturing": {"pool": "vanguard", "relabels": [["Warehouse Pilot", "First Line Deployed"], ["Major Logistics Partner", "Major Manufacturer Deal"], ["Warehouse & Logistics", "Manufacturing"], ["40% faster warehouse pick rates", "40% faster line throughput"]]}, "logistics and transport": {"pool": "vanguard", "relabels": [["Warehouse & Logistics", "Logistics & Transport"]]}, "marine and ports": {"pool": "vanguard", "relabels": [["Warehouse Pilot", "First Port Deployment"], ["Major Logistics Partner", "Major Operator Deal"], ["Warehouse & Logistics", "Marine & Ports"], ["40% faster warehouse pick rates", "40% faster quayside handling"]]}, "energy and utilities": {"pool": "cyber", "relabels": [["Government Pilot", "First Utility Pilot"], ["National Security Partner", "A National Grid Partner"], ["SME Security", "Energy & Utilities Security"]]}, "defence": {"pool": "cyber", "relabels": [["SME Security", "Defence Security"]]}, "water and environment": {"pool": "terra", "relabels": [["Research Partnership", "Agency Partnership"], ["Government Contract", "Regulator Contract"], ["Enterprise Sustainability", "Water & Environment"]]}, "space and earth observation": {"pool": "terra", "relabels": [["Research Partnership", "Agency Partnership"], ["Government Contract", "First Data Contract"], ["Enterprise Sustainability", "Space & Earth Observation"]]}, "charity and social enterprise": {"pool": "terra", "relabels": [["Government Contract", "First Funded Programme"], ["Enterprise Sustainability", "Charity & Social Enterprise"]]}, "agriculture": {"pool": "voed", "relabels": [["On the Shelf", "Onto the Farm"], ["Basket Share", "Grower Adoption"], ["National Reach", "Across the Sector"], ["Households & Grocery", "Agriculture"], ["Cuts household food waste and the weekly bill", "Cuts on-farm waste and input costs"]]}, "retail": {"pool": "voed", "relabels": [["Households & Grocery", "Retail"], ["Cuts household food waste and the weekly bill", "Cuts retail waste and markdowns"]]}, "insurance": {"pool": "legal", "relabels": [["Law Firm Pilot", "First Insurer Pilot"], ["Magic Circle Interest", "A Major Insurer Evaluates"], ["In-House Adoption", "In-House Deployment"], ["UK Law Firms", "UK Insurers"], ["Catches risks junior lawyers miss", "Catches risks junior handlers miss"]]}, "accounting and audit": {"pool": "legal", "relabels": [["Law Firm Pilot", "First Firm Pilot"], ["Magic Circle Interest", "A Big Four Evaluates"], ["UK Law Firms", "UK Accountancy Firms"], ["Catches risks junior lawyers miss", "Catches risks junior auditors miss"]]}, "property and conveyancing": {"pool": "legal", "relabels": [["Law Firm Pilot", "First Conveyancer Pilot"], ["Magic Circle Interest", "A National Firm Evaluates"], ["UK Law Firms", "UK Conveyancers"], ["Catches risks junior lawyers miss", "Catches risks junior conveyancers miss"]]}, "recruitment and skills": {"pool": "edu", "relabels": [["School Pilot", "First Employer Pilot"], ["MAT Partnership", "A Group-Wide Deal"], ["DfE Recognition", "Independently Evidenced"], ["UK Schools", "Recruitment & Skills"], ["Early identification of struggling students", "Early identification of skills gaps"], ["Improves outcomes for disadvantaged pupils", "Improves outcomes for overlooked candidates"]]}, "social care": {"pool": "sorgente", "relabels": [["Through the Employer", "Through the Provider"], ["Recognised", "Into a Care Pathway"], ["Everyday Wellbeing", "Social Care"], ["Reaches people the NHS waiting list cannot", "Reaches people between care visits"]]}, "local government and civic": {"pool": "aether", "relabels": [["NHS Research Partnership", "First Council Partnership"], ["MHRA Pre-Submission", "Information-Governance Cleared"], ["Data Partnership Network", "Data-Sharing Network"], ["NHS & Public Health", "Local Government & Civic"], ["Faster triage in overstretched NHS trusts", "Faster casework in overstretched councils"]]}, "policing and justice": {"pool": "aether", "relabels": [["NHS Research Partnership", "First Force Partnership"], ["MHRA Pre-Submission", "Assurance Cleared"], ["Data Partnership Network", "Data-Sharing Network"], ["NHS & Public Health", "Policing & Justice"], ["Faster triage in overstretched NHS trusts", "Faster triage in overstretched forces"]]}, "fashion and design": {"pool": "dream", "relabels": [["First Brand Partnership", "First Label Deal"], ["Prosumer Creators", "Fashion & Design"]]}, "media and journalism": {"pool": "dream", "relabels": [["First Brand Partnership", "First Newsroom Deal"], ["Prosumer Creators", "Media & Journalism"]]}, "travel and hospitality": {"pool": "sorgente", "relabels": [["Through the Employer", "Through the Operator"], ["Recognised", "Into the Booking Flow"], ["Everyday Wellbeing", "Travel & Hospitality"]]}, "telecoms and connectivity": {"pool": "avam", "relabels": [["Developers & On-Device AI", "Telecoms & Connectivity"]]}}};
+const PATHWAY_TABLE={"combos":{"food+health":{"a":"voed","b":"aether","relabels":[["Primeiro fluxo de almoço organizado","Para a unidade de saúde"]]},"food+climate":{"a":"voed","b":"terra","relabels":[]},"food+robotics":{"a":"voed","b":"vanguard","relabels":[["Primeiro fluxo de almoço organizado","Para a linha de produção"]]},"food+learning":{"a":"voed","b":"edu","relabels":[["Primeiro fluxo de almoço organizado","No currículo"]]},"food+law":{"a":"voed","b":"legal","relabels":[]},"food+tools":{"a":"voed","b":"avam","relabels":[["Primeiro fluxo de almoço organizado","Outros constroem sobre ele"]]},"food+wellbeing":{"a":"voed","b":"sorgente","relabels":[]},"robotics+sport":{"a":"vanguard","b":"arene","relabels":[["Reposição e entrega organizadas","Primeiro clube equipado"],["Giro de materiais controlado","Contrato com a liga"]]},"health+sport":{"a":"aether","b":"arene","relabels":[["Fluxo de atendimento organizado","Equipe de saúde do primeiro clube"]]},"health+wellbeing":{"a":"aether","b":"sorgente","relabels":[["Capacidade e recebimentos equilibrados","Primeiros membros pagantes"]]},"money+sport":{"a":"quant","b":"arene","relabels":[["Qualidade e prazo repetíveis","Mesa de contratações do primeiro clube"]]},"money+wellbeing":{"a":"quant","b":"sorgente","relabels":[["Qualidade e prazo repetíveis","Primeiro contrato de distribuição"]]},"creative+sport":{"a":"dream","b":"arene","relabels":[["Perdas sob controle","Primeiro contrato de transmissão"]]},"creative+tools":{"a":"dream","b":"avam","relabels":[["Perdas sob controle","Primeiro contrato com estúdio"]]},"creative+wellbeing":{"a":"dream","b":"sorgente","relabels":[]},"security+sport":{"a":"cyber","b":"arene","relabels":[["Primeiros pedidos produzidos","Unidade de integridade da primeira liga"]]},"security+tools":{"a":"cyber","b":"avam","relabels":[["Primeiros pedidos produzidos","Primeiro construtor integrado"]]},"security+wellbeing":{"a":"cyber","b":"sorgente","relabels":[["Primeiros pedidos produzidos","Primeiras residências em operação"],["Produção sustentável","Proteção em escala"]]},"law+sport":{"a":"legal","b":"arene","relabels":[["Reposição sem ruptura","Jurídico do primeiro clube"]]},"law+wellbeing":{"a":"legal","b":"sorgente","relabels":[["Reposição sem ruptura","Piloto com entidade de orientação"]]},"law+tools":{"a":"legal","b":"avam","relabels":[["Reposição sem ruptura","Primeiro detentor de direitos assina"]]},"learning+sport":{"a":"edu","b":"arene","relabels":[["Base ativa organizada","Primeiro programa de academia"]]},"learning+wellbeing":{"a":"edu","b":"sorgente","relabels":[["Base ativa organizada","Piloto residencial"]]},"learning+tools":{"a":"edu","b":"avam","relabels":[["Base ativa organizada","Primeiros professores construindo sobre ele"]]},"sport+tools":{"a":"arene","b":"avam","relabels":[["Coleção disponível organizada","Outros constroem sobre ele"]]},"sport+wellbeing":{"a":"arene","b":"sorgente","relabels":[["Coleção disponível organizada","Primeiro programa comunitário"]]}},"borrowed":{"construction":{"pool":"vanguard","relabels":[["Reposição e entrega organizadas","Primeiro canteiro em operação"],["Giro de materiais controlado","Contrato com grande construtora"],["Armazéns e logística","Construção"],["Materiais disponíveis com prazo acompanhado","Movimentação em canteiro 40% mais rápida"]]},"manufacturing":{"pool":"vanguard","relabels":[["Reposição e entrega organizadas","Primeira linha implantada"],["Giro de materiais controlado","Contrato com grande indústria"],["Armazéns e logística","Manufatura"],["Materiais disponíveis com prazo acompanhado","Produção 40% mais rápida"]]},"logistics and transport":{"pool":"vanguard","relabels":[["Armazéns e logística","Logística e transporte"]]},"marine and ports":{"pool":"vanguard","relabels":[["Reposição e entrega organizadas","Primeira operação portuária"],["Giro de materiais controlado","Contrato com grande operador"],["Armazéns e logística","Marítimo e portos"],["Materiais disponíveis com prazo acompanhado","Movimentação no cais 40% mais rápida"]]},"energy and utilities":{"pool":"cyber","relabels":[["Primeiros pedidos produzidos","Primeiro piloto em concessionária"],["Produção sustentável","Parceiro da rede nacional"],["Segurança para pequenas e médias empresas","Segurança para energia e utilidades"]]},"defence":{"pool":"cyber","relabels":[["Segurança para pequenas e médias empresas","Segurança para defesa"]]},"water and environment":{"pool":"terra","relabels":[["Primeiros pedidos institucionais produzidos","Parceria com agência"],["Refugo e prazo acompanhados","Contrato com regulador"],["Sustentabilidade empresarial","Água e meio ambiente"]]},"space and earth observation":{"pool":"terra","relabels":[["Primeiros pedidos institucionais produzidos","Parceria com agência"],["Refugo e prazo acompanhados","Primeiro contrato de dados"],["Sustentabilidade empresarial","Espaço e observação da Terra"]]},"charity and social enterprise":{"pool":"terra","relabels":[["Refugo e prazo acompanhados","Primeiro programa financiado"],["Sustentabilidade empresarial","Terceiro setor e empreendimento social"]]},"agriculture":{"pool":"voed","relabels":[["Primeiro fluxo de almoço organizado","Para a fazenda"],["Reposição e descarte controlados","Adoção por produtores"],["Operação de refeições sustentável","Em todo o setor"],["Lares e compras de supermercado","Agropecuária"],["Refeição prática com atendimento organizado no horário de maior fluxo","Reduz desperdício e custos de insumos na fazenda"]]},"retail":{"pool":"voed","relabels":[["Lares e compras de supermercado","Varejo"],["Refeição prática com atendimento organizado no horário de maior fluxo","Reduz desperdício e remarcações no varejo"]]},"insurance":{"pool":"legal","relabels":[["Reposição sem ruptura","Primeiro piloto com seguradora"],["Perdas sob controle","Implantação interna"],["Escritórios de advocacia nacionais","Seguradoras nacionais"]]},"accounting and audit":{"pool":"legal","relabels":[["Reposição sem ruptura","Primeiro piloto com firma"],["Escritórios de advocacia nacionais","Firmas de contabilidade nacionais"]]},"property and conveyancing":{"pool":"legal","relabels":[["Reposição sem ruptura","Primeiro piloto com especialista imobiliário"],["Escritórios de advocacia nacionais","Especialistas imobiliários nacionais"]]},"recruitment and skills":{"pool":"edu","relabels":[["Base ativa organizada","Primeiro piloto com empregador"],["Uso e continuidade equilibrados","Evidência independente"],["Escolas nacionais","Recrutamento e competências"]]},"social care":{"pool":"sorgente","relabels":[["Refugo e prazo acompanhados","Pelo prestador"],["Bem-estar cotidiano","Assistência social"]]},"local government and civic":{"pool":"aether","relabels":[["Fluxo de atendimento organizado","Primeira parceria com órgão local"],["Capacidade e recebimentos equilibrados","Governança de informações aprovada"],["Unidade operacional sustentável","Rede de compartilhamento de dados"],["Rede pública de saúde","Governo local e setor cívico"]]},"policing and justice":{"pool":"aether","relabels":[["Fluxo de atendimento organizado","Primeira parceria com corporação"],["Capacidade e recebimentos equilibrados","Garantia aprovada"],["Unidade operacional sustentável","Rede de compartilhamento de dados"],["Rede pública de saúde","Segurança pública e justiça"]]},"fashion and design":{"pool":"dream","relabels":[["Perdas sob controle","Primeiro contrato com selo"],["Criadores de perfil prosumer","Moda e design"]]},"media and journalism":{"pool":"dream","relabels":[["Perdas sob controle","Primeiro contrato com redação"],["Criadores de perfil prosumer","Mídia e jornalismo"]]},"travel and hospitality":{"pool":"sorgente","relabels":[["Refugo e prazo acompanhados","Pelo operador"],["Bem-estar cotidiano","Turismo e hospitalidade"]]},"telecoms and connectivity":{"pool":"avam","relabels":[["Desenvolvedores e IA no dispositivo","Telecomunicações e conectividade"]]}}};
 
   const FIELD_TO_POOL=[["agricultur","voed"],["retail","voed"],["food","voed"],
     ["sport","arene"],["games","arene"],["music","arene"],["broadcast","arene"],
@@ -72341,20 +72181,7 @@ const PATHWAY_TABLE={"combos": {"food+health": {"a": "voed", "b": "aether", "rel
     ["money","quant"],["financ","quant"],["trad","quant"],["bank","quant"],["invest","quant"]];
   /* 2.1.56: neutral names, applied ONLY when an Ada venture falls through
      (untabled combination, or no recognisable keyword). Clean matches untouched. */
-  const NEUTRAL_RELABELS={
-    vanguard:[["Warehouse Pilot","First Pilot Deployment"],["Major Logistics Partner","Major Customer Partnership"],["Warehouse & Logistics","Your Market"],["40% faster warehouse pick rates","Measured gains in early trials"]],
-    aether:[["NHS Research Partnership","First Research Partnership"],["MHRA Pre-Submission","Regulator Pre-Submission"],["NHS & Public Health","Your Market"],["Faster triage in overstretched NHS trusts","Faster results for stretched customers"]],
-    cyber:[["Threat Detection Prototype","Working Prototype"],["Government Pilot","First Major Pilot"],["SOC Integration","Operations Integration"],["NCSC Approved","Independently Certified"],["Critical Infrastructure","Mission-Critical Customers"],["National Security Partner","Strategic National Partner"],["SME Security","Your Market"]],
-    quant:[["Backtest Validation","Model Validation"],["FCA Sandbox Approval","Regulator Sandbox Approval"],["Live Trading Pilot","Live Pilot"],["First Fund Partnership","First Major Partnership"],["Major Bank Integration","Major Institution Integration"],["Boutique Trading Firms","Your Market"]],
-    dream:[["First Brand Partnership","First Commercial Partnership"],["Prosumer Creators","Your Market"]],
-    terra:[["Climate Model Validation","Model Validation"],["Net Zero Platform","Impact Platform"],["Climate Leader","Sector Leader"],["Enterprise Sustainability","Your Market"]],
-    legal:[["Contract Analysis MVP","Working MVP"],["Law Firm Pilot","First Professional Pilot"],["Magic Circle Interest","Top-Tier Interest"],["UK Law Firms","Your Market"],["Catches risks junior lawyers miss","Catches risks junior staff miss"]],
-    edu:[["Learning Efficacy Study","Efficacy Study"],["School Pilot","First Pilot"],["MAT Partnership","First Group Partnership"],["Curriculum Alignment","Standards Alignment"],["10,000 Students","10,000 Users"],["DfE Recognition","Official Recognition"],["Sustainable Schools","Sustainable Customers"],["Education Revolution","Sector Revolution"],["UK Schools","Your Market"]],
-    voed:[["The Waste Study","The Impact Study"],["On the Shelf","On Sale"],["Basket Share","Share of Spend"],["How People Shop","How People Buy"],["Households & Grocery","Your Market"],["Cuts household food waste and the weekly bill","Cuts waste and cost for customers"]],
-    arene:[["First Club","First Partner"],["League Deal","A Flagship Deal"],["Live on Air","In Live Use"],["Second Sport","Second Market"],["Profitable Season","Profitable Year"],["Clubs & Governing Bodies","Your Market"]],
-    sorgente:[["Ten Thousand Mornings","Ten Thousand Users"],["Clinically Recommended","Expert Recommended"],["Through the Employer","A Distribution Deal"],["Everyday Wellbeing","Your Market"],["Reaches people the NHS waiting list cannot","Reaches people other services cannot"]],
-    avam:[["Developers & On-Device AI","Your Market"]]
-  };
+  const NEUTRAL_RELABELS={"vanguard":[["Reposição e entrega organizadas","Primeira implantação-piloto"],["Giro de materiais controlado","Parceria com grande cliente"],["Armazéns e logística","Seu mercado"],["Materiais disponíveis com prazo acompanhado","Ganhos medidos em testes iniciais"]],"aether":[["Fluxo de atendimento organizado","Primeira parceria de pesquisa"],["Capacidade e recebimentos equilibrados","Consulta prévia ao regulador"],["Rede pública de saúde","Seu mercado"]],"cyber":[["Primeiros pedidos produzidos","Protótipo funcional"],["Refugo e prazo acompanhados","Integração operacional"],["Produção sustentável","Clientes de missão crítica"],["Segurança para pequenas e médias empresas","Seu mercado"]],"quant":[["Primeiras ordens entregues","Validação de modelo"],["Qualidade e prazo repetíveis","Primeira grande parceria"],["Empresas de trading de nicho","Seu mercado"]],"dream":[["Perdas sob controle","Primeira parceria comercial"],["Criadores de perfil prosumer","Seu mercado"]],"terra":[["Primeiros pedidos institucionais produzidos","Validação de modelo"],["Refugo e prazo acompanhados","Plataforma de impacto"],["Produção institucional sustentável","Líder setorial"],["Sustentabilidade empresarial","Seu mercado"]],"legal":[["Reposição sem ruptura","MVP funcional"],["Escritórios de advocacia nacionais","Seu mercado"]],"edu":[["Base ativa organizada","Estudo de eficácia"],["Uso e continuidade equilibrados","Alinhamento a normas"],["Operação de condicionamento sustentável","Clientes sustentáveis"],["Escolas nacionais","Seu mercado"]],"voed":[["Primeiro fluxo de almoço organizado","Estudo de impacto"],["Reposição e descarte controlados","Participação no gasto"],["Operação de refeições sustentável","Como as pessoas compram"],["Lares e compras de supermercado","Seu mercado"],["Refeição prática com atendimento organizado no horário de maior fluxo","Reduz desperdício e custo para clientes"]],"arene":[["Coleção disponível organizada","Primeiro parceiro"],["Giro da coleção controlado","Segundo mercado"],["Operação de loja sustentável","Ano lucrativo"],["Clubes e órgãos dirigentes","Seu mercado"]],"sorgente":[["Primeiros pedidos produzidos","Dez mil usuários"],["Refugo e prazo acompanhados","Contrato de distribuição"],["Bem-estar cotidiano","Seu mercado"]],"avam":[["Desenvolvedores e IA no dispositivo","Seu mercado"]]};
   function resolvePool(field){var f=(field||"").toLowerCase();for(var i=0;i<FIELD_TO_POOL.length;i++){if(f.indexOf(FIELD_TO_POOL[i][0])>=0)return FIELD_TO_POOL[i][1];}return null;/*2.1.56: no silent default*/}
   var FOUNDER={"the academic":"academic","the serial founder":"serial","the corporate escapee":"corporate","the technical prodigy":"prodigy","the dealmaker":"dealmaker","the operator":"operator","the domain expert":"domain"};
   function line(text,label){var m=text.match(new RegExp("^\\s*"+label+"\\s*:\\s*(.+)$","im"));return m?m[1].trim():"";}

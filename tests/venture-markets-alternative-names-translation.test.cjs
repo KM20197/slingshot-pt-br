@@ -31,7 +31,7 @@ const targets = JSON.parse(fs.readFileSync('locales/venture-markets-alternative-
 test('alternative market names cover 36 source-ordered paths and restore the entire technical catalogue', () => {
   const catalogue = JSON.parse(fs.readFileSync('locales/structures.pt-BR.json', 'utf8')).VENTURE_MARKETS;
   assert.equal(catalogue.status, 'partial-translation');
-  assert.equal(Object.keys(catalogue.strings).length, 662);
+  assert.equal(Object.keys(catalogue.strings).length, 667);
   const restored = structuredClone(source);
   for (const [marketId, market] of Object.entries(source)) {
     assert.deepEqual(Object.keys(targets[marketId]), Array.from(market.alternatives, item => item.id));

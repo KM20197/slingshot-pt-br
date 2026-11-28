@@ -1,0 +1,1040 @@
+{
+  "classification": "D-9: tabelas PATHWAY_TABLE e NEUTRAL_RELABELS adaptadas ao português brasileiro; 122 pares retidos, 11 descartes e 24 colisões. As duas chaves de origem dos pools legal/edu foram renomeadas para “Escritórios de advocacia nacionais” e “Escolas nacionais”, junto com os nomes exibidos em VENTURE_MARKETS.legal/edu; não restam aliases com referência britânica.",
+  "sourceTableSha256": "9eecd860703b47417a731df1fb4001c531f087cf62385f5c0e3d6cf21a2ddc6e",
+  "retained": {
+    "combos": 24,
+    "borrowed": 59,
+    "neutral": 39
+  },
+  "dropped": [
+    {
+      "origin": "borrowed:insurance",
+      "pool": "legal",
+      "key": "Catches risks junior lawyers miss",
+      "value": "Catches risks junior handlers miss",
+      "reason": "sem alvo efetivo no modelo operacional"
+    },
+    {
+      "origin": "borrowed:accounting and audit",
+      "pool": "legal",
+      "key": "Catches risks junior lawyers miss",
+      "value": "Catches risks junior auditors miss",
+      "reason": "sem alvo efetivo no modelo operacional"
+    },
+    {
+      "origin": "borrowed:property and conveyancing",
+      "pool": "legal",
+      "key": "Catches risks junior lawyers miss",
+      "value": "Catches risks junior conveyancers miss",
+      "reason": "sem alvo efetivo no modelo operacional"
+    },
+    {
+      "origin": "borrowed:recruitment and skills",
+      "pool": "edu",
+      "key": "Early identification of struggling students",
+      "value": "Early identification of skills gaps",
+      "reason": "sem alvo efetivo no modelo operacional"
+    },
+    {
+      "origin": "borrowed:recruitment and skills",
+      "pool": "edu",
+      "key": "Improves outcomes for disadvantaged pupils",
+      "value": "Improves outcomes for overlooked candidates",
+      "reason": "sem alvo efetivo no modelo operacional"
+    },
+    {
+      "origin": "borrowed:social care",
+      "pool": "sorgente",
+      "key": "Reaches people the NHS waiting list cannot",
+      "value": "Reaches people between care visits",
+      "reason": "sem alvo efetivo no modelo operacional"
+    },
+    {
+      "origin": "borrowed:local government and civic",
+      "pool": "aether",
+      "key": "Faster triage in overstretched NHS trusts",
+      "value": "Faster casework in overstretched councils",
+      "reason": "sem alvo efetivo no modelo operacional"
+    },
+    {
+      "origin": "borrowed:policing and justice",
+      "pool": "aether",
+      "key": "Faster triage in overstretched NHS trusts",
+      "value": "Faster triage in overstretched forces",
+      "reason": "sem alvo efetivo no modelo operacional"
+    },
+    {
+      "origin": "neutral",
+      "pool": "aether",
+      "key": "Faster triage in overstretched NHS trusts",
+      "value": "Faster results for stretched customers",
+      "reason": "sem alvo efetivo no modelo operacional"
+    },
+    {
+      "origin": "neutral",
+      "pool": "legal",
+      "key": "Catches risks junior lawyers miss",
+      "value": "Catches risks junior staff miss",
+      "reason": "sem alvo efetivo no modelo operacional"
+    },
+    {
+      "origin": "neutral",
+      "pool": "sorgente",
+      "key": "Reaches people the NHS waiting list cannot",
+      "value": "Reaches people other services cannot",
+      "reason": "sem alvo efetivo no modelo operacional"
+    }
+  ],
+  "collisions": [
+    {
+      "origin": "combo:learning+sport",
+      "pool": "edu",
+      "key": "Base ativa organizada",
+      "kept": "School Pilot",
+      "dropped": "MAT Partnership"
+    },
+    {
+      "origin": "borrowed:insurance",
+      "pool": "legal",
+      "key": "Reposição sem ruptura",
+      "kept": "Law Firm Pilot",
+      "dropped": "Magic Circle Interest"
+    },
+    {
+      "origin": "borrowed:accounting and audit",
+      "pool": "legal",
+      "key": "Reposição sem ruptura",
+      "kept": "Law Firm Pilot",
+      "dropped": "Magic Circle Interest"
+    },
+    {
+      "origin": "borrowed:property and conveyancing",
+      "pool": "legal",
+      "key": "Reposição sem ruptura",
+      "kept": "Law Firm Pilot",
+      "dropped": "Magic Circle Interest"
+    },
+    {
+      "origin": "borrowed:recruitment and skills",
+      "pool": "edu",
+      "key": "Base ativa organizada",
+      "kept": "School Pilot",
+      "dropped": "MAT Partnership"
+    },
+    {
+      "origin": "borrowed:social care",
+      "pool": "sorgente",
+      "key": "Refugo e prazo acompanhados",
+      "kept": "Through the Employer",
+      "dropped": "Recognised"
+    },
+    {
+      "origin": "borrowed:travel and hospitality",
+      "pool": "sorgente",
+      "key": "Refugo e prazo acompanhados",
+      "kept": "Through the Employer",
+      "dropped": "Recognised"
+    },
+    {
+      "origin": "neutral",
+      "pool": "cyber",
+      "key": "Primeiros pedidos produzidos",
+      "kept": "Threat Detection Prototype",
+      "dropped": "Government Pilot"
+    },
+    {
+      "origin": "neutral",
+      "pool": "cyber",
+      "key": "Refugo e prazo acompanhados",
+      "kept": "SOC Integration",
+      "dropped": "NCSC Approved"
+    },
+    {
+      "origin": "neutral",
+      "pool": "cyber",
+      "key": "Produção sustentável",
+      "kept": "Critical Infrastructure",
+      "dropped": "National Security Partner"
+    },
+    {
+      "origin": "neutral",
+      "pool": "quant",
+      "key": "Primeiras ordens entregues",
+      "kept": "Backtest Validation",
+      "dropped": "FCA Sandbox Approval"
+    },
+    {
+      "origin": "neutral",
+      "pool": "quant",
+      "key": "Primeiras ordens entregues",
+      "kept": "Backtest Validation",
+      "dropped": "Live Trading Pilot"
+    },
+    {
+      "origin": "neutral",
+      "pool": "quant",
+      "key": "Qualidade e prazo repetíveis",
+      "kept": "First Fund Partnership",
+      "dropped": "Major Bank Integration"
+    },
+    {
+      "origin": "neutral",
+      "pool": "legal",
+      "key": "Reposição sem ruptura",
+      "kept": "Contract Analysis MVP",
+      "dropped": "Law Firm Pilot"
+    },
+    {
+      "origin": "neutral",
+      "pool": "legal",
+      "key": "Reposição sem ruptura",
+      "kept": "Contract Analysis MVP",
+      "dropped": "Magic Circle Interest"
+    },
+    {
+      "origin": "neutral",
+      "pool": "edu",
+      "key": "Base ativa organizada",
+      "kept": "Learning Efficacy Study",
+      "dropped": "School Pilot"
+    },
+    {
+      "origin": "neutral",
+      "pool": "edu",
+      "key": "Base ativa organizada",
+      "kept": "Learning Efficacy Study",
+      "dropped": "MAT Partnership"
+    },
+    {
+      "origin": "neutral",
+      "pool": "edu",
+      "key": "Uso e continuidade equilibrados",
+      "kept": "Curriculum Alignment",
+      "dropped": "10,000 Students"
+    },
+    {
+      "origin": "neutral",
+      "pool": "edu",
+      "key": "Uso e continuidade equilibrados",
+      "kept": "Curriculum Alignment",
+      "dropped": "DfE Recognition"
+    },
+    {
+      "origin": "neutral",
+      "pool": "edu",
+      "key": "Operação de condicionamento sustentável",
+      "kept": "Sustainable Schools",
+      "dropped": "Education Revolution"
+    },
+    {
+      "origin": "neutral",
+      "pool": "voed",
+      "key": "Primeiro fluxo de almoço organizado",
+      "kept": "The Waste Study",
+      "dropped": "On the Shelf"
+    },
+    {
+      "origin": "neutral",
+      "pool": "arene",
+      "key": "Coleção disponível organizada",
+      "kept": "First Club",
+      "dropped": "League Deal"
+    },
+    {
+      "origin": "neutral",
+      "pool": "arene",
+      "key": "Coleção disponível organizada",
+      "kept": "First Club",
+      "dropped": "Live on Air"
+    },
+    {
+      "origin": "neutral",
+      "pool": "sorgente",
+      "key": "Primeiros pedidos produzidos",
+      "kept": "Ten Thousand Mornings",
+      "dropped": "Clinically Recommended"
+    }
+  ],
+  "pathwayTable": {
+    "combos": {
+      "food+health": {
+        "a": "voed",
+        "b": "aether",
+        "relabels": [
+          [
+            "Primeiro fluxo de almoço organizado",
+            "Para a unidade de saúde"
+          ]
+        ]
+      },
+      "food+climate": {
+        "a": "voed",
+        "b": "terra",
+        "relabels": []
+      },
+      "food+robotics": {
+        "a": "voed",
+        "b": "vanguard",
+        "relabels": [
+          [
+            "Primeiro fluxo de almoço organizado",
+            "Para a linha de produção"
+          ]
+        ]
+      },
+      "food+learning": {
+        "a": "voed",
+        "b": "edu",
+        "relabels": [
+          [
+            "Primeiro fluxo de almoço organizado",
+            "No currículo"
+          ]
+        ]
+      },
+      "food+law": {
+        "a": "voed",
+        "b": "legal",
+        "relabels": []
+      },
+      "food+tools": {
+        "a": "voed",
+        "b": "avam",
+        "relabels": [
+          [
+            "Primeiro fluxo de almoço organizado",
+            "Outros constroem sobre ele"
+          ]
+        ]
+      },
+      "food+wellbeing": {
+        "a": "voed",
+        "b": "sorgente",
+        "relabels": []
+      },
+      "robotics+sport": {
+        "a": "vanguard",
+        "b": "arene",
+        "relabels": [
+          [
+            "Reposição e entrega organizadas",
+            "Primeiro clube equipado"
+          ],
+          [
+            "Giro de materiais controlado",
+            "Contrato com a liga"
+          ]
+        ]
+      },
+      "health+sport": {
+        "a": "aether",
+        "b": "arene",
+        "relabels": [
+          [
+            "Fluxo de atendimento organizado",
+            "Equipe de saúde do primeiro clube"
+          ]
+        ]
+      },
+      "health+wellbeing": {
+        "a": "aether",
+        "b": "sorgente",
+        "relabels": [
+          [
+            "Capacidade e recebimentos equilibrados",
+            "Primeiros membros pagantes"
+          ]
+        ]
+      },
+      "money+sport": {
+        "a": "quant",
+        "b": "arene",
+        "relabels": [
+          [
+            "Qualidade e prazo repetíveis",
+            "Mesa de contratações do primeiro clube"
+          ]
+        ]
+      },
+      "money+wellbeing": {
+        "a": "quant",
+        "b": "sorgente",
+        "relabels": [
+          [
+            "Qualidade e prazo repetíveis",
+            "Primeiro contrato de distribuição"
+          ]
+        ]
+      },
+      "creative+sport": {
+        "a": "dream",
+        "b": "arene",
+        "relabels": [
+          [
+            "Perdas sob controle",
+            "Primeiro contrato de transmissão"
+          ]
+        ]
+      },
+      "creative+tools": {
+        "a": "dream",
+        "b": "avam",
+        "relabels": [
+          [
+            "Perdas sob controle",
+            "Primeiro contrato com estúdio"
+          ]
+        ]
+      },
+      "creative+wellbeing": {
+        "a": "dream",
+        "b": "sorgente",
+        "relabels": []
+      },
+      "security+sport": {
+        "a": "cyber",
+        "b": "arene",
+        "relabels": [
+          [
+            "Primeiros pedidos produzidos",
+            "Unidade de integridade da primeira liga"
+          ]
+        ]
+      },
+      "security+tools": {
+        "a": "cyber",
+        "b": "avam",
+        "relabels": [
+          [
+            "Primeiros pedidos produzidos",
+            "Primeiro construtor integrado"
+          ]
+        ]
+      },
+      "security+wellbeing": {
+        "a": "cyber",
+        "b": "sorgente",
+        "relabels": [
+          [
+            "Primeiros pedidos produzidos",
+            "Primeiras residências em operação"
+          ],
+          [
+            "Produção sustentável",
+            "Proteção em escala"
+          ]
+        ]
+      },
+      "law+sport": {
+        "a": "legal",
+        "b": "arene",
+        "relabels": [
+          [
+            "Reposição sem ruptura",
+            "Jurídico do primeiro clube"
+          ]
+        ]
+      },
+      "law+wellbeing": {
+        "a": "legal",
+        "b": "sorgente",
+        "relabels": [
+          [
+            "Reposição sem ruptura",
+            "Piloto com entidade de orientação"
+          ]
+        ]
+      },
+      "law+tools": {
+        "a": "legal",
+        "b": "avam",
+        "relabels": [
+          [
+            "Reposição sem ruptura",
+            "Primeiro detentor de direitos assina"
+          ]
+        ]
+      },
+      "learning+sport": {
+        "a": "edu",
+        "b": "arene",
+        "relabels": [
+          [
+            "Base ativa organizada",
+            "Primeiro programa de academia"
+          ]
+        ]
+      },
+      "learning+wellbeing": {
+        "a": "edu",
+        "b": "sorgente",
+        "relabels": [
+          [
+            "Base ativa organizada",
+            "Piloto residencial"
+          ]
+        ]
+      },
+      "learning+tools": {
+        "a": "edu",
+        "b": "avam",
+        "relabels": [
+          [
+            "Base ativa organizada",
+            "Primeiros professores construindo sobre ele"
+          ]
+        ]
+      },
+      "sport+tools": {
+        "a": "arene",
+        "b": "avam",
+        "relabels": [
+          [
+            "Coleção disponível organizada",
+            "Outros constroem sobre ele"
+          ]
+        ]
+      },
+      "sport+wellbeing": {
+        "a": "arene",
+        "b": "sorgente",
+        "relabels": [
+          [
+            "Coleção disponível organizada",
+            "Primeiro programa comunitário"
+          ]
+        ]
+      }
+    },
+    "borrowed": {
+      "construction": {
+        "pool": "vanguard",
+        "relabels": [
+          [
+            "Reposição e entrega organizadas",
+            "Primeiro canteiro em operação"
+          ],
+          [
+            "Giro de materiais controlado",
+            "Contrato com grande construtora"
+          ],
+          [
+            "Armazéns e logística",
+            "Construção"
+          ],
+          [
+            "Materiais disponíveis com prazo acompanhado",
+            "Movimentação em canteiro 40% mais rápida"
+          ]
+        ]
+      },
+      "manufacturing": {
+        "pool": "vanguard",
+        "relabels": [
+          [
+            "Reposição e entrega organizadas",
+            "Primeira linha implantada"
+          ],
+          [
+            "Giro de materiais controlado",
+            "Contrato com grande indústria"
+          ],
+          [
+            "Armazéns e logística",
+            "Manufatura"
+          ],
+          [
+            "Materiais disponíveis com prazo acompanhado",
+            "Produção 40% mais rápida"
+          ]
+        ]
+      },
+      "logistics and transport": {
+        "pool": "vanguard",
+        "relabels": [
+          [
+            "Armazéns e logística",
+            "Logística e transporte"
+          ]
+        ]
+      },
+      "marine and ports": {
+        "pool": "vanguard",
+        "relabels": [
+          [
+            "Reposição e entrega organizadas",
+            "Primeira operação portuária"
+          ],
+          [
+            "Giro de materiais controlado",
+            "Contrato com grande operador"
+          ],
+          [
+            "Armazéns e logística",
+            "Marítimo e portos"
+          ],
+          [
+            "Materiais disponíveis com prazo acompanhado",
+            "Movimentação no cais 40% mais rápida"
+          ]
+        ]
+      },
+      "energy and utilities": {
+        "pool": "cyber",
+        "relabels": [
+          [
+            "Primeiros pedidos produzidos",
+            "Primeiro piloto em concessionária"
+          ],
+          [
+            "Produção sustentável",
+            "Parceiro da rede nacional"
+          ],
+          [
+            "Segurança para pequenas e médias empresas",
+            "Segurança para energia e utilidades"
+          ]
+        ]
+      },
+      "defence": {
+        "pool": "cyber",
+        "relabels": [
+          [
+            "Segurança para pequenas e médias empresas",
+            "Segurança para defesa"
+          ]
+        ]
+      },
+      "water and environment": {
+        "pool": "terra",
+        "relabels": [
+          [
+            "Primeiros pedidos institucionais produzidos",
+            "Parceria com agência"
+          ],
+          [
+            "Refugo e prazo acompanhados",
+            "Contrato com regulador"
+          ],
+          [
+            "Sustentabilidade empresarial",
+            "Água e meio ambiente"
+          ]
+        ]
+      },
+      "space and earth observation": {
+        "pool": "terra",
+        "relabels": [
+          [
+            "Primeiros pedidos institucionais produzidos",
+            "Parceria com agência"
+          ],
+          [
+            "Refugo e prazo acompanhados",
+            "Primeiro contrato de dados"
+          ],
+          [
+            "Sustentabilidade empresarial",
+            "Espaço e observação da Terra"
+          ]
+        ]
+      },
+      "charity and social enterprise": {
+        "pool": "terra",
+        "relabels": [
+          [
+            "Refugo e prazo acompanhados",
+            "Primeiro programa financiado"
+          ],
+          [
+            "Sustentabilidade empresarial",
+            "Terceiro setor e empreendimento social"
+          ]
+        ]
+      },
+      "agriculture": {
+        "pool": "voed",
+        "relabels": [
+          [
+            "Primeiro fluxo de almoço organizado",
+            "Para a fazenda"
+          ],
+          [
+            "Reposição e descarte controlados",
+            "Adoção por produtores"
+          ],
+          [
+            "Operação de refeições sustentável",
+            "Em todo o setor"
+          ],
+          [
+            "Lares e compras de supermercado",
+            "Agropecuária"
+          ],
+          [
+            "Refeição prática com atendimento organizado no horário de maior fluxo",
+            "Reduz desperdício e custos de insumos na fazenda"
+          ]
+        ]
+      },
+      "retail": {
+        "pool": "voed",
+        "relabels": [
+          [
+            "Lares e compras de supermercado",
+            "Varejo"
+          ],
+          [
+            "Refeição prática com atendimento organizado no horário de maior fluxo",
+            "Reduz desperdício e remarcações no varejo"
+          ]
+        ]
+      },
+      "insurance": {
+        "pool": "legal",
+        "relabels": [
+          [
+            "Reposição sem ruptura",
+            "Primeiro piloto com seguradora"
+          ],
+          [
+            "Perdas sob controle",
+            "Implantação interna"
+          ],
+          [
+            "Escritórios de advocacia nacionais",
+            "Seguradoras nacionais"
+          ]
+        ]
+      },
+      "accounting and audit": {
+        "pool": "legal",
+        "relabels": [
+          [
+            "Reposição sem ruptura",
+            "Primeiro piloto com firma"
+          ],
+          [
+            "Escritórios de advocacia nacionais",
+            "Firmas de contabilidade nacionais"
+          ]
+        ]
+      },
+      "property and conveyancing": {
+        "pool": "legal",
+        "relabels": [
+          [
+            "Reposição sem ruptura",
+            "Primeiro piloto com especialista imobiliário"
+          ],
+          [
+            "Escritórios de advocacia nacionais",
+            "Especialistas imobiliários nacionais"
+          ]
+        ]
+      },
+      "recruitment and skills": {
+        "pool": "edu",
+        "relabels": [
+          [
+            "Base ativa organizada",
+            "Primeiro piloto com empregador"
+          ],
+          [
+            "Uso e continuidade equilibrados",
+            "Evidência independente"
+          ],
+          [
+            "Escolas nacionais",
+            "Recrutamento e competências"
+          ]
+        ]
+      },
+      "social care": {
+        "pool": "sorgente",
+        "relabels": [
+          [
+            "Refugo e prazo acompanhados",
+            "Pelo prestador"
+          ],
+          [
+            "Bem-estar cotidiano",
+            "Assistência social"
+          ]
+        ]
+      },
+      "local government and civic": {
+        "pool": "aether",
+        "relabels": [
+          [
+            "Fluxo de atendimento organizado",
+            "Primeira parceria com órgão local"
+          ],
+          [
+            "Capacidade e recebimentos equilibrados",
+            "Governança de informações aprovada"
+          ],
+          [
+            "Unidade operacional sustentável",
+            "Rede de compartilhamento de dados"
+          ],
+          [
+            "Rede pública de saúde",
+            "Governo local e setor cívico"
+          ]
+        ]
+      },
+      "policing and justice": {
+        "pool": "aether",
+        "relabels": [
+          [
+            "Fluxo de atendimento organizado",
+            "Primeira parceria com corporação"
+          ],
+          [
+            "Capacidade e recebimentos equilibrados",
+            "Garantia aprovada"
+          ],
+          [
+            "Unidade operacional sustentável",
+            "Rede de compartilhamento de dados"
+          ],
+          [
+            "Rede pública de saúde",
+            "Segurança pública e justiça"
+          ]
+        ]
+      },
+      "fashion and design": {
+        "pool": "dream",
+        "relabels": [
+          [
+            "Perdas sob controle",
+            "Primeiro contrato com selo"
+          ],
+          [
+            "Criadores de perfil prosumer",
+            "Moda e design"
+          ]
+        ]
+      },
+      "media and journalism": {
+        "pool": "dream",
+        "relabels": [
+          [
+            "Perdas sob controle",
+            "Primeiro contrato com redação"
+          ],
+          [
+            "Criadores de perfil prosumer",
+            "Mídia e jornalismo"
+          ]
+        ]
+      },
+      "travel and hospitality": {
+        "pool": "sorgente",
+        "relabels": [
+          [
+            "Refugo e prazo acompanhados",
+            "Pelo operador"
+          ],
+          [
+            "Bem-estar cotidiano",
+            "Turismo e hospitalidade"
+          ]
+        ]
+      },
+      "telecoms and connectivity": {
+        "pool": "avam",
+        "relabels": [
+          [
+            "Desenvolvedores e IA no dispositivo",
+            "Telecomunicações e conectividade"
+          ]
+        ]
+      }
+    }
+  },
+  "neutralRelabels": {
+    "vanguard": [
+      [
+        "Reposição e entrega organizadas",
+        "Primeira implantação-piloto"
+      ],
+      [
+        "Giro de materiais controlado",
+        "Parceria com grande cliente"
+      ],
+      [
+        "Armazéns e logística",
+        "Seu mercado"
+      ],
+      [
+        "Materiais disponíveis com prazo acompanhado",
+        "Ganhos medidos em testes iniciais"
+      ]
+    ],
+    "aether": [
+      [
+        "Fluxo de atendimento organizado",
+        "Primeira parceria de pesquisa"
+      ],
+      [
+        "Capacidade e recebimentos equilibrados",
+        "Consulta prévia ao regulador"
+      ],
+      [
+        "Rede pública de saúde",
+        "Seu mercado"
+      ]
+    ],
+    "cyber": [
+      [
+        "Primeiros pedidos produzidos",
+        "Protótipo funcional"
+      ],
+      [
+        "Refugo e prazo acompanhados",
+        "Integração operacional"
+      ],
+      [
+        "Produção sustentável",
+        "Clientes de missão crítica"
+      ],
+      [
+        "Segurança para pequenas e médias empresas",
+        "Seu mercado"
+      ]
+    ],
+    "quant": [
+      [
+        "Primeiras ordens entregues",
+        "Validação de modelo"
+      ],
+      [
+        "Qualidade e prazo repetíveis",
+        "Primeira grande parceria"
+      ],
+      [
+        "Empresas de trading de nicho",
+        "Seu mercado"
+      ]
+    ],
+    "dream": [
+      [
+        "Perdas sob controle",
+        "Primeira parceria comercial"
+      ],
+      [
+        "Criadores de perfil prosumer",
+        "Seu mercado"
+      ]
+    ],
+    "terra": [
+      [
+        "Primeiros pedidos institucionais produzidos",
+        "Validação de modelo"
+      ],
+      [
+        "Refugo e prazo acompanhados",
+        "Plataforma de impacto"
+      ],
+      [
+        "Produção institucional sustentável",
+        "Líder setorial"
+      ],
+      [
+        "Sustentabilidade empresarial",
+        "Seu mercado"
+      ]
+    ],
+    "legal": [
+      [
+        "Reposição sem ruptura",
+        "MVP funcional"
+      ],
+      [
+        "Escritórios de advocacia nacionais",
+        "Seu mercado"
+      ]
+    ],
+    "edu": [
+      [
+        "Base ativa organizada",
+        "Estudo de eficácia"
+      ],
+      [
+        "Uso e continuidade equilibrados",
+        "Alinhamento a normas"
+      ],
+      [
+        "Operação de condicionamento sustentável",
+        "Clientes sustentáveis"
+      ],
+      [
+        "Escolas nacionais",
+        "Seu mercado"
+      ]
+    ],
+    "voed": [
+      [
+        "Primeiro fluxo de almoço organizado",
+        "Estudo de impacto"
+      ],
+      [
+        "Reposição e descarte controlados",
+        "Participação no gasto"
+      ],
+      [
+        "Operação de refeições sustentável",
+        "Como as pessoas compram"
+      ],
+      [
+        "Lares e compras de supermercado",
+        "Seu mercado"
+      ],
+      [
+        "Refeição prática com atendimento organizado no horário de maior fluxo",
+        "Reduz desperdício e custo para clientes"
+      ]
+    ],
+    "arene": [
+      [
+        "Coleção disponível organizada",
+        "Primeiro parceiro"
+      ],
+      [
+        "Giro da coleção controlado",
+        "Segundo mercado"
+      ],
+      [
+        "Operação de loja sustentável",
+        "Ano lucrativo"
+      ],
+      [
+        "Clubes e órgãos dirigentes",
+        "Seu mercado"
+      ]
+    ],
+    "sorgente": [
+      [
+        "Primeiros pedidos produzidos",
+        "Dez mil usuários"
+      ],
+      [
+        "Refugo e prazo acompanhados",
+        "Contrato de distribuição"
+      ],
+      [
+        "Bem-estar cotidiano",
+        "Seu mercado"
+      ]
+    ],
+    "avam": [
+      [
+        "Desenvolvedores e IA no dispositivo",
+        "Seu mercado"
+      ]
+    ]
+  }
+}

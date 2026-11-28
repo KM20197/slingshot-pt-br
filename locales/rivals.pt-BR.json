@@ -1,0 +1,594 @@
+{
+  "classification": "C2: cinco objetos de concorrentes/pivô substituídos integralmente (RIVALS.aether.0, RIVALS.cyber.0, RIVALS.cyber.1, PIVOT_RIVALS.aether.problem e PIVOT_RIVALS.aether.customer), com 15 caminhos inventariados. IDs, pontuações, status, trimestres, tamanhos de array e ordem preservados; demais concorrentes inalterados.",
+  "sourceTableSha256": "32af2ec36ff316c42a35dc25d6f2df15bb90b9ff95360dbe071408588691fe5a",
+  "paths": [
+    {
+      "path": "RIVALS.aether.0.milestones.0.name",
+      "keys": [
+        "milestones",
+        0,
+        "name"
+      ],
+      "kind": "inst",
+      "sourceText": "MHRA scientific advice meeting",
+      "consumer": "apresentação de concorrentes e carregador Ada",
+      "target": "Consulta prévia à autoridade sanitária"
+    },
+    {
+      "path": "RIVALS.cyber.0.ceo.background",
+      "keys": [
+        "ceo",
+        "background"
+      ],
+      "kind": "inst",
+      "sourceText": "Former NCSC deputy director, GCHQ veteran. Sandhurst, Imperial cybersecurity fellowship.",
+      "consumer": "apresentação de concorrentes",
+      "target": "Ex-analista sênior de segurança cibernética do setor público. Formação em gestão de riscos e certificação setorial."
+    },
+    {
+      "path": "RIVALS.cyber.1.ceo.background",
+      "keys": [
+        "ceo",
+        "background"
+      ],
+      "kind": "inst",
+      "sourceText": "Former NCSC Netherlands, Europol cyber advisor. Built national threat detection infrastructure.",
+      "consumer": "apresentação de concorrentes",
+      "target": "Ex-analista de segurança cibernética de instituição financeira europeia. Assessor de riscos digitais e experiência em infraestrutura de detecção de ameaças."
+    },
+    {
+      "path": "PIVOT_RIVALS.aether.problem.desc",
+      "keys": [
+        "desc"
+      ],
+      "kind": "inst",
+      "sourceText": "NHS veteran team, clinical workflow experts",
+      "consumer": "apresentação de concorrentes em pivô",
+      "target": "Equipe experiente em rotinas administrativas da rede pública de saúde"
+    },
+    {
+      "path": "PIVOT_RIVALS.aether.problem.ceo.background",
+      "keys": [
+        "ceo",
+        "background"
+      ],
+      "kind": "inst",
+      "sourceText": "Former NHS England Chief Clinical Information Officer. 20 years as practicing physician before tech.",
+      "consumer": "apresentação de concorrentes em pivô",
+      "target": "Ex-coordenador de sistemas de informação da rede pública de saúde. Vinte anos em gestão de serviços antes de migrar para a tecnologia."
+    },
+    {
+      "path": "PIVOT_RIVALS.aether.problem.ceo.personality",
+      "keys": [
+        "ceo",
+        "personality"
+      ],
+      "kind": "clin",
+      "sourceText": "Clinician first, entrepreneur second. Every feature justified by patient outcomes. Trusted by NHS.",
+      "consumer": "apresentação de concorrentes em pivô",
+      "target": "Gestor primeiro, empreendedor depois. Cada recurso é justificado por ganhos de eficiência. Referência entre compradores da rede pública."
+    },
+    {
+      "path": "PIVOT_RIVALS.aether.problem.team.2.role",
+      "keys": [
+        "team",
+        2,
+        "role"
+      ],
+      "kind": "inst",
+      "sourceText": "VP NHS Sales",
+      "consumer": "apresentação de concorrentes em pivô",
+      "target": "Diretor de Vendas para a Rede Pública"
+    },
+    {
+      "path": "PIVOT_RIVALS.aether.problem.team.2.desc",
+      "keys": [
+        "team",
+        2,
+        "desc"
+      ],
+      "kind": "inst",
+      "sourceText": "Former NHS Digital, knows every trust",
+      "consumer": "apresentação de concorrentes em pivô",
+      "target": "Ex-gerente de compras públicas, conhece o ciclo de contratação da rede"
+    },
+    {
+      "path": "PIVOT_RIVALS.aether.problem.milestones.0.name",
+      "keys": [
+        "milestones",
+        0,
+        "name"
+      ],
+      "kind": "inst",
+      "sourceText": "NICE evidence review",
+      "consumer": "apresentação de concorrentes em pivô",
+      "target": "Avaliação de conformidade do órgão setorial"
+    },
+    {
+      "path": "PIVOT_RIVALS.aether.problem.milestones.1.name",
+      "keys": [
+        "milestones",
+        1,
+        "name"
+      ],
+      "kind": "inst",
+      "sourceText": "20 NHS trust deployments",
+      "consumer": "apresentação de concorrentes em pivô",
+      "target": "20 implantações em hospitais públicos"
+    },
+    {
+      "path": "PIVOT_RIVALS.aether.problem.strengths.0",
+      "keys": [
+        "strengths",
+        0
+      ],
+      "kind": "inst",
+      "sourceText": "Deep NHS relationships",
+      "consumer": "apresentação de concorrentes em pivô",
+      "target": "Relações consolidadas na rede pública"
+    },
+    {
+      "path": "PIVOT_RIVALS.aether.problem.weaknesses.1",
+      "keys": [
+        "weaknesses",
+        1
+      ],
+      "kind": "inst",
+      "sourceText": "NHS budget constraints",
+      "consumer": "apresentação de concorrentes em pivô",
+      "target": "Restrições orçamentárias da rede pública"
+    },
+    {
+      "path": "PIVOT_RIVALS.aether.customer.team.1.role",
+      "keys": [
+        "team",
+        1,
+        "role"
+      ],
+      "kind": "clin",
+      "sourceText": "Chief Medical Officer",
+      "consumer": "apresentação de concorrentes e troca de pivô",
+      "target": "Diretora de Bem-Estar"
+    },
+    {
+      "path": "PIVOT_RIVALS.aether.customer.team.1.desc",
+      "keys": [
+        "team",
+        1,
+        "desc"
+      ],
+      "kind": "real|clin",
+      "sourceText": "Former One Medical, consumer health credibility",
+      "consumer": "apresentação de concorrentes e troca de pivô",
+      "target": "Ex-rede de bem-estar digital, credibilidade junto ao consumidor"
+    },
+    {
+      "path": "PIVOT_RIVALS.aether.customer.weaknesses.0",
+      "keys": [
+        "weaknesses",
+        0
+      ],
+      "kind": "clin",
+      "sourceText": "Thin on clinical evidence",
+      "consumer": "apresentação de concorrentes e troca de pivô",
+      "target": "Pouca evidência de resultados"
+    }
+  ],
+  "objects": [
+    {
+      "path": "RIVALS.aether.0",
+      "id": "nexagen",
+      "sourceSha256": "8fe9e1915a867f92fd816af5be2dd4575ca729a25667dcc76500f7cce75fa4fd",
+      "replacesPaths": [
+        "RIVALS.aether.0.milestones.0.name"
+      ],
+      "value": {
+        "id": "nexagen",
+        "name": "NexoBio AI",
+        "style": "methodical",
+        "logo": "🧬",
+        "desc": "Equipe de pesquisa aplicada em organização de fluxo, com base em Campinas",
+        "scores": {
+          "sci": 18,
+          "dev": 12,
+          "mkt": 14
+        },
+        "status": "active",
+        "funded": "Série B",
+        "location": "Campinas, SP",
+        "founded": "2021",
+        "employees": 45,
+        "ceo": {
+          "name": "Dra. Eleanor Blackwood",
+          "photo": "👩‍🔬",
+          "background": "Ex-líder de grupo em instituto de pesquisa aplicada; doutorado em métodos quantitativos e publicações sobre eficiência de processos.",
+          "personality": "Pesquisadora rigorosa que aprendeu a dialogar com investidores. Exige evidência antes de qualquer promessa.",
+          "quote": "Não vendemos entusiasmo; entregamos processo. A operação precisa funcionar todos os dias."
+        },
+        "team": [
+          {
+            "role": "CSO",
+            "name": "Prof. James Thornton",
+            "desc": "Coordena grupo de pesquisa aplicada em métodos de organização"
+          },
+          {
+            "role": "CTO",
+            "name": "Priya Sharma",
+            "desc": "Ex-empresa de software de gestão, especialista em infraestrutura de dados"
+          },
+          {
+            "role": "Diretor de Parcerias",
+            "name": "Oliver Grant",
+            "desc": "Ex-empresa de distribuição, rede comercial consolidada"
+          }
+        ],
+        "funder": {
+          "name": "Helix Partners + Meridian Capital",
+          "type": "Investidores de tecnologia",
+          "raised": "R$ 65 milhões em Série B"
+        },
+        "milestones": [
+          {
+            "name": "Consulta prévia à autoridade sanitária",
+            "status": "complete",
+            "quarter": 3
+          },
+          {
+            "name": "Parceria comercial assinada",
+            "status": "in-progress",
+            "quarter": null
+          },
+          {
+            "name": "Primeiro projeto-piloto em operação",
+            "status": "planned",
+            "quarter": null
+          }
+        ],
+        "strengths": [
+          "Histórico de pesquisa aplicada",
+          "Relações comerciais consolidadas",
+          "Ecossistema de inovação"
+        ],
+        "weaknesses": [
+          "Lacunas de financiamento em tecnologia",
+          "Ciclo regulatório longo",
+          "Atrito entre cultura acadêmica e operação"
+        ]
+      }
+    },
+    {
+      "path": "RIVALS.cyber.0",
+      "id": "sentinelix",
+      "sourceSha256": "3abda0308ad1fff212caf44434d6385688027c7dc9386c957806797dacb63c09",
+      "replacesPaths": [
+        "RIVALS.cyber.0.ceo.background"
+      ],
+      "value": {
+        "id": "sentinelix",
+        "name": "SentinelIX",
+        "style": "methodical",
+        "logo": "🛡️",
+        "desc": "Equipe de segurança cibernética com contratos corporativos",
+        "scores": {
+          "sci": 14,
+          "dev": 16,
+          "mkt": 16
+        },
+        "status": "active",
+        "funded": "Série B",
+        "location": "Brasília, DF",
+        "founded": "2020",
+        "employees": 90,
+        "ceo": {
+          "name": "Cel. (Ref.) Richard Morrison",
+          "photo": "👨‍✈️",
+          "background": "Ex-analista sênior de segurança cibernética do setor público. Formação em gestão de riscos e certificação setorial.",
+          "personality": "Precisão operacional com ritmo de startup. Trata cada contrato como uma missão. A experiência institucional abre portas.",
+          "quote": "Ameaças sofisticadas exigem defesa disciplinada. Segurança não é teatro."
+        },
+        "team": [
+          {
+            "role": "CTO",
+            "name": "Dra. Sarah Webb",
+            "desc": "Ex-equipe técnica de segurança de grande banco, segurança de IA e ML"
+          },
+          {
+            "role": "Diretor de Relações Governamentais",
+            "name": "Robert Thompson",
+            "desc": "Ex-integrador de sistemas, conhece o ciclo de compras públicas"
+          },
+          {
+            "role": "Diretor Científico",
+            "name": "Dr. Michael Chen",
+            "desc": "Laboratório de pesquisa em segurança, análise de vulnerabilidades"
+          }
+        ],
+        "funder": {
+          "name": "Aceleradora Setorial + Shield Capital",
+          "type": "Estratégico + VC",
+          "raised": "R$ 55 milhões em Série B"
+        },
+        "milestones": [
+          {
+            "name": "Catálogo de compras públicas concluído",
+            "status": "complete",
+            "quarter": 2
+          },
+          {
+            "name": "Contrato corporativo assinado",
+            "status": "complete",
+            "quarter": 4
+          },
+          {
+            "name": "Parceria internacional em andamento",
+            "status": "in-progress",
+            "quarter": null
+          }
+        ],
+        "strengths": [
+          "Relações com compradores públicos",
+          "Equipe com certificações",
+          "Credibilidade e confiança"
+        ],
+        "weaknesses": [
+          "Ciclos de venda longos",
+          "Custo de conformidade",
+          "Disputa por talentos"
+        ]
+      }
+    },
+    {
+      "path": "RIVALS.cyber.1",
+      "id": "cyberfortress",
+      "sourceSha256": "0b0e40dbeb7e8fec4e73a3ceddfe880b7ae287029e20877f086c2adaf82394aa",
+      "replacesPaths": [
+        "RIVALS.cyber.1.ceo.background"
+      ],
+      "value": {
+        "id": "cyberfortress",
+        "name": "CyberFortress",
+        "style": "cautious",
+        "logo": "🏰",
+        "desc": "Pragmatismo operacional, base de clientes ampla",
+        "scores": {
+          "sci": 16,
+          "dev": 14,
+          "mkt": 12
+        },
+        "status": "active",
+        "funded": "Série A",
+        "location": "São Paulo, SP",
+        "founded": "2019",
+        "employees": 45,
+        "ceo": {
+          "name": "Dr. Erik van der Berg",
+          "photo": "👨‍💻",
+          "background": "Ex-analista de segurança cibernética de instituição financeira europeia. Assessor de riscos digitais e experiência em infraestrutura de detecção de ameaças.",
+          "personality": "Franqueza direta. Diz ao cliente exatamente o que está errado. Sem discurso de venda, apenas fatos.",
+          "quote": "Teatro de segurança é pior do que nenhuma segurança. Só vendemos o que funciona de fato."
+        },
+        "team": [
+          {
+            "role": "CTO",
+            "name": "Dra. Anna de Vries",
+            "desc": "Universidade técnica, criptografia e sistemas seguros"
+          },
+          {
+            "role": "Diretor de Engenharia",
+            "name": "Peter Jansen",
+            "desc": "Ex-marketplace global, segurança em mais de 1 milhão de transações por dia"
+          },
+          {
+            "role": "Diretor de Vendas Internacionais",
+            "name": "Maria Schmidt",
+            "desc": "Ex-empresa de software corporativo, conhece o mercado europeu"
+          }
+        ],
+        "funder": {
+          "name": "Nordic Ventures + Summit Peak Capital",
+          "type": "VC europeu",
+          "raised": "R$ 30 milhões em Série A"
+        },
+        "milestones": [
+          {
+            "name": "Plataforma de conformidade setorial",
+            "status": "complete",
+            "quarter": 3
+          },
+          {
+            "name": "10 clientes de infraestrutura crítica",
+            "status": "in-progress",
+            "quarter": null
+          },
+          {
+            "name": "Expansão nacional",
+            "status": "planned",
+            "quarter": null
+          }
+        ],
+        "strengths": [
+          "Experiência em conformidade setorial",
+          "Foco em infraestrutura crítica",
+          "Marca confiável"
+        ],
+        "weaknesses": [
+          "Presença limitada fora da Europa",
+          "Escala menor que concorrentes globais",
+          "Abordagem comercial conservadora"
+        ]
+      }
+    },
+    {
+      "path": "PIVOT_RIVALS.aether.problem",
+      "id": "clinicalminds",
+      "sourceSha256": "0b15cd05c15243acbbf9279690b3388de1390ccb13e86e98391e99e1d419185c",
+      "replacesPaths": [
+        "PIVOT_RIVALS.aether.problem.desc",
+        "PIVOT_RIVALS.aether.problem.ceo.background",
+        "PIVOT_RIVALS.aether.problem.ceo.personality",
+        "PIVOT_RIVALS.aether.problem.team.2.role",
+        "PIVOT_RIVALS.aether.problem.team.2.desc",
+        "PIVOT_RIVALS.aether.problem.milestones.0.name",
+        "PIVOT_RIVALS.aether.problem.milestones.1.name",
+        "PIVOT_RIVALS.aether.problem.strengths.0",
+        "PIVOT_RIVALS.aether.problem.weaknesses.1"
+      ],
+      "value": {
+        "id": "clinicalminds",
+        "name": "FluxoMinds",
+        "style": "methodical",
+        "logo": "🗂️",
+        "desc": "Equipe experiente em rotinas administrativas da rede pública de saúde",
+        "scores": {
+          "sci": 16,
+          "dev": 14,
+          "mkt": 14
+        },
+        "status": "active",
+        "funded": "Série B",
+        "location": "São Paulo, SP",
+        "founded": "2019",
+        "employees": 65,
+        "ceo": {
+          "name": "Dr. James Okonkwo",
+          "photo": "👨‍💼",
+          "background": "Ex-coordenador de sistemas de informação da rede pública de saúde. Vinte anos em gestão de serviços antes de migrar para a tecnologia.",
+          "personality": "Gestor primeiro, empreendedor depois. Cada recurso é justificado por ganhos de eficiência. Referência entre compradores da rede pública.",
+          "quote": "Gestores não querem software que substitua sua equipe. Querem ferramentas que organizem o trabalho."
+        },
+        "team": [
+          {
+            "role": "CTO",
+            "name": "Dra. Priya Sharma",
+            "desc": "Ex-empresa de software de gestão, especialista em fluxos administrativos"
+          },
+          {
+            "role": "Diretor de Operações",
+            "name": "Prof. Richard Blackwood",
+            "desc": "Referência em gestão de serviços, atua em projetos de melhoria contínua"
+          },
+          {
+            "role": "Diretor de Vendas para a Rede Pública",
+            "name": "Sarah Mitchell",
+            "desc": "Ex-gerente de compras públicas, conhece o ciclo de contratação da rede"
+          }
+        ],
+        "funder": {
+          "name": "Helix Partners + Horizonte Ventures",
+          "type": "Investidores de tecnologia",
+          "raised": "R$ 45 milhões em Série B"
+        },
+        "milestones": [
+          {
+            "name": "Avaliação de conformidade do órgão setorial",
+            "status": "complete",
+            "quarter": 2
+          },
+          {
+            "name": "20 implantações em hospitais públicos",
+            "status": "in-progress",
+            "quarter": null
+          },
+          {
+            "name": "Expansão para a rede privada",
+            "status": "planned",
+            "quarter": null
+          }
+        ],
+        "strengths": [
+          "Relações consolidadas na rede pública",
+          "Credibilidade administrativa",
+          "Abordagem baseada em dados operacionais"
+        ],
+        "weaknesses": [
+          "Ciclos de venda longos",
+          "Restrições orçamentárias da rede pública",
+          "Presença internacional limitada"
+        ]
+      }
+    },
+    {
+      "path": "PIVOT_RIVALS.aether.customer",
+      "id": "wellnessai",
+      "sourceSha256": "436becebe612c2b73ba9cfca0f86dc6f5444bfa04eebb844f0d07620a5889b9c",
+      "value": {
+        "id": "wellnessai",
+        "name": "WellnessAI",
+        "style": "aggressive",
+        "logo": "🧘",
+        "desc": "Bem-estar digital para consumidores, crescimento com capital de risco",
+        "scores": {
+          "sci": 10,
+          "dev": 16,
+          "mkt": 22
+        },
+        "status": "active",
+        "funded": "Série C",
+        "location": "São Paulo, SP",
+        "founded": "2020",
+        "employees": 180,
+        "ceo": {
+          "name": "Dr. Maya Patel",
+          "photo": "👩‍💼",
+          "background": "Ex-diretora de produto de empresa de bem-estar digital, formação em ciências do comportamento. Construiu produtos usados por milhões de consumidores.",
+          "personality": "Líder de crescimento obcecada pelo consumidor. Testa tudo com A/B. Hoje é mais marketing do que ciência.",
+          "quote": "Bem-estar é um produto de consumo. Não construímos para especialistas, construímos para as pessoas."
+        },
+        "team": [
+          {
+            "role": "CTO",
+            "name": "Jason Liu",
+            "desc": "Ex-aplicativo de bem-estar, escala para milhões de downloads"
+          },
+          {
+            "role": "Diretora de Bem-Estar",
+            "name": "Dr. Sarah Cohen",
+            "desc": "Ex-rede de bem-estar digital, credibilidade junto ao consumidor"
+          },
+          {
+            "role": "Diretor de Crescimento",
+            "name": "Marcus Johnson",
+            "desc": "Ex-empresa de assinaturas, especialista em crescimento por assinatura"
+          }
+        ],
+        "funder": {
+          "name": "Catalyst Partners + Summit Ventures",
+          "type": "Fundos de capital de risco em tecnologia de consumo",
+          "raised": "R$ 150 milhões em Série C"
+        },
+        "milestones": [
+          {
+            "name": "5 milhões de usuários ativos",
+            "status": "complete",
+            "quarter": 3
+          },
+          {
+            "name": "Contratos de bem-estar com empregadores",
+            "status": "in-progress",
+            "quarter": null
+          },
+          {
+            "name": "Expansão internacional",
+            "status": "planned",
+            "quarter": null
+          }
+        ],
+        "strengths": [
+          "Tração massiva junto ao consumidor",
+          "Marca forte",
+          "Receita por assinatura"
+        ],
+        "weaknesses": [
+          "Pouca evidência de resultados",
+          "Alta taxa de cancelamento",
+          "Escrutínio regulatório à vista"
+        ]
+      },
+      "replacesPaths": [
+        "PIVOT_RIVALS.aether.customer.team.1.role",
+        "PIVOT_RIVALS.aether.customer.team.1.desc",
+        "PIVOT_RIVALS.aether.customer.weaknesses.0"
+      ]
+    }
+  ]
+}

@@ -231,11 +231,11 @@
     "strings": {}
   },
   "BMC_DATA": {
-    "classification": "Tradução dos perfis completos aether, vanguard, quant, dream, cyber, terra, legal, edu, voed, arene, sorgente, avam. Seletores de remoção e marcador funcional [NEW] preservados. Contexto britânico original; adaptação brasileira pendente.",
+    "classification": "Tradução dos perfis completos aether, vanguard, quant, dream, cyber, terra, legal, edu, voed, arene, sorgente, avam. Seletores de remoção e marcador funcional [NEW] preservados. C2 adaptou os 45 caminhos inventariados; os demais textos históricos permanecem pendentes de adaptação brasileira.",
     "strings": {
       "[\"aether\",\"initial\",\"keyPartners\",0]": {
         "source": "NHS Digital (data access agreements)",
-        "target": "NHS Digital (acordos de acesso a dados)"
+        "target": "Parceiros de interoperabilidade de dados"
       },
       "[\"aether\",\"initial\",\"keyPartners\",1]": {
         "source": "University hospital research partners (Oxford, Cambridge, Imperial)",
@@ -263,11 +263,11 @@
       },
       "[\"aether\",\"initial\",\"keyActivities\",1]": {
         "source": "Clinical validation studies with NHS partners",
-        "target": "Estudos de validação clínica com parceiros do NHS"
+        "target": "Estudos de validação operacional com parceiros setoriais"
       },
       "[\"aether\",\"initial\",\"keyActivities\",2]": {
         "source": "Regulatory compliance (MHRA, CE marking, UKCA)",
-        "target": "Conformidade regulatória (MHRA, marcação CE, UKCA)"
+        "target": "Conformidade regulatória e certificação setorial"
       },
       "[\"aether\",\"initial\",\"keyActivities\",3]": {
         "source": "Integration with hospital IT systems",
@@ -291,7 +291,7 @@
       },
       "[\"aether\",\"initial\",\"keyResources\",2]": {
         "source": "Medical advisory board (NHS consultants)",
-        "target": "Conselho consultivo médico (especialistas do NHS)"
+        "target": "Conselho consultivo setorial"
       },
       "[\"aether\",\"initial\",\"keyResources\",3]": {
         "source": "Regulatory expertise and documentation",
@@ -299,7 +299,7 @@
       },
       "[\"aether\",\"initial\",\"keyResources\",4]": {
         "source": "HIPAA/NHS Data Security toolkit compliance",
-        "target": "Conformidade com HIPAA e NHS Data Security toolkit"
+        "target": "Conformidade com normas de segurança da informação"
       },
       "[\"aether\",\"initial\",\"keyResources\",5]": {
         "source": "GPU compute infrastructure",
@@ -315,7 +315,7 @@
       },
       "[\"aether\",\"initial\",\"valueProposition\",2]": {
         "source": "Faster triage in overstretched NHS trusts",
-        "target": "Triagem mais rápida em organizações hospitalares sobrecarregadas do NHS"
+        "target": "Fluxos administrativos mais ágeis em organizações sobrecarregadas"
       },
       "[\"aether\",\"initial\",\"valueProposition\",3]": {
         "source": "Frees clinician time for complex cases",
@@ -351,19 +351,19 @@
       },
       "[\"aether\",\"initial\",\"channels\",0]": {
         "source": "Direct sales to NHS procurement teams",
-        "target": "Vendas diretas às equipes de compras do NHS"
+        "target": "Vendas diretas às equipes de compras"
       },
       "[\"aether\",\"initial\",\"channels\",1]": {
         "source": "NHS Innovation Accelerator programme",
-        "target": "Programa NHS Innovation Accelerator"
+        "target": "Programa de aceleração de inovação setorial"
       },
       "[\"aether\",\"initial\",\"channels\",2]": {
         "source": "NHSX/NHS Transformation Directorate",
-        "target": "NHSX/NHS Transformation Directorate"
+        "target": "Diretoria de transformação digital setorial"
       },
       "[\"aether\",\"initial\",\"channels\",3]": {
         "source": "Medical conference presence (NHS Expo, HIMSS)",
-        "target": "Participação em congressos médicos (NHS Expo, HIMSS)"
+        "target": "Presença em congressos setoriais"
       },
       "[\"aether\",\"initial\",\"channels\",4]": {
         "source": "Academic publication and peer review",
@@ -375,11 +375,11 @@
       },
       "[\"aether\",\"initial\",\"customerSegments\",0]": {
         "source": "NHS acute hospital trusts",
-        "target": "Organizações hospitalares do NHS para atendimento de casos agudos"
+        "target": "Organizações de alta complexidade"
       },
       "[\"aether\",\"initial\",\"customerSegments\",1]": {
         "source": "NHS mental health trusts",
-        "target": "Organizações de saúde mental do NHS"
+        "target": "Organizações de cuidado continuado"
       },
       "[\"aether\",\"initial\",\"customerSegments\",2]": {
         "source": "Private hospital groups (Nuffield, Spire, HCA)",
@@ -447,11 +447,11 @@
       },
       "[\"aether\",\"milestoneUpdates\",1,\"channels\",0]": {
         "source": "NHS Innovation Accelerator acceptance [NEW]",
-        "target": "Aceitação no NHS Innovation Accelerator [NEW]"
+        "target": "Aceitação em programa de aceleração setorial [NEW]"
       },
       "[\"aether\",\"milestoneUpdates\",2,\"customerSegments\",0]": {
         "source": "First NHS acute trust deployed [NEW]",
-        "target": "Primeira implantação em organização hospitalar do NHS para casos agudos [NEW]"
+        "target": "Primeira organização de alta complexidade implantada [NEW]"
       },
       "[\"aether\",\"milestoneUpdates\",2,\"revenueStreams\",0]": {
         "source": "Live revenue from pilot trust [NEW]",
@@ -467,7 +467,7 @@
       },
       "[\"aether\",\"milestoneUpdates\",3,\"customerSegments\",0]": {
         "source": "5+ NHS trusts deployed [NEW]",
-        "target": "Implantação em 5+ organizações hospitalares do NHS [NEW]"
+        "target": "Implantação em 5+ organizações do setor [NEW]"
       },
       "[\"aether\",\"milestoneUpdates\",3,\"customerSegments\",1]": {
         "source": "First ICS-wide deal [NEW]",
@@ -479,27 +479,27 @@
       },
       "[\"aether\",\"milestoneUpdates\",3,\"channels\",0]": {
         "source": "NHS procurement framework listed [NEW]",
-        "target": "Inclusão no sistema de compras do NHS [NEW]"
+        "target": "Inclusão em cadastro de compras do setor [NEW]"
       },
       "[\"aether\",\"milestoneUpdates\",3,\"keyPartners\",0]": {
         "source": "Strategic NHS England relationship [NEW]",
-        "target": "Relacionamento estratégico com NHS England [NEW]"
+        "target": "Relacionamento estratégico com a rede pública de saúde [NEW]"
       },
       "[\"aether\",\"pivots\",\"wellness\",\"trigger\"]": {
         "source": "Competitor wins NHS contract / Regulatory delays",
-        "target": "Concorrente conquista contrato com o NHS / Atrasos regulatórios"
+        "target": "Concorrente conquista contrato público / Atrasos regulatórios"
       },
       "[\"aether\",\"pivots\",\"wellness\",\"name\"]": {
         "source": "NHS → Private Wellness Market",
-        "target": "NHS → Mercado privado de bem-estar"
+        "target": "Rede pública → Mercado privado de bem-estar"
       },
       "[\"aether\",\"pivots\",\"wellness\",\"changes\",\"keyPartners\",\"remove\",0]": {
         "source": "NHS Digital (data access agreements)",
-        "target": "NHS Digital (acordos de acesso a dados)"
+        "target": "Parceiros de interoperabilidade de dados"
       },
       "[\"aether\",\"pivots\",\"wellness\",\"changes\",\"keyPartners\",\"remove\",1]": {
         "source": "NHSX/NHS Transformation Directorate",
-        "target": "NHSX/NHS Transformation Directorate"
+        "target": "Diretoria de transformação digital setorial"
       },
       "[\"aether\",\"pivots\",\"wellness\",\"changes\",\"keyPartners\",\"add\",0]": {
         "source": "Consumer health app platforms (Apple Health, Google Fit) [NEW]",
@@ -519,11 +519,11 @@
       },
       "[\"aether\",\"pivots\",\"wellness\",\"changes\",\"keyActivities\",\"remove\",0]": {
         "source": "Clinical validation studies with NHS partners",
-        "target": "Estudos de validação clínica com parceiros do NHS"
+        "target": "Estudos de validação operacional com parceiros setoriais"
       },
       "[\"aether\",\"pivots\",\"wellness\",\"changes\",\"keyActivities\",\"remove\",1]": {
         "source": "Regulatory compliance (MHRA, CE marking, UKCA)",
-        "target": "Conformidade regulatória (MHRA, marcação CE, UKCA)"
+        "target": "Conformidade regulatória e certificação setorial"
       },
       "[\"aether\",\"pivots\",\"wellness\",\"changes\",\"keyActivities\",\"add\",0]": {
         "source": "Consumer app development & UX [NEW]",
@@ -543,7 +543,7 @@
       },
       "[\"aether\",\"pivots\",\"wellness\",\"changes\",\"keyResources\",\"remove\",0]": {
         "source": "Medical advisory board (NHS consultants)",
-        "target": "Conselho consultivo médico (especialistas do NHS)"
+        "target": "Conselho consultivo setorial"
       },
       "[\"aether\",\"pivots\",\"wellness\",\"changes\",\"keyResources\",\"remove\",1]": {
         "source": "Regulatory expertise and documentation",
@@ -563,7 +563,7 @@
       },
       "[\"aether\",\"pivots\",\"wellness\",\"changes\",\"valueProposition\",\"remove\",0]": {
         "source": "Faster triage in overstretched NHS trusts",
-        "target": "Triagem mais rápida em organizações hospitalares sobrecarregadas do NHS"
+        "target": "Fluxos administrativos mais ágeis em organizações sobrecarregadas"
       },
       "[\"aether\",\"pivots\",\"wellness\",\"changes\",\"valueProposition\",\"remove\",1]": {
         "source": "Audit trail for clinical governance",
@@ -611,11 +611,11 @@
       },
       "[\"aether\",\"pivots\",\"wellness\",\"changes\",\"channels\",\"remove\",0]": {
         "source": "Direct sales to NHS procurement teams",
-        "target": "Vendas diretas às equipes de compras do NHS"
+        "target": "Vendas diretas às equipes de compras"
       },
       "[\"aether\",\"pivots\",\"wellness\",\"changes\",\"channels\",\"remove\",1]": {
         "source": "NHS Innovation Accelerator programme",
-        "target": "Programa NHS Innovation Accelerator"
+        "target": "Programa de aceleração de inovação setorial"
       },
       "[\"aether\",\"pivots\",\"wellness\",\"changes\",\"channels\",\"add\",0]": {
         "source": "App Store & Google Play [NEW]",
@@ -635,11 +635,11 @@
       },
       "[\"aether\",\"pivots\",\"wellness\",\"changes\",\"customerSegments\",\"remove\",0]": {
         "source": "NHS acute hospital trusts",
-        "target": "Organizações hospitalares do NHS para atendimento de casos agudos"
+        "target": "Organizações de alta complexidade"
       },
       "[\"aether\",\"pivots\",\"wellness\",\"changes\",\"customerSegments\",\"remove\",1]": {
         "source": "NHS mental health trusts",
-        "target": "Organizações de saúde mental do NHS"
+        "target": "Organizações de cuidado continuado"
       },
       "[\"aether\",\"pivots\",\"wellness\",\"changes\",\"customerSegments\",\"remove\",2]": {
         "source": "GP federations and primary care networks",
@@ -1527,7 +1527,7 @@
       },
       "[\"quant\",\"initial\",\"keyActivities\",3]": {
         "source": "Regulatory reporting (MiFID II, FCA)",
-        "target": "Relatórios regulatórios (MiFID II, FCA)"
+        "target": "Relatórios regulatórios (normas setoriais)"
       },
       "[\"quant\",\"initial\",\"keyActivities\",4]": {
         "source": "Low-latency infrastructure optimisation",
@@ -1691,7 +1691,7 @@
       },
       "[\"quant\",\"milestoneUpdates\",1,\"keyResources\",0]": {
         "source": "FCA authorisation secured [NEW]",
-        "target": "Autorização da FCA obtida [NEW]"
+        "target": "Autorização regulatória obtida [NEW]"
       },
       "[\"quant\",\"milestoneUpdates\",1,\"keyActivities\",0]": {
         "source": "Risk framework validated [NEW]",
@@ -1983,7 +1983,7 @@
       },
       "[\"quant\",\"pivots\",\"crypto\",\"changes\",\"keyActivities\",\"remove\",0]": {
         "source": "Regulatory reporting (MiFID II, FCA)",
-        "target": "Relatórios regulatórios (MiFID II, FCA)"
+        "target": "Relatórios regulatórios (normas setoriais)"
       },
       "[\"quant\",\"pivots\",\"crypto\",\"changes\",\"keyActivities\",\"add\",0]": {
         "source": "Multi-chain integration [NEW]",
@@ -2763,7 +2763,7 @@
       },
       "[\"cyber\",\"initial\",\"keyPartners\",5]": {
         "source": "NCSC (National Cyber Security Centre)",
-        "target": "NCSC (National Cyber Security Centre)"
+        "target": "Certificadora setorial de segurança cibernética"
       },
       "[\"cyber\",\"initial\",\"keyActivities\",0]": {
         "source": "Threat detection model development",
@@ -2803,7 +2803,7 @@
       },
       "[\"cyber\",\"initial\",\"keyResources\",3]": {
         "source": "NCSC partnerships",
-        "target": "Parcerias com o NCSC"
+        "target": "Parcerias com certificadoras setoriais"
       },
       "[\"cyber\",\"initial\",\"keyResources\",4]": {
         "source": "SOC 2 Type II certification",
@@ -2867,7 +2867,7 @@
       },
       "[\"cyber\",\"initial\",\"channels\",2]": {
         "source": "NCSC recommendations",
-        "target": "Recomendações do NCSC"
+        "target": "Recomendações de segurança setoriais"
       },
       "[\"cyber\",\"initial\",\"channels\",3]": {
         "source": "Cyber insurance partnerships",
@@ -2891,7 +2891,7 @@
       },
       "[\"cyber\",\"initial\",\"customerSegments\",2]": {
         "source": "Healthcare organisations (NHS trusts)",
-        "target": "Organizações de saúde (NHS trusts)"
+        "target": "Organizações de saúde e bem-estar"
       },
       "[\"cyber\",\"initial\",\"customerSegments\",3]": {
         "source": "Government departments",
@@ -2951,7 +2951,7 @@
       },
       "[\"cyber\",\"milestoneUpdates\",1,\"valueProposition\",0]": {
         "source": "NCSC-validated detection rates [NEW]",
-        "target": "Taxas de detecção validadas pelo NCSC [NEW]"
+        "target": "Taxas de detecção validadas por certificadora setorial [NEW]"
       },
       "[\"cyber\",\"milestoneUpdates\",1,\"keyResources\",0]": {
         "source": "SOC 2 Type II certified [NEW]",
@@ -3559,7 +3559,7 @@
       },
       "[\"terra\",\"initial\",\"revenueStreams\",3]": {
         "source": "Research grants (Innovate UK, UKRI)",
-        "target": "Recursos não reembolsáveis para pesquisa (Innovate UK, UKRI)"
+        "target": "Recursos não reembolsáveis para pesquisa (agências de fomento)"
       },
       "[\"terra\",\"initial\",\"revenueStreams\",4]": {
         "source": "Government contracts",
@@ -3571,7 +3571,7 @@
       },
       "[\"terra\",\"milestoneUpdates\",1,\"keyResources\",0]": {
         "source": "Innovate UK grant secured [NEW]",
-        "target": "Recursos não reembolsáveis da Innovate UK obtidos [NEW]"
+        "target": "Recurso não reembolsável de agência de fomento obtido [NEW]"
       },
       "[\"terra\",\"milestoneUpdates\",1,\"keyPartners\",0]": {
         "source": "Met Office data partnership [NEW]",
@@ -4223,7 +4223,7 @@
       },
       "[\"legal\",\"milestoneUpdates\",2,\"customerSegments\",0]": {
         "source": "First FTSE 100 legal dept customer [NEW]",
-        "target": "Primeiro departamento jurídico de empresa do FTSE 100 como cliente [NEW]"
+        "target": "Primeiro departamento jurídico de grande empresa como cliente [NEW]"
       },
       "[\"legal\",\"milestoneUpdates\",2,\"revenueStreams\",0]": {
         "source": "£500k ARR milestone [NEW]",
@@ -6515,7 +6515,7 @@
       },
       "[\"sorgente\",\"initial\",\"valueProposition\",3]": {
         "source": "Reaches people the NHS waiting list cannot",
-        "target": "Alcança pessoas que a fila de espera do NHS não consegue atender"
+        "target": "Alcança pessoas fora das filas do sistema público"
       },
       "[\"sorgente\",\"initial\",\"valueProposition\",4]": {
         "source": "Free tier lowers the barrier to start",
@@ -6835,11 +6835,11 @@
       },
       "[\"sorgente\",\"pivots\",\"clinical\",\"changes\",\"keyPartners\",\"add\",0]": {
         "source": "NHS trusts and integrated care boards [NEW]",
-        "target": "NHS trusts e conselhos de atenção integrada [NEW]"
+        "target": "Organizações públicas e consórcios de atenção integrada [NEW]"
       },
       "[\"sorgente\",\"pivots\",\"clinical\",\"changes\",\"keyPartners\",\"add\",1]": {
         "source": "NICE and evidence-assessment bodies [NEW]",
-        "target": "NICE e entidades de avaliação de evidências [NEW]"
+        "target": "Agências de avaliação de evidências [NEW]"
       },
       "[\"sorgente\",\"pivots\",\"clinical\",\"changes\",\"keyPartners\",\"add\",2]": {
         "source": "App-assessment services (ORCHA) [NEW]",
@@ -6939,7 +6939,7 @@
       },
       "[\"sorgente\",\"pivots\",\"clinical\",\"changes\",\"customerSegments\",\"add\",0]": {
         "source": "NHS services and ICBs [NEW]",
-        "target": "Serviços do NHS e conselhos de atenção integrada (ICBs) [NEW]"
+        "target": "Serviços públicos e consórcios de atenção integrada [NEW]"
       },
       "[\"sorgente\",\"pivots\",\"clinical\",\"changes\",\"customerSegments\",\"add\",1]": {
         "source": "Insurers' clinical teams [NEW]",
@@ -7399,7 +7399,7 @@
       },
       "[\"avam\",\"pivots\",\"assurance\",\"changes\",\"keyPartners\",\"add\",1]": {
         "source": "Standards and security bodies (NCSC-facing) [NEW]",
-        "target": "Entidades de normalização e segurança (em interlocução com o NCSC) [NEW]"
+        "target": "Entidades de normalização e segurança setoriais [NEW]"
       },
       "[\"avam\",\"pivots\",\"assurance\",\"changes\",\"keyPartners\",\"add\",2]": {
         "source": "Regulated-sector buyers [NEW]",
@@ -14979,11 +14979,11 @@
       },
       "[\"aether\",\"current\",\"name\"]": {
         "source": "NHS & Public Health",
-        "target": "NHS e saúde pública"
+        "target": "Rede pública de saúde"
       },
       "[\"aether\",\"current\",\"description\"]": {
         "source": "NHS trusts and public health bodies seeking AI-powered diagnostics and drug discovery tools",
-        "target": "Organizações do NHS e órgãos de saúde pública que buscam ferramentas de diagnóstico e descoberta de medicamentos com IA"
+        "target": "Organizações da rede pública de saúde que buscam apoio administrativo e organização de fluxo com IA"
       },
       "[\"quant\",\"current\",\"name\"]": {
         "source": "Boutique Trading Firms",
@@ -15019,7 +15019,7 @@
       },
       "[\"legal\",\"current\",\"name\"]": {
         "source": "UK Law Firms",
-        "target": "Escritórios de advocacia do Reino Unido"
+        "target": "Escritórios de advocacia nacionais"
       },
       "[\"legal\",\"current\",\"description\"]": {
         "source": "Law firms seeking AI-powered contract analysis and legal research tools",
@@ -15027,7 +15027,7 @@
       },
       "[\"edu\",\"current\",\"name\"]": {
         "source": "UK Schools",
-        "target": "Escolas do Reino Unido"
+        "target": "Escolas nacionais"
       },
       "[\"edu\",\"current\",\"description\"]": {
         "source": "Primary and secondary schools seeking AI-powered personalized learning tools",
@@ -15095,7 +15095,7 @@
       },
       "[\"aether\",\"alternatives\",0,\"name\"]": {
         "source": "Pharma Partnerships",
-        "target": "Parcerias farmacêuticas"
+        "target": "Licenciamento empresarial"
       },
       "[\"aether\",\"alternatives\",1,\"name\"]": {
         "source": "Private Healthcare",
@@ -15103,7 +15103,7 @@
       },
       "[\"aether\",\"alternatives\",2,\"name\"]": {
         "source": "Diagnostic Platform",
-        "target": "Plataforma de diagnóstico"
+        "target": "Plataforma de organização de fluxos"
       },
       "[\"quant\",\"alternatives\",0,\"name\"]": {
         "source": "Investment Banks",
@@ -15207,7 +15207,7 @@
       },
       "[\"sorgente\",\"alternatives\",1,\"description\"]": {
         "source": "Take the product through trials to a bar the NHS and insurers accept, and into care pathways",
-        "target": "Levar o produto por ensaios até o padrão aceito pelo NHS e seguradoras, integrando-o a percursos de cuidado."
+        "target": "Levar o produto por testes até o padrão aceito pela rede pública e por operadoras, integrando-o a rotinas de bem-estar."
       },
       "[\"sorgente\",\"alternatives\",2,\"description\"]": {
         "source": "Narrow from broad wellbeing to one difficulty, such as sleep or menopause, done better than anyone",
@@ -15235,19 +15235,19 @@
       },
       "[\"cyber\",\"alternatives\",2,\"description\"]": {
         "source": "Government departments, NHS, and critical national infrastructure – sticky but slow",
-        "target": "Órgãos governamentais, NHS e infraestrutura nacional crítica — estável, mas lento."
+        "target": "Órgãos públicos e infraestrutura nacional crítica — estável, mas lento."
       },
       "[\"aether\",\"alternatives\",0,\"description\"]": {
         "source": "License your AI platform to pharma for drug discovery, trading independence for funding",
-        "target": "Licenciar sua plataforma de IA à indústria farmacêutica para descoberta de medicamentos, trocando independência por financiamento."
+        "target": "Licenciar sua plataforma de IA a grandes empresas de tecnologia, trocando independência por financiamento."
       },
       "[\"aether\",\"alternatives\",1,\"description\"]": {
         "source": "Private healthcare providers who can move faster and pay more than NHS",
-        "target": "Prestadores privados de saúde que podem avançar mais rápido e pagar mais que o NHS."
+        "target": "Prestadores privados de saúde que podem avançar mais rápido e pagar mais que a rede pública."
       },
       "[\"aether\",\"alternatives\",2,\"description\"]": {
         "source": "Focus on AI diagnostics rather than drug discovery – faster regulatory path",
-        "target": "Focar em diagnóstico com IA, em vez de descoberta de medicamentos — percurso regulatório mais rápido."
+        "target": "Focar em organização de fluxos com IA, em vez de licenciamento de tecnologia — percurso regulatório mais rápido."
       },
       "[\"quant\",\"alternatives\",0,\"description\"]": {
         "source": "Large investment banks with bigger budgets but longer procurement and compliance",
@@ -15383,15 +15383,15 @@
       },
       "[\"aether\",\"alternatives\",0,\"shortDesc\"]": {
         "source": "Partner with pharmaceutical companies for drug discovery",
-        "target": "Fazer parceria com farmacêuticas para descoberta de medicamentos."
+        "target": "Licenciar a plataforma para grandes empresas de tecnologia."
       },
       "[\"aether\",\"alternatives\",1,\"shortDesc\"]": {
         "source": "Private hospitals and clinics",
-        "target": "Hospitais e clínicas privadas."
+        "target": "Redes privadas de bem-estar e serviços."
       },
       "[\"aether\",\"alternatives\",2,\"shortDesc\"]": {
         "source": "Pivot from therapeutics to diagnostics",
-        "target": "Fazer um pivô de terapêutica para diagnóstico."
+        "target": "Fazer um pivô de serviços para uma plataforma de organização de fluxos."
       },
       "[\"quant\",\"alternatives\",0,\"shortDesc\"]": {
         "source": "Tier 1 and 2 investment banks",
@@ -15523,7 +15523,7 @@
       },
       "[\"aether\",\"alternatives\",0,\"teamGap\"]": {
         "source": "Need pharma BD experience or advisor",
-        "target": "Necessita de experiência em desenvolvimento de negócios farmacêuticos ou assessoria"
+        "target": "Necessita de experiência em desenvolvimento de negócios ou assessoria"
       },
       "[\"aether\",\"alternatives\",2,\"teamGap\"]": {
         "source": "Would need to refocus research capabilities",
@@ -15995,7 +15995,7 @@
       },
       "[\"sorgente\",\"current\",\"levels\",0,\"insight\"]": {
         "source": "NHS waiting lists push people to look elsewhere and employers are spending on staff wellbeing. Cost to reach is low, and a published study travels further than an advert.",
-        "target": "Filas de espera do NHS levam as pessoas a buscar alternativas e empregadores gastam com o bem-estar dos funcionários. O custo de alcance é baixo, e um estudo publicado vai mais longe do que um anúncio."
+        "target": "Filas de espera da rede pública levam as pessoas a buscar alternativas, e empregadores gastam com bem-estar. O custo de alcance é baixo, e um estudo publicado vai mais longe do que um anúncio."
       },
       "[\"sorgente\",\"current\",\"levels\",1,\"insight\"]": {
         "source": "The stressed and sleepless, the mid-life reassessor, the quietly struggling. They adopt on evidence and a friend's word and distrust hype.",
@@ -16055,23 +16055,23 @@
       },
       "[\"aether\",\"current\",\"levels\",0,\"insight\"]": {
         "source": "£2.1B UK healthcare AI market. NHS is price-sensitive but huge. Fragmented across 200+ trusts.",
-        "target": "Mercado de AI para saúde no UK de £2.1B. O NHS é sensível a preço, mas enorme. Fragmentado em mais de 200 trusts."
+        "target": "Mercado nacional de apoio administrativo à saúde, de R$ 2,1 bilhões. A rede pública é sensível a preço, mas ampla. Fragmentada em mais de 200 unidades."
       },
       "[\"aether\",\"current\",\"levels\",1,\"insight\"]": {
         "source": "Medical directors and chief clinical information officers decide. IT departments gate-keep. Procurement is slow.",
-        "target": "Diretores médicos e chief clinical information officers decidem. Departamentos de IT controlam o acesso. O processo de compras é lento."
+        "target": "Diretores de operações e gestores de informação decidem. Departamentos de TI controlam o acesso. O processo de compras é lento."
       },
       "[\"aether\",\"current\",\"levels\",2,\"insight\"]": {
         "source": "MHRA certification critical. DTAC assessment required. Clinical validation studies needed. 12-24 month adoption cycles.",
-        "target": "Certificação da MHRA é crítica. Avaliação DTAC é obrigatória. Estudos de validação clínica são necessários. Ciclos de adoção de 12-24 meses."
+        "target": "Certificação da autoridade setorial é crítica. Avaliação de conformidade é obrigatória. Estudos de validação operacional são necessários. Ciclos de adoção de 12 a 24 meses."
       },
       "[\"aether\",\"current\",\"levels\",3,\"insight\"]": {
         "source": "Patient outcomes trump cost savings in messaging. Integration with existing EPR systems (Epic, Cerner) essential.",
-        "target": "Desfechos para o paciente superam economia de custos na mensagem. Integração com sistemas EPR existentes (Epic, Cerner) é essencial."
+        "target": "Ganhos de eficiência superam economia de custos na mensagem. Integração com sistemas de gestão existentes é essencial."
       },
       "[\"aether\",\"current\",\"levels\",4,\"insight\"]": {
         "source": "Framework agreements (NHS SBS) speed procurement. Academic health science networks good entry point.",
-        "target": "Acordos-quadro (NHS SBS) agilizam compras. Academic health science networks são um bom ponto de entrada."
+        "target": "Acordos-quadro de compras públicas agilizam contratações. Redes de pesquisa setoriais são um bom ponto de entrada."
       },
       "[\"quant\",\"current\",\"levels\",0,\"insight\"]": {
         "source": "£890M UK quant trading tech market. Highly competitive. Speed and alpha are everything.",
@@ -16883,7 +16883,7 @@
       },
       "[\"sorgente\",\"alternatives\",1,\"levels\",0,\"insight\"]": {
         "source": "Evidenced digital tools can enter NHS pathways and insurer formularies. NICE and ORCHA set the bar.",
-        "target": "Ferramentas digitais com evidência podem entrar nos caminhos do NHS e formulários de seguradoras. NICE e ORCHA definem o padrão."
+        "target": "Ferramentas digitais com evidência podem entrar em rotinas da rede pública e em programas de operadoras. Órgãos de avaliação e certificação definem o padrão."
       },
       "[\"sorgente\",\"alternatives\",1,\"levels\",1,\"insight\"]": {
         "source": "Proof to a clinical standard, safety, and integration into referral. Commissioners buy outcomes.",
@@ -16939,7 +16939,7 @@
       },
       "[\"avam\",\"alternatives\",1,\"levels\",2,\"insight\"]": {
         "source": "Test suites, an assurance methodology, and standards-body credibility (NCSC-facing).",
-        "target": "Suítes de testes, metodologia de assurance, e credibilidade junto a órgãos de normas (NCSC-facing)."
+        "target": "Suítes de testes, metodologia de garantia e credibilidade junto a órgãos de normas."
       },
       "[\"avam\",\"alternatives\",1,\"levels\",3,\"insight\"]": {
         "source": "One regulated firm and one auditor engaged. Trust is the product, and it is slow to earn.",
@@ -16999,7 +16999,7 @@
       },
       "[\"cyber\",\"alternatives\",2,\"levels\",1,\"insight\"]": {
         "source": "G-Cloud listing essential. NCSC certification huge differentiator. Often require UK-only data residency.",
-        "target": "Listagem em G-Cloud essencial. Certificação NCSC é enorme diferencial. Muitas vezes exigem residência de dados somente no Reino Unido."
+        "target": "Catálogo de compras públicas essencial. Avaliação de segurança cibernética é grande diferencial. Muitas vezes exigem residência de dados no país."
       },
       "[\"cyber\",\"alternatives\",2,\"levels\",2,\"insight\"]": {
         "source": "May need SC-cleared staff. Air-gapped deployment options. Extensive audit and pen-test requirements.",
@@ -17007,35 +17007,35 @@
       },
       "[\"cyber\",\"alternatives\",2,\"levels\",3,\"insight\"]": {
         "source": "Local councils and NHS trusts move faster than central gov. Two councils expressed interest in pilot.",
-        "target": "Councils locais e NHS trusts movem-se mais rápido que governo central. Dois councils expressaram interesse em piloto."
+        "target": "Órgãos locais e hospitais públicos movem-se mais rápido que o governo central. Dois órgãos locais expressaram interesse em piloto."
       },
       "[\"aether\",\"alternatives\",0,\"levels\",0,\"insight\"]": {
         "source": "Big Pharma spends £4B+ annually on AI partnerships. Top targets: AstraZeneca, GSK, Novartis.",
-        "target": "Big Pharma gasta £4B+ anualmente em parcerias de AI. Principais alvos: AstraZeneca, GSK, Novartis."
+        "target": "Grandes grupos empresariais investem bilhões por ano em parcerias de IA. Principais alvos: empresas de grande porte."
       },
       "[\"aether\",\"alternatives\",0,\"levels\",1,\"insight\"]": {
         "source": "Options: milestone payments, equity stakes, co-development. Pharma wants exclusivity in therapeutic areas.",
-        "target": "Opções: pagamentos por milestone, equity stakes, co-development. Pharma quer exclusividade em áreas terapêuticas."
+        "target": "Opções: pagamentos por etapa, participação societária, codesenvolvimento. O parceiro quer exclusividade em áreas de atuação."
       },
       "[\"aether\",\"alternatives\",0,\"levels\",2,\"insight\"]": {
         "source": "Need validated targets, clean IP, publication track record. They'll want to see wet lab validation.",
-        "target": "Precisa de alvos validados, IP limpo, histórico de publicações. Querem ver validação em laboratório."
+        "target": "Precisa de casos de uso validados, propriedade intelectual definida e histórico de entregas. Querem ver validação técnica."
       },
       "[\"aether\",\"alternatives\",0,\"levels\",3,\"insight\"]": {
         "source": "Initial conversations with 2 pharma BD teams. They want to see proof-of-concept in specific therapeutic area.",
-        "target": "Conversas iniciais com 2 times de BD de farmacêuticas. Querem ver proof-of-concept em área terapêutica específica."
+        "target": "Conversas iniciais com duas equipes de desenvolvimento de negócios. Querem ver prova de conceito em área específica."
       },
       "[\"aether\",\"alternatives\",1,\"levels\",0,\"insight\"]": {
         "source": "£12B UK private healthcare market. Key players: Bupa, Spire, HCA, Nuffield. Faster decisions than NHS.",
-        "target": "Mercado de saúde privada de £12B no Reino Unido. Principais players: Bupa, Spire, HCA, Nuffield. Decisões mais rápidas que NHS."
+        "target": "Mercado nacional de saúde privada de R$ 12 bilhões. Principais grupos: operadoras e redes hospitalares privadas. Decisões mais rápidas que na rede pública."
       },
       "[\"aether\",\"alternatives\",1,\"levels\",1,\"insight\"]": {
         "source": "Focus on patient experience and outcomes. Willing to pay premium for cutting-edge. Less bureaucracy.",
-        "target": "Foco em experiência e resultados do paciente. Dispostos a pagar prêmio por tecnologia de ponta. Menos burocracia."
+        "target": "Foco em experiência e resultados do usuário. Dispostos a pagar prêmio por tecnologia de ponta. Menos burocracia."
       },
       "[\"aether\",\"alternatives\",1,\"levels\",2,\"insight\"]": {
         "source": "Still need MHRA but process faster. CQC compliance. Integration with private EPR systems.",
-        "target": "Ainda precisa de MHRA mas processo mais rápido. Compliance com CQC. Integração com sistemas EPR privados."
+        "target": "Ainda requer autoridade setorial, mas o processo é mais rápido. Conformidade com órgão de qualidade. Integração com sistemas de gestão existentes."
       },
       "[\"aether\",\"alternatives\",1,\"levels\",3,\"insight\"]": {
         "source": "Pilot discussions with one private hospital group. 3-6 month sales cycles typical.",
@@ -17043,19 +17043,19 @@
       },
       "[\"aether\",\"alternatives\",2,\"levels\",0,\"insight\"]": {
         "source": "£800M UK diagnostics AI market. Faster regulatory path than therapeutics. SaMD classification.",
-        "target": "Mercado de AI em diagnósticos de £800M no Reino Unido. Caminho regulatório mais rápido que terapêuticos. Classificação SaMD."
+        "target": "Mercado nacional de organização de fluxos com IA, de R$ 800 milhões. Caminho regulatório mais rápido que o de licenciamento. Classificação setorial."
       },
       "[\"aether\",\"alternatives\",2,\"levels\",1,\"insight\"]": {
         "source": "Radiology AI crowded. Pathology, ophthalmology, dermatology less saturated. Point-of-care emerging.",
-        "target": "Radiologia AI saturada. Patologia, oftalmologia, dermatologia menos saturadas. Point-of-care emergindo."
+        "target": "Segmentos de análise de imagem saturados. Outros nichos menos saturados. Soluções de ponto de atendimento emergindo."
       },
       "[\"aether\",\"alternatives\",2,\"levels\",2,\"insight\"]": {
         "source": "UKCA marking required. Clinical validation studies. Integration with PACS/imaging systems.",
-        "target": "Marcação UKCA obrigatória. Estudos de validação clínica. Integração com sistemas PACS/imagem."
+        "target": "Certificação setorial obrigatória. Estudos de validação operacional. Integração com sistemas de gestão existentes."
       },
       "[\"aether\",\"alternatives\",2,\"levels\",3,\"insight\"]": {
         "source": "Conversations with two NHS trusts about pathology AI pilot. 6-12 month path to deployment.",
-        "target": "Conversas com dois NHS trusts sobre piloto de AI em patologia. Caminho de 6-12 meses até implantação."
+        "target": "Conversas com dois órgãos públicos sobre piloto de IA administrativa. Caminho de 6 a 12 meses até implantação."
       },
       "[\"quant\",\"alternatives\",0,\"levels\",0,\"insight\"]": {
         "source": "£2.4B market. Dominated by Bloomberg, Refinitiv. Banks building in-house too.",
@@ -17447,7 +17447,7 @@
       },
       "[\"aether\",\"current\",\"customerInsights\",0,\"insight\"]": {
         "source": "Clinicians are curious but cautious. They've seen AI hype before. Want to see evidence, not promises.",
-        "target": "Os clínicos são curiosos, mas cautelosos. Já viram exageros em torno de AI antes. Querem ver evidências, não promessas."
+        "target": "As equipes são curiosas, mas cautelosas. Já viram exageros em torno de IA antes. Querem ver evidências, não promessas."
       },
       "[\"aether\",\"current\",\"customerInsights\",1,\"insight\"]": {
         "source": "Workload is crushing. Anything that saves time without adding risk gets attention. Burnout is real.",
@@ -17459,11 +17459,11 @@
       },
       "[\"aether\",\"current\",\"customerInsights\",3,\"insight\"]": {
         "source": "Clinical champion needed, then IT sign-off, then procurement. 12-24 month cycle. Pilot essential.",
-        "target": "É necessário um defensor clínico, depois a aprovação de IT e, em seguida, procurement. Ciclo de 12 a 24 meses. Piloto essencial."
+        "target": "É necessário um defensor interno, depois a aprovação de TI e, em seguida, compras. Ciclo de 12 a 24 meses. Piloto essencial."
       },
       "[\"aether\",\"current\",\"customerInsights\",4,\"insight\"]": {
         "source": "Innovation-minded consultants, digitally-native younger clinicians, clinical directors under pressure.",
-        "target": "Consultores voltados à inovação, clínicos mais jovens e nativos digitais, diretores clínicos sob pressão."
+        "target": "Gestores voltados à inovação, profissionais mais jovens e nativos digitais, diretores de operações sob pressão."
       },
       "[\"quant\",\"current\",\"customerInsights\",0,\"insight\"]": {
         "source": "Quants are deeply sceptical. They've built their own tools before. Need to prove you're not wasting their time.",
@@ -17584,6 +17584,26 @@
       "[\"edu\",\"current\",\"customerInsights\",4,\"insight\"]": {
         "source": "Tech-enthusiast teachers, heads under Ofsted pressure, MAT leaders wanting consistency across schools.",
         "target": "Professores entusiastas de tecnologia, diretores sob pressão da Ofsted, líderes de MAT que querem consistência entre escolas."
+      },
+      "[\"aether\",\"current\",\"customerInsights\",0,\"name\"]": {
+        "source": "Initial Conversations",
+        "target": "Conversas iniciais"
+      },
+      "[\"aether\",\"current\",\"customerInsights\",1,\"name\"]": {
+        "source": "Key Pain Points",
+        "target": "Principais pontos de dor"
+      },
+      "[\"aether\",\"current\",\"customerInsights\",2,\"name\"]": {
+        "source": "Common Objections",
+        "target": "Objeções comuns"
+      },
+      "[\"aether\",\"current\",\"customerInsights\",3,\"name\"]": {
+        "source": "Buying Process",
+        "target": "Processo de compra"
+      },
+      "[\"aether\",\"current\",\"customerInsights\",4,\"name\"]": {
+        "source": "Champion Profiles",
+        "target": "Perfis de defensores"
       }
     }
   },
@@ -17985,7 +18005,7 @@
       },
       "[\"healthcare\",\"customer\",1,\"notes\"]": {
         "source": "Private sector moves faster than NHS. Higher margins but smaller market.",
-        "target": "O setor privado avança mais rápido que o NHS. As margens são maiores, mas o mercado é menor."
+        "target": "O setor privado avança mais rápido que a rede pública. As margens são maiores, mas o mercado é menor."
       },
       "[\"healthcare\",\"problem\",0,\"notes\"]": {
         "source": "Growing demand for mental health solutions. Your ML expertise applies but product needs redesign.",
@@ -18033,7 +18053,7 @@
       },
       "[\"healthcare\",\"customer\",0,\"desc\"]": {
         "source": "AI diagnostics for NHS trusts—regulated market values research rigour",
-        "target": "Diagnóstico com IA para organizações do NHS — mercado regulado valoriza rigor de pesquisa."
+        "target": "Apoio administrativo com IA para a rede pública de saúde — mercado regulado valoriza rigor de pesquisa."
       },
       "[\"healthcare\",\"customer\",1,\"desc\"]": {
         "source": "Premium AI tools for private clinics and hospitals",
@@ -18045,7 +18065,7 @@
       },
       "[\"healthcare\",\"niche\",0,\"desc\"]": {
         "source": "Deep focus on NHS diagnostics—own this vertical completely",
-        "target": "Foco profundo em diagnóstico para o NHS — dominar completamente esse segmento."
+        "target": "Foco profundo em apoio administrativo para a rede pública de saúde — dominar completamente esse segmento."
       },
       "[\"fintech\",\"customer\",0,\"desc\"]": {
         "source": "AI-powered trading tools for retail investors",

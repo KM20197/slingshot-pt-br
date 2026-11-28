@@ -20,8 +20,8 @@
     "description": "Pequenas e médias empresas que buscam segurança acessível com uso de IA"
   },
   "aether": {
-    "name": "NHS e saúde pública",
-    "description": "Organizações do NHS e órgãos de saúde pública que buscam ferramentas de diagnóstico e descoberta de medicamentos com IA"
+    "name": "Rede pública de saúde",
+    "description": "Organizações da rede pública de saúde que buscam apoio administrativo e organização de fluxo com IA"
   },
   "quant": {
     "name": "Empresas de trading de nicho",
@@ -40,11 +40,11 @@
     "description": "Grandes empresas que buscam análises climáticas com IA e relatórios de sustentabilidade"
   },
   "legal": {
-    "name": "Escritórios de advocacia do Reino Unido",
+    "name": "Escritórios de advocacia nacionais",
     "description": "Escritórios de advocacia que buscam análise de contratos e pesquisa jurídica com IA"
   },
   "edu": {
-    "name": "Escolas do Reino Unido",
+    "name": "Escolas nacionais",
     "description": "Escolas de ensino fundamental e médio que buscam ferramentas de aprendizagem personalizada com IA"
   }
 }

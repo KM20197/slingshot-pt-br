@@ -25,7 +25,7 @@ for(const id of ids){
 }
 if(Object.keys(strings).length!==36)throw Error('Total divergente');
 const file='locales/structures.pt-BR.json',catalogue=JSON.parse(fs.readFileSync(file,'utf8')),previous=catalogue.VENTURE_MARKETS;
-if(!previous||previous.status!=='partial-translation'||previous.sourceSha256!==structureHash||![24,50,60,86,96,122,132,158,168,194,602,662].includes(Object.keys(previous.strings||{}).length))throw Error('Recorte atual ausente');
+if(!previous||previous.status!=='partial-translation'||previous.sourceSha256!==structureHash||![24,50,60,86,96,122,132,158,168,194,602,662,667].includes(Object.keys(previous.strings||{}).length))throw Error('Recorte atual ausente');
 const merged={...previous.strings,...strings};catalogue.VENTURE_MARKETS={...previous,classification:Object.keys(merged).length===194?'Recortes P1: 24 rótulos e descrições do mercado atual; 36 nomes, 36 descrições, 36 resumos, 26 lacunas de equipe e 36 comentários de financiadores das alternativas. Dados de oportunidade, riscos, bônus, efeitos e os demais textos continuam pendentes de tradução ou adaptação funcional em P2/P3. A interface permanece oculta e a neutralização de efeitos é limitada aos seis modelos operacionais.':'Recorte P1 parcial de VENTURE_MARKETS com '+Object.keys(merged).length+' caminhos; campos restantes, oportunidade, riscos, bônus e efeitos continuam pendentes.',strings:merged};
 translate(html,{VENTURE_MARKETS:catalogue.VENTURE_MARKETS});fs.writeFileSync(file,JSON.stringify(catalogue,null,2)+'\n');
 console.log('VENTURE_MARKETS/funderComment: 36 caminhos');

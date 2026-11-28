@@ -47,7 +47,7 @@
       "Dois empregadores de médio porte em procurement. Henrik, gestor de benefícios dinamarquês, é o champion interno."
     ],
     "clinical": [
-      "Ferramentas digitais com evidência podem entrar nos caminhos do NHS e formulários de seguradoras. NICE e ORCHA definem o padrão.",
+      "Ferramentas digitais com evidência podem entrar em rotinas da rede pública e em programas de operadoras. Órgãos de avaliação e certificação definem o padrão.",
       "Prova com padrão clínico, segurança, e integração em encaminhamento. Compradores comissionados compram resultados.",
       "Trials, segurança clínica e trabalho regulatório, e um parceiro de care pathway. Um líder regulatório é essencial.",
       "Um piloto de ICB e uma conversa com seguradora. Lento de conquistar, duradouro uma vez obtido."
@@ -69,7 +69,7 @@
     "assurance": [
       "Empresas reguladas e órgãos públicos precisam de prova de que um modelo é seguro para implantar. Assurance é onde confiança, e o dinheiro, se move.",
       "Independência, metodologia reconhecida, e evidência que um regulador aceitará.",
-      "Suítes de testes, metodologia de assurance, e credibilidade junto a órgãos de normas (NCSC-facing).",
+      "Suítes de testes, metodologia de garantia e credibilidade junto a órgãos de normas.",
       "Uma empresa regulada e um auditor engajados. Confiança é o produto, e é lento de conquistar."
     ],
     "speech": [
@@ -94,29 +94,29 @@
     ],
     "government": [
       "£520M em cibersegurança no setor público do Reino Unido. Ciclos longos (18-24 meses) mas contratos multi-anuais muito sticky.",
-      "Listagem em G-Cloud essencial. Certificação NCSC é enorme diferencial. Muitas vezes exigem residência de dados somente no Reino Unido.",
+      "Catálogo de compras públicas essencial. Avaliação de segurança cibernética é grande diferencial. Muitas vezes exigem residência de dados no país.",
       "Pode exigir staff com clearance SC. Opções de implantação air-gapped. Extenso requisito de auditoria e pen-test.",
-      "Councils locais e NHS trusts movem-se mais rápido que governo central. Dois councils expressaram interesse em piloto."
+      "Órgãos locais e hospitais públicos movem-se mais rápido que o governo central. Dois órgãos locais expressaram interesse em piloto."
     ]
   },
   "aether": {
     "pharma": [
-      "Big Pharma gasta £4B+ anualmente em parcerias de AI. Principais alvos: AstraZeneca, GSK, Novartis.",
-      "Opções: pagamentos por milestone, equity stakes, co-development. Pharma quer exclusividade em áreas terapêuticas.",
-      "Precisa de alvos validados, IP limpo, histórico de publicações. Querem ver validação em laboratório.",
-      "Conversas iniciais com 2 times de BD de farmacêuticas. Querem ver proof-of-concept em área terapêutica específica."
+      "Grandes grupos empresariais investem bilhões por ano em parcerias de IA. Principais alvos: empresas de grande porte.",
+      "Opções: pagamentos por etapa, participação societária, codesenvolvimento. O parceiro quer exclusividade em áreas de atuação.",
+      "Precisa de casos de uso validados, propriedade intelectual definida e histórico de entregas. Querem ver validação técnica.",
+      "Conversas iniciais com duas equipes de desenvolvimento de negócios. Querem ver prova de conceito em área específica."
     ],
     "private": [
-      "Mercado de saúde privada de £12B no Reino Unido. Principais players: Bupa, Spire, HCA, Nuffield. Decisões mais rápidas que NHS.",
-      "Foco em experiência e resultados do paciente. Dispostos a pagar prêmio por tecnologia de ponta. Menos burocracia.",
-      "Ainda precisa de MHRA mas processo mais rápido. Compliance com CQC. Integração com sistemas EPR privados.",
+      "Mercado nacional de saúde privada de R$ 12 bilhões. Principais grupos: operadoras e redes hospitalares privadas. Decisões mais rápidas que na rede pública.",
+      "Foco em experiência e resultados do usuário. Dispostos a pagar prêmio por tecnologia de ponta. Menos burocracia.",
+      "Ainda requer autoridade setorial, mas o processo é mais rápido. Conformidade com órgão de qualidade. Integração com sistemas de gestão existentes.",
       "Discussões de piloto com um grupo hospitalar privado. Ciclos de venda típicos de 3-6 meses."
     ],
     "diagnostics": [
-      "Mercado de AI em diagnósticos de £800M no Reino Unido. Caminho regulatório mais rápido que terapêuticos. Classificação SaMD.",
-      "Radiologia AI saturada. Patologia, oftalmologia, dermatologia menos saturadas. Point-of-care emergindo.",
-      "Marcação UKCA obrigatória. Estudos de validação clínica. Integração com sistemas PACS/imagem.",
-      "Conversas com dois NHS trusts sobre piloto de AI em patologia. Caminho de 6-12 meses até implantação."
+      "Mercado nacional de organização de fluxos com IA, de R$ 800 milhões. Caminho regulatório mais rápido que o de licenciamento. Classificação setorial.",
+      "Segmentos de análise de imagem saturados. Outros nichos menos saturados. Soluções de ponto de atendimento emergindo.",
+      "Certificação setorial obrigatória. Estudos de validação operacional. Integração com sistemas de gestão existentes.",
+      "Conversas com dois órgãos públicos sobre piloto de IA administrativa. Caminho de 6 a 12 meses até implantação."
     ]
   },
   "quant": {
