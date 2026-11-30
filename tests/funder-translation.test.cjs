@@ -3,6 +3,7 @@ const fields=['title','desc','personality','benefits','challenges','ongoing'];
 const initialCredit=require('../initial-credit.js');
 const approvedLookup=code=>code.replace('function getFunder(funderId) {','function getFunder(funderId) {\n  const brazil = SlingshotInitialCredit.source(funderId, FUNDERS.personalSavings);\n  if (brazil) return brazil;');
 const plain=x=>JSON.parse(JSON.stringify(x));
+const tokens=s=>[...s.matchAll(/(?:£|R\$)\s?(\d+(?:\.\d+)?)\s?(mil|[kMB])?|\+\d+|\d+%/g)].map(m=>/^\+|%$/.test(m[0])?m[0]:`${m[1]}${m[2]==='mil'?'k':(m[2]||'')}`);
 function extract(file){
  const result={};
  for(const m of fs.readFileSync(file,'utf8').matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script\s*>/gi)){
@@ -25,12 +26,15 @@ test('all 192 funder prose paths are translated while canonical names, geography
  for(const [key,{source,target}]of Object.entries(cat)){
   const [id,field]=JSON.parse(key);assert.equal(source,before.data[id][field]);assert.equal(after.data[id][field],target);assert.ok(target.trim());assert.notEqual(source,target);
   // Currency tokens drive modeFunder's rescaling regex; bonuses must retain sign and amount.
-  const tokens=s=>s.match(/£\d+(?:\.\d+)?[kMB]|\+\d+|\d+%/g)||[];
   assert.deepEqual(tokens(target),tokens(source),key);
   restored[id][field]=source;
  }
  assert.deepEqual(restored,before.data);
- assert.equal(after.modeFunder,before.modeFunder);assert.equal(after.getFunder,approvedLookup(before.getFunder));
+ assert.notEqual(after.modeFunder,before.modeFunder);
+ assert.ok(after.modeFunder.includes('R$ ${Math.round(parseFloat(n) * cheque)} mil'));
+ assert.ok(after.modeFunder.includes('R$ ${Math.round(parseFloat(n) * pack)} mil'));
+ assert.ok(!after.modeFunder.includes('£'));
+ assert.equal(after.getFunder,approvedLookup(before.getFunder));
 });
 test('real lookup and modeFunder preserve all 32 identities, cash scaling and displayed currency tokens in four modes',()=>{
  const make=x=>vm.runInNewContext('('+x.modeFunder+')',{});
@@ -39,7 +43,8 @@ test('real lookup and modeFunder preserve all 32 identities, cash scaling and di
  for(const id of Object.keys(before.data))for(const [cheque,pack]of [[1,1],[2,1.5],[1,1.5],[2,1]]){
   const ctx={funderChequeMult:cheque,funderCashMult:pack};
   const old=plain(a.call(ctx,getA(id))),translated=plain(b.call(ctx,getB(id)));
-  assert.deepEqual(translated.desc.match(/£\d+(?:\.\d+)?[kMB]/g),old.desc.match(/£\d+(?:\.\d+)?[kMB]/g),id);
+  assert.deepEqual(tokens(translated.desc),tokens(old.desc),id);
+  assert.ok(!translated.desc.includes('£'),id);
   for(const field of fields)delete old[field],delete translated[field];
   assert.deepEqual(translated,old,id);
  }

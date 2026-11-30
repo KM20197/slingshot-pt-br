@@ -295,6 +295,9 @@ edits.push({reason:'Remover apenas dezoito espaços de três linhas vazias entre
 const currencyPresentation=require('./currency-presentation-patch.cjs').apply(html);
 html=currencyPresentation.html;
 edits.push({reason:'C1-bis: símbolo monetário de apresentação em R$ nas gravações DOM, saídas diretas de UI, fluxos por variável, helper global e texto estático, sem alterar REGIONS, valores, fórmulas, IDs, seletores ou saves',...currencyPresentation.report});
+const funderCurrency=require('./funder-currency-patch.cjs').apply(html);
+html=funderCurrency.html;
+edits.push({reason:'C3/D-2: reescalonamento de apresentação do modeFunder passa a reconhecer R$ ... mil, preservando cash, equity, bônus, elegibilidade, ordem, IDs, seletores e saves',...funderCurrency.report});
 fs.mkdirSync('artifacts/build-scripts',{recursive:true});
 let i=0;
 for(const m of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script\s*>/gi)) {

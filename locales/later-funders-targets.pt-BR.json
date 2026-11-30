@@ -42,15 +42,15 @@
     },
     "zenithCVC": {
       "title": "Capital de risco corporativo em ciências da vida",
-      "desc": "Braço estratégico de uma das dez maiores empresas farmacêuticas. Experiência em ensaios clínicos, tramitação regulatória acelerada e contatos no NHS.",
+      "desc": "Braço estratégico de uma das dez maiores empresas farmacêuticas. Experiência em ensaios clínicos, tramitação regulatória acelerada e contatos na rede pública.",
       "personality": "Entendemos o longo caminho até o mercado na área da saúde. Podemos encurtá-lo significativamente. Se você leva os pacientes a sério.",
-      "benefits": "Apoio para lidar com a regulação, infraestrutura de ensaios clínicos, contatos em compras do NHS, credibilidade com sistemas de saúde",
+      "benefits": "Apoio para lidar com a regulação, infraestrutura de ensaios clínicos, contatos em compras da rede pública, credibilidade com sistemas de saúde",
       "challenges": "Direito de preferência em uma aquisição, pode limitar aplicações não farmacêuticas, decisões lentas",
-      "ongoing": "+4 em Pesquisa, +2 em Produto. Mais orientação regulatória e apresentações no NHS. Em algum momento, vão querer discutir exclusividade.",
+      "ongoing": "+4 em Pesquisa, +2 em Produto. Mais orientação regulatória e apresentações na rede pública. Em algum momento, vão querer discutir exclusividade.",
       "resourceBenefits": {
-        "regulatorySupport": "A equipe de assuntos regulatórios orienta sobre os processos da MHRA e da FDA, podendo economizar meses de preparação",
+        "regulatorySupport": "A equipe de assuntos regulatórios orienta sobre os processos da autoridade sanitária e de agências reguladoras estrangeiras, podendo economizar meses de preparação",
         "clinicalAccess": "Acesso a grupos de pacientes e infraestrutura de ensaios clínicos para estudos de validação",
-        "nhsConnections": "Apresentações por contatos em comum a responsáveis por compras e inovação nas organizações do NHS"
+        "nhsConnections": "Apresentações por contatos em comum a responsáveis por compras e inovação nas organizações da rede pública"
       }
     },
     "kineticCVC": {
@@ -103,7 +103,7 @@
     },
     "crownVC": {
       "title": "Investidor estratégico apoiado pelo governo",
-      "desc": "Capital paciente para setores estratégicos. Apoiado pelo British Business Bank e por fundos de pensão.",
+      "desc": "Capital paciente para setores estratégicos. Apoiado pelo banco de desenvolvimento e por fundos de pensão.",
       "personality": "Investimos a longo prazo em empresas relevantes para o Reino Unido. Menos pressão, mais paciência. Mas esperamos transparência.",
       "benefits": "Condições mais favoráveis ao fundador nesta etapa, contrapartida a recursos de fomento, acesso a contratos governamentais, prazos pacientes",
       "challenges": "Carga de relatórios, decisões mais lentas, foco no Reino Unido (pode limitar mudanças de estratégia para outros países)",
@@ -136,7 +136,7 @@
       "resourceBenefits": {
         "clinicalTrials": "Acesso a infraestrutura de ensaios de fases 2/3, redes de recrutamento de pacientes e experiência em desenho de ensaios",
         "globalDistribution": "Caminho para distribuição em mais de 100 países por meio da infraestrutura comercial existente",
-        "regulatoryExpertise": "Apoio dedicado em assuntos regulatórios para FDA, EMA, MHRA e outras grandes jurisdições"
+        "regulatoryExpertise": "Apoio dedicado em assuntos regulatórios para agências reguladoras estrangeiras, autoridade sanitária e outras grandes jurisdições"
       }
     },
     "precisionCVC": {
