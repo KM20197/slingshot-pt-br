@@ -33,9 +33,27 @@ const plain=x=>JSON.parse(JSON.stringify(x));
 // ou expressão dos métodos de fomento pode divergir nesta comparação.
 const originalHint='Channels, pricing, partnerships';
 const localizedHint='Canais, pricing, partnerships';
+// O C5 renomeia apenas o rótulo de exibição de quatro programas de fomento.
+// A comparação abaixo restaura esses nomes e exige igualdade em todos os
+// demais campos, inclusive IDs, faixas, limites, taxas e ordem.
+const c5Catalogue=JSON.parse(fs.readFileSync('locales/c5-help-game.pt-BR.json','utf8'));
+const grantNameRelabels=new Map();
+for(const entry of c5Catalogue.entries){
+ if(!entry.paths.some(path=>/^class Game\|getUKGrantProgrammes\.\[\d+\]\.name$/.test(path)))continue;
+ for(const {source,target,count} of entry.replacements){assert.equal(count,1);grantNameRelabels.set(source,target);}
+}
+assert.equal(grantNameRelabels.size,4);
 function restoreQuestionHint(method){
  assert.equal(method.split(localizedHint).length,2);
  return method.replace(localizedHint,originalHint);
+}
+function restoreGrantNames(method){
+ let result=method;
+ for(const [source,target]of grantNameRelabels){
+  assert.equal(result.split(target).length,2,target);
+  result=result.replace(target,source);
+ }
+ return result;
 }
 function restoreAssessmentHint(assessment){
  const result=plain(assessment);
@@ -59,7 +77,12 @@ test('location catalogue covers 276 display fields and preserves all canonical n
   const leaf=path.at(-1);assert.equal(source,orig[leaf]);assert.equal(target,out[leaf]);assert.ok(target.trim());out[leaf]=source;
  }
  assert.deepEqual(restored,before.data.LOCATIONS);assert.deepEqual(after.data.LOCATION_MAP,{});assert.deepEqual(after.data.GEOGRAPHY_REGIONS,before.data.GEOGRAPHY_REGIONS);
- for(const name of ruleMethods)assert.equal(name==='getUKGrantQuestions'?restoreQuestionHint(after.methods[name]):after.methods[name],before.methods[name],name);
+ for(const name of ruleMethods){
+  let actual=after.methods[name];
+  if(name==='getUKGrantQuestions')actual=restoreQuestionHint(actual);
+  if(name==='getUKGrantProgrammes')actual=restoreGrantNames(actual);
+  assert.equal(actual,before.methods[name],name);
+ }
  assert.equal(after.functions.getRegionForCity,before.functions.getRegionForCity);
  assert.match(after.functions.getLocations,/SlingshotManagement.locations/);
  assert.ok(after.functions.getLocationTier.includes(before.functions.getLocationTier.slice(before.functions.getLocationTier.indexOf('{')+1)));
@@ -105,7 +128,17 @@ test('selection cards, detail dialog and header display Portuguese geography whi
 });
 test('all 36 locations retain regional eligibility, local funding bonus and university assessment results',()=>{
  const a=setup(before),b=setup(after);const programmes=a.g.getUKGrantProgrammes();
- assert.deepEqual(plain(b.g.getUKGrantProgrammes()),plain(programmes));
+ const generated=plain(b.g.getUKGrantProgrammes());assert.equal(generated.length,programmes.length);
+ let renamed=0;
+ generated.forEach((programme,index)=>{
+  const original=plain(programmes[index]);
+  const {name,...rest}=programme;const {name:originalName,...originalRest}=original;
+  assert.deepEqual(rest,originalRest,original.id);
+  const expected=grantNameRelabels.get(originalName);
+  if(expected===undefined){assert.equal(name,originalName,original.id);}
+  else{assert.equal(name,expected,original.id);renamed++;}
+ });
+ assert.equal(renamed,4);
  for(const [venture,locations]of Object.entries(before.data.LOCATIONS))locations.forEach((loc,i)=>{
   a.g.location=loc;b.g.location=after.data.LOCATIONS[venture][i];
   assert.deepEqual(plain(b.g.getLocalFundingBonus()),plain(a.g.getLocalFundingBonus()),loc.id);

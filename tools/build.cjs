@@ -298,6 +298,9 @@ edits.push({reason:'C1-bis: símbolo monetário de apresentação em R$ nas grav
 const funderCurrency=require('./funder-currency-patch.cjs').apply(html);
 html=funderCurrency.html;
 edits.push({reason:'C3/D-2: reescalonamento de apresentação do modeFunder passa a reconhecer R$ ... mil, preservando cash, equity, bônus, elegibilidade, ordem, IDs, seletores e saves',...funderCurrency.report});
+const c5HelpGame=require('./c5-help-game-patch.cjs').apply(html);
+html=c5HelpGame.html;
+edits.push({reason:'C5: 36 caminhos de ajuda e class Game com tokens institucionais neutralizados e moeda de apresentação em R$, preservando IDs, seletores, handlers, fórmulas, valores e ordem',...c5HelpGame.report});
 fs.mkdirSync('artifacts/build-scripts',{recursive:true});
 let i=0;
 for(const m of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script\s*>/gi)) {

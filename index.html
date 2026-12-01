@@ -37226,15 +37226,15 @@ class Game {
         techAngel: "A technical founder who gets deep in the code and knows how to build products.",
         operatorAngel: "Knows how to build teams that scale without breaking. Process is her superpower.",
         // Aether specialists
-        academicAngel: "Cambridge life sciences expertise. Clinical validation and NHS research networks.",
-        priyaSharma: "Knows how NHS actually buys software. Clinical credibility and procurement paths.",
+        academicAngel: "Life sciences expertise from a research university. Technical validation and public health research networks.",
+        priyaSharma: "Knows how public health systems actually buy software. Technical credibility and procurement paths.",
         thomasEriksson: "Built and sold to pharma giants. Regulatory pathways and partnership structures.",
         // Aurora specialists
         klausMuller: "German automotive precision. OEM relationships and safety certification expertise.",
         davidAdeyemi: "Scaled mobility platforms. Fleet economics and operator relationships.",
         ananyaKrishnamurthy: "Bristol robotics expertise. Sensor fusion and perception system pioneer.",
         // Nexus specialists
-        patriciaHoffman: "Enterprise sales legend. Every FTSE 100 CIO knows her name.",
+        patriciaHoffman: "Enterprise sales legend. Every large public company CIO knows her name.",
         amitPatel: "B2B SaaS exit to Salesforce. Product-led growth and pricing strategy.",
         marcusWebb: "Brings 50 angels to the table. Biggest cheque, most opinions.",
         // CarbonSync specialists
@@ -40690,7 +40690,7 @@ class Game {
         academicAngel: [
           "Research excellence doesn't matter if the company dies. Focus on survival first.",
           "Protect the core science team, but everything else is negotiable right now.",
-          "Consider grant funding as bridge capital. I can help with Innovate UK applications."
+          "Consider grant funding as bridge capital. I can help with public innovation agency applications."
         ],
         helixCVC: [
           "Our partnership pipeline might help here. Let's talk about strategic options.",
@@ -42968,9 +42968,9 @@ class Game {
         "Evergreen Partners", "Summit Dynamics", "Clearwater Systems"
       ],
       healthcareProcurement: [
-        "NHS Greater Manchester", "Barts Health Trust", "Guy's & St Thomas'",
+        "Metropolitan Health Network", "Barts Health Trust", "Guy's & St Thomas'",
         "Imperial College Healthcare", "Oxford University Hospitals",
-        "Cambridge University Hospitals", "NHS Digital", "NICE Collaboration",
+        "Cambridge University Hospitals", "Health Data Agency", "Health Technology Assessment Collaboration",
         "King's College Hospital", "Royal Free London", "Leeds Teaching Hospitals"
       ],
       consumer: [
@@ -42978,7 +42978,7 @@ class Game {
         `Growth Cohort ${this.turn}`, `Acquisition Batch ${this.customers.length + 1}`
       ],
       researchGrants: [
-        "UKRI Innovation Grant", "Innovate UK Award", "Horizon Europe Grant",
+        "Research Funding Council Innovation Grant", "Public Innovation Agency Award", "Horizon Europe Grant",
         "Wellcome Trust Fellowship", "EPSRC Programme", "Royal Society Grant",
         "NIHR Research Grant", "MRC Discovery Award", "BBSRC Partnership"
       ],
@@ -49082,7 +49082,7 @@ this.lastTurnOutcomes.push(outcome);
     // qualifying but stop dominating traffic (live game: uniform draw).
     this.demoDayVisitorTypes = [
       { type: "startup", weight: 1.2, emoji: "👨‍💻", title: "Startup Founder", interest: 45, value: 5, likes: ["swag", "coffee", "demo"], dislikes: [], engageQuote: "We just closed our seed round.", conversionBonus: { mkt: 1 } },
-      { type: "enterprise", weight: 1.2, emoji: "👔", title: "Enterprise Buyer", interest: 15, value: 30, prestige: true, likes: ["custom", "discount", "demo", "massive"], dislikes: ["swag"], engageQuote: "I'm head of procurement for a FTSE 100 firm." /* CHANGED from shipped "Fortune 500" (Ammon: no American terms) */, conversionBonus: { mkt: 1 } },
+      { type: "enterprise", weight: 1.2, emoji: "👔", title: "Enterprise Buyer", interest: 15, value: 30, prestige: true, likes: ["custom", "discount", "demo", "massive"], dislikes: ["swag"], engageQuote: "I'm head of procurement for a large public company." /* CHANGED from shipped "Fortune 500" (Ammon: no American terms) */, conversionBonus: { mkt: 1 } },
       { type: "developer", weight: 1.2, emoji: "👩‍💻", title: "Senior Developer", interest: 50, value: 5, likes: ["swag", "coffee", "demo"], dislikes: ["discount"], engageQuote: "Evaluating tools for our dev team of 50.", conversionBonus: { dev: 1 } },
       { type: "investor", weight: 1.0, emoji: "💼", title: "VC Associate", interest: 20, value: 15, prestige: true, likes: ["coffee", "demo"], dislikes: ["swag", "discount", "massive"], engageQuote: "We lead Series A rounds in enterprise SaaS.", conversionBonus: { mkt: 1 } },
       { type: "cto", weight: 1.2, emoji: "🧑‍💼", title: "Scaleup CTO", interest: 20, value: 25, prestige: true, likes: ["custom", "discount", "coffee", "demo", "massive"], dislikes: [], engageQuote: "Looking to replace our vendor. Budget approved.", conversionBonus: { dev: 1 } },
@@ -51306,9 +51306,9 @@ this.lastTurnOutcomes.push(outcome);
       ],
       customer: [
         '"Titan Tech is already piloting our solution..."',
-        '"The NHS just signed a £2M contract..."',
+        '"A public health network just signed a R$ 2M contract..."',
         '"Apex Commerce got in touch last week..."',
-        '"We have 3 FTSE 100 companies in our pipeline..."'
+        '"We have 3 large public companies in our pipeline..."'
       ],
       data: [
         '"Our monthly revenue grew 40% last month..."',
@@ -55814,7 +55814,7 @@ this.lastTurnOutcomes.push(outcome);
           model: "B2B SaaS + Enterprise Licensing",
           icon: "🏥",
           drivers: [
-            "NHS Trust contracts (long sales cycles but sticky)",
+            "Public hospital contracts (long sales cycles but sticky)",
             "Private hospital licensing deals",
             "Per-diagnosis or per-patient pricing",
             "Annual contracts with usage tiers"
@@ -55874,7 +55874,7 @@ this.lastTurnOutcomes.push(outcome);
             "Market-data and signal feed subscriptions",
             "Enterprise deals with banks and hedge funds"
           ],
-          tip: "The City buys a proven track record. Expect long due diligence and FCA scrutiny before the big tickets."
+          tip: "The financial market buys a proven track record. Expect long due diligence and capital-markets scrutiny before the big tickets."
         },
         dream: {
           model: "Consumer Subscriptions + Marketplace",
@@ -57622,9 +57622,9 @@ render();
       },
       aether: {
         customer: [
-          "NHS trusts have budget and authority to adopt AI tools",
+          "Public hospitals have budget and authority to adopt AI tools",
           "Clinical staff will trust and use AI recommendations",
-          "MHRA certification is achievable within reasonable time",
+          "Health-authority assessment is achievable within reasonable time",
           "Patient outcome improvements will justify procurement effort"
         ],
         value: [
@@ -57636,7 +57636,7 @@ render();
         gtm: [
           "Pilot programs will convert to full contracts",
           "Academic partnerships provide credibility",
-          "NHS procurement cycles are manageable",
+          "Public health procurement cycles are manageable",
           "Success at one trust will lead to referrals"
         ]
       },
@@ -66460,7 +66460,7 @@ render();
 
       {
         id: 'iuk_open',
-        name: 'Innovate UK — Open Innovation (Single Applicant)',
+        name: 'Public Innovation Agency — Open Innovation (Single Applicant)',
         short: 'General R&D (single applicant)',
         amountRange: [75, 250], // £k lump-sum
         decisionQuarters: 1,
@@ -66474,7 +66474,7 @@ render();
       },
       {
         id: 'iuk_thematic',
-        name: 'Innovate UK — Themed Challenge R&D',
+        name: 'Public Innovation Agency — Themed Challenge R&D',
         short: 'Themed competition (fit matters)',
         amountRange: [100, 350],
         decisionQuarters: 1,
@@ -66488,7 +66488,7 @@ render();
       },
       {
         id: 'iuk_collab',
-        name: 'Innovate UK — Collaborative R&D',
+        name: 'Public Innovation Agency — Collaborative R&D',
         short: 'Collaborative R&D (partner required)',
         amountRange: [150, 450],
         decisionQuarters: 1,
@@ -66502,7 +66502,7 @@ render();
       },
       {
         id: 'iuk_contracts',
-        name: 'Innovate UK — Contracts for Innovation',
+        name: 'Public Innovation Agency — Contracts for Innovation',
         short: 'Pre‑commercial contract (delivery focus)',
         amountRange: [50, 200],
         decisionQuarters: 1,
@@ -67338,7 +67338,7 @@ render();
         partnerName = uniNames[ui.partner] || ui.partner.replace('uni_', 'University of ').replace(/_/g, ' ');
       } else if (ui.partner.startsWith('industry_')) {
         const indNames = {
-          'industry_nhs': 'NHS Trust Partner',
+          'industry_nhs': 'Public Hospital Partner',
           'industry_catapult': 'Catapult Centre',
           'industry_large': 'Large Corporate Partner',
           'industry_sme': 'SME Industry Partner'
@@ -67386,12 +67386,12 @@ render();
         {
           title: 'Q6. Market & Customers',
           wordLimit: 400,
-          content: `Our target market comprises ${this.metrics?.mkt > 50 ? 'validated customer segments with demonstrated willingness to pay' : 'clearly defined customer segments'}. ${this.revenue > 0 ? `Current revenue of £${this.revenue}k demonstrates market traction.` : 'Early customer engagement has validated market demand.'} Key customer segments include: (1) ${archetype === 'BioTech' ? 'NHS Trusts and private healthcare providers' : archetype === 'FinTech' ? 'Financial institutions and trading firms' : 'Enterprise clients seeking AI capabilities'}. Competitive analysis shows our approach offers ${this.metrics?.sci > 50 ? 'significant technical advantages' : 'compelling cost-performance benefits'}.`
+          content: `Our target market comprises ${this.metrics?.mkt > 50 ? 'validated customer segments with demonstrated willingness to pay' : 'clearly defined customer segments'}. ${this.revenue > 0 ? `Current revenue of R$ ${this.revenue} mil demonstrates market traction.` : 'Early customer engagement has validated market demand.'} Key customer segments include: (1) ${archetype === 'BioTech' ? 'Public hospitals and private healthcare providers' : archetype === 'FinTech' ? 'Financial institutions and trading firms' : 'Enterprise clients seeking AI capabilities'}. Competitive analysis shows our approach offers ${this.metrics?.sci > 50 ? 'significant technical advantages' : 'compelling cost-performance benefits'}.`
         },
         {
           title: 'Q7. Route to Market & Scaling',
           wordLimit: 400,
-          content: `Go-to-market strategy: ${this.metrics?.mkt > 40 ? 'Direct sales to enterprise customers supported by channel partnerships' : 'Partner-led distribution to accelerate market penetration'}. Pricing model: ${archetype === 'BioTech' ? 'Value-based pricing tied to clinical outcomes' : 'SaaS subscription with tiered pricing'}. Scaling plan: Phase 1 - UK market penetration (Ano 1-2), Phase 2 - European expansion (Year 2-3), Phase 3 - Global markets (Year 3+). ${partnerName !== 'N/A' && partnerName.includes('NHS') ? 'NHS partnership provides pathway to public sector scale.' : ''}`
+          content: `Go-to-market strategy: ${this.metrics?.mkt > 40 ? 'Direct sales to enterprise customers supported by channel partnerships' : 'Partner-led distribution to accelerate market penetration'}. Pricing model: ${archetype === 'BioTech' ? 'Value-based pricing tied to clinical outcomes' : 'SaaS subscription with tiered pricing'}. Scaling plan: Phase 1 - National market penetration (Ano 1-2), Phase 2 - European expansion (Year 2-3), Phase 3 - Global markets (Year 3+). ${partnerName !== 'N/A' && partnerName.includes('Hospital') ? 'Public health partnership provides pathway to public sector scale.' : ''}`
         },
         {
           title: 'Q8. Impact & UK Benefit',
@@ -67406,7 +67406,7 @@ render();
         {
           title: 'Q10. Ethics, Data & Responsible Innovation',
           wordLimit: 400,
-          content: `Data Governance: All data handling complies with UK GDPR and ${archetype === 'BioTech' ? 'NHS Data Security and Protection Toolkit requirements' : 'industry best practices'}. AI Ethics: Development follows ${this.metrics?.sci > 50 ? 'published responsible AI principles with regular ethics reviews' : 'emerging industry standards for responsible AI'}. Environmental Impact: ${archetype === 'CleanTech' ? 'Core mission is environmental benefit' : 'Operations designed to minimise carbon footprint'}. Inclusivity: Solution designed with accessibility considerations; team committed to diverse hiring practices.`
+          content: `Data Governance: All data handling follows applicable data protection principles and ${archetype === 'BioTech' ? 'public health data security and protection requirements' : 'industry best practices'}. AI Ethics: Development follows ${this.metrics?.sci > 50 ? 'published responsible AI principles with regular ethics reviews' : 'emerging industry standards for responsible AI'}. Environmental Impact: ${archetype === 'CleanTech' ? 'Core mission is environmental benefit' : 'Operations designed to minimise carbon footprint'}. Inclusivity: Solution designed with accessibility considerations; team committed to diverse hiring practices.`
         }
       ],
       
@@ -67628,7 +67628,7 @@ render();
         // Funders notice (same for EU and UK-wide, less for regional)
         this.updateInvestorRelationship(programme.isRegional ? 0.5 : 1, 'grant_funded');
 
-        const grantLabel = programme.isEU ? '🇪🇺 EU grant' : programme.isRegional ? '📍 Regional grant' : '🇬🇧 Innovate UK grant';
+        const grantLabel = programme.isEU ? '🇪🇺 EU grant' : programme.isRegional ? '📍 Regional grant' : '🇧🇷 Public innovation grant';
         this.log(`✅ ${grantLabel} funded: +${getRegion().currency}${app.amount}k (Score ${assessment.totalScore}/100)`);
         this.journeyEvents.push({
           quarter: this.turn,
@@ -67821,7 +67821,7 @@ render();
                 const regionalProgs = availableProgs.filter(p => p.isRegional);
                 const euProgs = availableProgs.filter(p => p.isEU);
                 
-                let html = '<optgroup label="🇬🇧 UK-Wide Grants (Innovate UK)">';
+                let html = '<optgroup label="🇧🇷 National Grants (Public Innovation Agency)">';
                 ukWideProgs.forEach(p => {
                   html += '<option value="' + p.id + '" ' + (p.id === programme.id ? 'selected' : '') + '>' + p.name + '</option>';
                 });
@@ -68126,7 +68126,7 @@ ${(programme.allowsPartner || programme.requiresPartner) ? `
                     // Industry partners
                     html += '<optgroup label="Industry Partners">';
                     const industryPartners = [
-                      { id: 'industry_nhs', name: 'NHS Trust / Health Board' },
+                      { id: 'industry_nhs', name: 'Public Hospital / Health Authority' },
                       { id: 'industry_catapult', name: 'Catapult Centre (Digital, HVM, etc.)' },
                       { id: 'industry_large', name: 'Large corporate partner' },
                       { id: 'industry_sme', name: 'Established SME partner' }
@@ -68485,7 +68485,7 @@ ${(programme.allowsPartner || programme.requiresPartner) ? `
 
           <!-- Application Header -->
           <div class="bg-teal-50 border border-teal-200 rounded-xl p-4">
-            <div class="text-xs text-teal-600 font-semibold uppercase tracking-wide mb-1">Innovate UK Application</div>
+            <div class="text-xs text-teal-600 font-semibold uppercase tracking-wide mb-1">Public Innovation Grant Application</div>
             <div class="text-lg font-bold text-slate-800">${draft.projectTitle}</div>
             <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-3 text-xs">
               <div><span class="text-slate-500">Lead Organisation:</span><br><span class="font-semibold">${draft.leadOrganisation}</span></div>
@@ -70861,7 +70861,7 @@ function pitchSlideSVG(kind, companyName) {
     case "customer":
       return `<g font-family="sans-serif">
         <rect x="630" y="54" width="58" height="20" rx="2" fill="#1e293b"/><text x="659" y="67" text-anchor="middle" font-size="7" font-weight="700" fill="#7dd3fc">TITAN TECH</text>
-        <rect x="698" y="54" width="58" height="20" rx="2" fill="#1e293b"/><text x="727" y="67" text-anchor="middle" font-size="7" font-weight="700" fill="#86efac">NHS</text>
+        <rect x="698" y="54" width="58" height="20" rx="2" fill="#1e293b"/><text x="727" y="67" text-anchor="middle" font-size="7" font-weight="700" fill="#86efac">HEALTH</text>
         <rect x="630" y="82" width="58" height="20" rx="2" fill="#1e293b"/><text x="659" y="95" text-anchor="middle" font-size="7" font-weight="700" fill="#fda4af">APEX</text>
         <rect x="698" y="82" width="58" height="20" rx="2" fill="#1e293b"/><text x="727" y="95" text-anchor="middle" font-size="7" font-weight="700" fill="#fcd34d">+ MORE</text>
         <text x="${cx}" y="120" text-anchor="middle" font-size="9" font-weight="700" letter-spacing="1" fill="#e2e8f0">CUSTOMERS</text>
@@ -71945,8 +71945,8 @@ const game = new Game();
             <div class="text-emerald-700">Easier to win, faster decisions, good stepping stone</div>
           </div>
           <div class="bg-sky-50 rounded-lg p-3 border border-sky-200">
-            <div class="font-bold text-sky-800 mb-1">🇬🇧 UK-Wide</div>
-            <div class="text-sky-700">Innovate UK — balanced difficulty, strong investor signal</div>
+            <div class="font-bold text-sky-800 mb-1">🇧🇷 National</div>
+            <div class="text-sky-700">Public innovation agency — balanced difficulty, strong investor signal</div>
           </div>
           <div class="bg-blue-50 rounded-lg p-3 border border-blue-200">
             <div class="font-bold text-blue-800 mb-1">🇪🇺 EU</div>

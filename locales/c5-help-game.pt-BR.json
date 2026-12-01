@@ -1,0 +1,477 @@
+{
+  "version": 1,
+  "scope": "C5",
+  "source": "source/index.original.html",
+  "generated": "index.html",
+  "base": "92ca77bea7ac675071fd945b92af816c20af8493",
+  "entries": [
+    {
+      "paths": ["class Game|selectFundingStage.academicAngel"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.selectFundingStage / cartão de oferta de investidor",
+      "justification": "Remove NHS, Cambridge e alegação de validação clínica; preserva o papel de orientação do investidor.",
+      "replacements": [
+        {
+          "source": "Cambridge life sciences expertise. Clinical validation and NHS research networks.",
+          "target": "Life sciences expertise from a research university. Technical validation and public health research networks.",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "paths": ["class Game|selectFundingStage.priyaSharma"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.selectFundingStage / cartão de oferta de investidor",
+      "justification": "Troca NHS por rede pública e retira credibilidade clínica, mantendo o histórico fictício de compras.",
+      "replacements": [
+        {
+          "source": "Knows how NHS actually buys software. Clinical credibility and procurement paths.",
+          "target": "Knows how public health systems actually buy software. Technical credibility and procurement paths.",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "paths": ["class Game|selectFundingStage.patriciaHoffman"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.selectFundingStage / cartão de oferta de investidor",
+      "justification": "Troca FTSE 100 por grandes empresas de capital aberto, sem índice real.",
+      "replacements": [
+        {
+          "source": "Enterprise sales legend. Every FTSE 100 CIO knows her name.",
+          "target": "Enterprise sales legend. Every large public company CIO knows her name.",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "paths": ["class Game|getStrategicGuidance.academicAngel.[2]"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.getStrategicGuidance / orientação estratégica",
+      "justification": "Troca Innovate UK por agência pública de fomento fictícia, sem edital ou benefício real.",
+      "replacements": [
+        {
+          "source": "Consider grant funding as bridge capital. I can help with Innovate UK applications.",
+          "target": "Consider grant funding as bridge capital. I can help with public innovation agency applications.",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "paths": ["class Game|generateCustomerName.healthcareProcurement.[0]"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.generateCustomerName / nome de cliente",
+      "justification": "Substitui o nome real por rede de saúde fictícia, preservando o formato do array.",
+      "replacements": [
+        {
+          "source": "NHS Greater Manchester",
+          "target": "Metropolitan Health Network",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "paths": [
+        "class Game|generateCustomerName.healthcareProcurement.[6]",
+        "class Game|generateCustomerName.healthcareProcurement.[7]"
+      ],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.generateCustomerName / nomes de cliente",
+      "justification": "Troca NHS Digital e NICE Collaboration por rótulos funcionais fictícios, preservando os demais nomes do array.",
+      "replacements": [
+        {
+          "source": "\"NHS Digital\", \"NICE Collaboration\"",
+          "target": "\"Health Data Agency\", \"Health Technology Assessment Collaboration\"",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "paths": ["class Game|generateCustomerName.researchGrants.[0]"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.generateCustomerName / nome de cliente",
+      "justification": "Troca UKRI por conselho de fomento à pesquisa fictício.",
+      "replacements": [
+        {
+          "source": "UKRI Innovation Grant",
+          "target": "Research Funding Council Innovation Grant",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "paths": ["class Game|generateCustomerName.researchGrants.[1]"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.generateCustomerName / nome de cliente",
+      "justification": "Troca Innovate UK por agência pública de fomento fictícia.",
+      "replacements": [
+        {
+          "source": "Innovate UK Award",
+          "target": "Public Innovation Agency Award",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "paths": ["class Game|startDemoDay.[1].engageQuote"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.startDemoDay / fala de participante",
+      "justification": "Troca FTSE 100 por grandes empresas de capital aberto; mantém apenas a ocorrência do demo day.",
+      "replacements": [
+        {
+          "source": "engageQuote: \"I'm head of procurement for a FTSE 100 firm.\"",
+          "target": "engageQuote: \"I'm head of procurement for a large public company.\"",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "paths": ["class Game|pitchAction.customer.[1]"],
+      "category": "token",
+      "classification": "token_institucional_e_moeda",
+      "consumer": "Game.pitchAction / fala de cliente no pitch",
+      "justification": "Troca NHS por rede pública e £2M por R$ 2M, preservando os dígitos.",
+      "replacements": [
+        {
+          "source": "The NHS just signed a £2M contract...",
+          "target": "A public health network just signed a R$ 2M contract...",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "paths": ["class Game|pitchAction.customer.[3]"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.pitchAction / fala de cliente no pitch",
+      "justification": "Troca FTSE 100 por grandes empresas de capital aberto.",
+      "replacements": [
+        {
+          "source": "We have 3 FTSE 100 companies in our pipeline...",
+          "target": "We have 3 large public companies in our pipeline...",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "paths": ["class Game|showFinanceHelpModal.aether.drivers.[0]"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.showFinanceHelpModal / ajuda financeira",
+      "justification": "Troca NHS Trust por hospital público genérico.",
+      "replacements": [
+        {
+          "source": "NHS Trust contracts (long sales cycles but sticky)",
+          "target": "Public hospital contracts (long sales cycles but sticky)",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "paths": ["class Game|showFinanceHelpModal.quant.tip"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.showFinanceHelpModal / ajuda financeira",
+      "justification": "Troca City e FCA por mercado financeiro e escrutínio de mercado de capitais, sem autoridade real.",
+      "replacements": [
+        {
+          "source": "The City buys a proven track record. Expect long due diligence and FCA scrutiny before the big tickets.",
+          "target": "The financial market buys a proven track record. Expect long due diligence and capital-markets scrutiny before the big tickets.",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "paths": ["class Game|generateMarketAssumptions.aether.customer.[0]"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.generateMarketAssumptions / premissas de mercado",
+      "justification": "Troca NHS trusts por hospitais públicos, sem alegação de adoção real.",
+      "replacements": [
+        {
+          "source": "NHS trusts have budget and authority to adopt AI tools",
+          "target": "Public hospitals have budget and authority to adopt AI tools",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "paths": ["class Game|generateMarketAssumptions.aether.customer.[2]"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.generateMarketAssumptions / premissas de mercado",
+      "justification": "Troca MHRA certification por avaliação de autoridade sanitária genérica, sem registro real.",
+      "replacements": [
+        {
+          "source": "MHRA certification is achievable within reasonable time",
+          "target": "Health-authority assessment is achievable within reasonable time",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "paths": ["class Game|generateMarketAssumptions.aether.gtm.[2]"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.generateMarketAssumptions / premissas de mercado",
+      "justification": "Troca NHS procurement por compras da rede pública de saúde.",
+      "replacements": [
+        {
+          "source": "NHS procurement cycles are manageable",
+          "target": "Public health procurement cycles are manageable",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "paths": ["class Game|getUKGrantProgrammes.[0].name"],
+      "category": "token",
+      "classification": "programa_ficticio",
+      "consumer": "Game.getUKGrantProgrammes / seletor de programa",
+      "justification": "Substitui o nome real por agência pública de fomento fictícia; IDs, faixas, limites e taxas permanecem.",
+      "replacements": [
+        {
+          "source": "Innovate UK — Open Innovation (Single Applicant)",
+          "target": "Public Innovation Agency — Open Innovation (Single Applicant)",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "paths": ["class Game|getUKGrantProgrammes.[1].name"],
+      "category": "token",
+      "classification": "programa_ficticio",
+      "consumer": "Game.getUKGrantProgrammes / seletor de programa",
+      "justification": "Substitui o nome real por agência pública de fomento fictícia; metadados econômicos intactos.",
+      "replacements": [
+        {
+          "source": "Innovate UK — Themed Challenge R&D",
+          "target": "Public Innovation Agency — Themed Challenge R&D",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "paths": ["class Game|getUKGrantProgrammes.[2].name"],
+      "category": "token",
+      "classification": "programa_ficticio",
+      "consumer": "Game.getUKGrantProgrammes / seletor de programa",
+      "justification": "Substitui o nome real por agência pública de fomento fictícia; metadados econômicos intactos.",
+      "replacements": [
+        {
+          "source": "Innovate UK — Collaborative R&D",
+          "target": "Public Innovation Agency — Collaborative R&D",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "paths": ["class Game|getUKGrantProgrammes.[3].name"],
+      "category": "token",
+      "classification": "programa_ficticio",
+      "consumer": "Game.getUKGrantProgrammes / seletor de programa",
+      "justification": "Substitui o nome real por agência pública de fomento fictícia; metadados econômicos intactos.",
+      "replacements": [
+        {
+          "source": "Innovate UK — Contracts for Innovation",
+          "target": "Public Innovation Agency — Contracts for Innovation",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "paths": ["class Game|generateGrantDraft.industry_nhs"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.generateGrantDraft / parceiro industrial",
+      "justification": "Troca NHS Trust Partner por parceiro hospitalar público fictício.",
+      "replacements": [
+        {
+          "source": "NHS Trust Partner",
+          "target": "Public Hospital Partner",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "paths": ["class Game|generateGrantDraft.sections.[5].content"],
+      "category": "token",
+      "classification": "token_institucional_e_moeda",
+      "consumer": "Game.generateGrantDraft / seção Q6 da proposta",
+      "justification": "Troca NHS Trusts por hospitais públicos e converte a receita apresentada de £ para R$, preservando a expressão e os dígitos.",
+      "replacements": [
+        {
+          "source": "Current revenue of £${this.revenue}k demonstrates market traction.",
+          "target": "Current revenue of R$ ${this.revenue} mil demonstrates market traction.",
+          "count": 1
+        },
+        {
+          "source": "'NHS Trusts and private healthcare providers'",
+          "target": "'Public hospitals and private healthcare providers'",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "paths": ["class Game|generateGrantDraft.sections.[6].content"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.generateGrantDraft / seção Q7 da proposta",
+      "justification": "Troca UK por mercado nacional e remove NHS da condição e da frase de parceria, sem alterar a lógica condicional.",
+      "replacements": [
+        {
+          "source": "Phase 1 - UK market penetration (Ano 1-2)",
+          "target": "Phase 1 - National market penetration (Ano 1-2)",
+          "count": 1
+        },
+        {
+          "source": "partnerName.includes('NHS')",
+          "target": "partnerName.includes('Hospital')",
+          "count": 1
+        },
+        {
+          "source": "'NHS partnership provides pathway to public sector scale.'",
+          "target": "'Public health partnership provides pathway to public sector scale.'",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "paths": ["class Game|generateGrantDraft.sections.[9].content"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.generateGrantDraft / seção Q10 da proposta",
+      "justification": "Remove UK GDPR e o toolkit do NHS, usando princípios genéricos de proteção de dados e requisitos de segurança da rede pública.",
+      "replacements": [
+        {
+          "source": "complies with UK GDPR and",
+          "target": "follows applicable data protection principles and",
+          "count": 1
+        },
+        {
+          "source": "'NHS Data Security and Protection Toolkit requirements'",
+          "target": "'public health data security and protection requirements'",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "paths": ["class Game|processUKGrantFunding"],
+      "category": "token",
+      "classification": "token_institucional_e_bandeira",
+      "consumer": "Game.processUKGrantFunding / rótulo de log",
+      "justification": "Troca a bandeira britânica e o nome Innovate UK por fomento público fictício com bandeira brasileira.",
+      "replacements": [
+        {
+          "source": "'🇬🇧 Innovate UK grant'",
+          "target": "'🇧🇷 Public innovation grant'",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "paths": ["class Game|renderGrantFundingModal"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.renderGrantFundingModal / agrupamento de programas",
+      "justification": "Troca o rótulo UK-Wide e Innovate UK por agência nacional fictícia; opções, IDs e handlers intactos.",
+      "replacements": [
+        {
+          "source": "<optgroup label=\"🇬🇧 UK-Wide Grants (Innovate UK)\">",
+          "target": "<optgroup label=\"🇧🇷 National Grants (Public Innovation Agency)\">",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "paths": ["class Game|renderGrantFundingModal"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.renderGrantFundingModal / cabeçalho da proposta",
+      "justification": "Troca o cabeçalho Innovate UK Application por fomento público fictício.",
+      "replacements": [
+        {
+          "source": "Innovate UK Application",
+          "target": "Public Innovation Grant Application",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "paths": ["class Game|renderGrantFundingModal.[0].name"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.renderGrantFundingModal / parceiro industrial",
+      "justification": "Troca NHS Trust / Health Board por hospital público e autoridade sanitária fictícios.",
+      "replacements": [
+        {
+          "source": "NHS Trust / Health Board",
+          "target": "Public Hospital / Health Authority",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "paths": ["script|pitchSlideSVG"],
+      "category": "token",
+      "classification": "token_institucional_svg",
+      "consumer": "pitchSlideSVG / etiqueta de cliente no slide",
+      "justification": "Troca a etiqueta NHS do SVG por HEALTH, preservando geometria, cores, posições e demais etiquetas.",
+      "replacements": [
+        {
+          "source": ">NHS</text>",
+          "target": ">HEALTH</text>",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "paths": ["HTML|grantHelpModal"],
+      "category": "token",
+      "classification": "token_institucional_html",
+      "consumer": "HTML / modal de ajuda de fomento",
+      "justification": "Troca UK-Wide e Innovate UK por trilha nacional e agência pública fictícia; IDs, botões e handlers preservados.",
+      "replacements": [
+        {
+          "source": ">🇬🇧 UK-Wide</div>",
+          "target": ">🇧🇷 National</div>",
+          "count": 1
+        },
+        {
+          "source": "Innovate UK — balanced difficulty, strong investor signal",
+          "target": "Public innovation agency — balanced difficulty, strong investor signal",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "preNeutralized": [
+    {
+      "paths": ["class Game|getTutorialContent.14.content"],
+      "token": "Innovate UK, NHS",
+      "reason": "O conteúdo 14 é substituído pelo tópico brasileiro 'grants' de locales/tutorial.pt-BR.json; o texto gerado não contém os tokens.",
+      "anchor": "Fomento e elegibilidade"
+    },
+    {
+      "paths": ["class Game|getBeginnerTutorialContent.21.content"],
+      "token": "Innovate UK",
+      "reason": "getBeginnerTutorialContent delega a getTutorialContent; o tópico brasileiro 'grants' não contém o token.",
+      "anchor": "Fomento e elegibilidade"
+    },
+    {
+      "paths": ["HTML|helpContent-money"],
+      "token": "Innovate UK",
+      "reason": "O painel é substituído pelo entry-help-context-patch com os tópicos brasileiros de caixa, financiamento e fomento; o HTML gerado não contém o token.",
+      "anchor": "id=\"helpContent-money\""
+    }
+  ]
+}
