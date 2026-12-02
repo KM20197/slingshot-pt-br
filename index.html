@@ -32602,8 +32602,8 @@ const REVENUE_MARKETING_EVENTS = [
     id: "rev_nhs_pilot",
     revenueModel: "healthcareProcurement",
     minMilestone: 1,
-    intro: "An NHS Trust wants a 6-month evaluation. If it goes well, they're talking £100k+ contract. The pilot itself is unpaid, but they'll provide invaluable clinical data and feedback.",
-    aside: "NHS procurement is marathon, not sprint. The clinical insights you'll gain are worth more than the pilot cost - if you're building for healthcare, you need this data.",
+    intro: "A public hospital wants a 6-month evaluation. If it goes well, they're talking a R$ 100k+ contract. The pilot itself is unpaid, but they'll provide valuable usage data and feedback.",
+    aside: "Public health procurement is a marathon, not a sprint. The operational insights you'll gain are worth more than the pilot cost - if you're building for healthcare, you need this data.",
     choices: [
       { 
         text: "Commit fully - embed with their clinical team", 
@@ -32612,7 +32612,7 @@ const REVENUE_MARKETING_EVENTS = [
         ap: 4, 
         cost: 30, 
         eff: { sci: 3, mkt: 2 },
-        revenueEffect: { addToPipeline: { value: 25, closeIn: 4, name: "NHS Trust Pilot" } },
+        revenueEffect: { addToPipeline: { value: 25, closeIn: 4, name: "Public Hospital Pilot" } },
         mood: 1 
       },
       { 
@@ -32622,17 +32622,17 @@ const REVENUE_MARKETING_EVENTS = [
         ap: 3, 
         cost: 20, 
         eff: { sci: 1, mkt: 1 },
-        revenueEffect: { addToPipeline: { value: 25, closeIn: 5, name: "NHS Trust Pilot" } },
+        revenueEffect: { addToPipeline: { value: 25, closeIn: 5, name: "Public Hospital Pilot" } },
         mood: 0 
       },
       { 
         text: "Propose paid pilot at reduced rate", 
-        reaction: "Unusual in NHS. Shows commercial maturity.", 
+        reaction: "Unusual in public health. Shows commercial maturity.",
         emoji: "🙂",
         ap: 2, 
         cost: 10, 
         eff: { mkt: 1 },
-        revenueEffect: { addCustomer: { revenue: 5, supportCost: 8, contractLength: 2, name: "NHS Pilot Contract" } },
+        revenueEffect: { addCustomer: { revenue: 5, supportCost: 8, contractLength: 2, name: "Public Hospital Pilot Contract" } },
         mood: 0 
       }
     ]
@@ -32642,8 +32642,8 @@ const REVENUE_MARKETING_EVENTS = [
     id: "rev_nice_evidence",
     revenueModel: "healthcareProcurement",
     minMilestone: 1,
-    intro: "NICE is developing guidance on AI in your clinical area. They've invited you to submit evidence. Comprehensive submission takes months but could open the entire NHS market.",
-    aside: "Regulatory engagement is slow but strategic. NICE guidance shapes what the NHS buys for years. Your R&D team will learn from the rigorous evidence requirements.",
+    intro: "A health technology assessment body is developing guidance on AI in your area of care. They've invited you to submit evidence. A comprehensive submission takes months but could open the entire public health market.",
+    aside: "Regulatory engagement is slow but strategic. Health-technology guidance shapes what public health systems buy for years. Your R&D team will learn from the rigorous evidence requirements.",
     choices: [
       { 
         text: "Submit comprehensive evidence package", 
@@ -32652,7 +32652,7 @@ const REVENUE_MARKETING_EVENTS = [
         ap: 4, 
         cost: 25, 
         eff: { sci: 4, mkt: 2 },
-        revenueEffect: { addToPipeline: { value: 100, closeIn: 6, name: "NICE Pathway", probability: 0.4 } },
+        revenueEffect: { addToPipeline: { value: 100, closeIn: 6, name: "Assessment Pathway", probability: 0.4 } },
         mood: 1 
       },
       { 
@@ -32662,7 +32662,7 @@ const REVENUE_MARKETING_EVENTS = [
         ap: 3, 
         cost: 15, 
         eff: { sci: 3, mkt: 1 },
-        revenueEffect: { addToPipeline: { value: 60, closeIn: 6, name: "NICE Pathway", probability: 0.5 } },
+        revenueEffect: { addToPipeline: { value: 60, closeIn: 6, name: "Assessment Pathway", probability: 0.5 } },
         mood: 0 
       },
       { 
@@ -32682,7 +32682,7 @@ const REVENUE_MARKETING_EVENTS = [
     revenueModel: "healthcareProcurement",
     minMilestone: 1,
     minCustomers: 0,
-    intro: "The NHS trust procurement process is grinding on. Month 14 of a process you were told would take 6 months. They want another pilot extension - unpaid.",
+    intro: "The public hospital procurement process is grinding on. Month 14 of a process you were told would take 6 months. They want another pilot extension - unpaid.",
     aside: "Public sector procurement is designed to be slow and careful. Many startups die waiting for healthcare contracts to close.",
     choices: [
       { 
@@ -32692,7 +32692,7 @@ const REVENUE_MARKETING_EVENTS = [
         ap: 2, 
         cost: 15, 
         eff: { sci: 1 },
-        revenueEffect: { modifyPipeline: { name: "NHS", progressBonus: 1 } },
+        revenueEffect: { modifyPipeline: { name: "Public Hospital", progressBonus: 1 } },
         mood: 0 
       },
       { 
@@ -32702,7 +32702,7 @@ const REVENUE_MARKETING_EVENTS = [
         ap: 2, 
         cost: 5, 
         eff: { mkt: -1, sci: 1 },
-        revenueEffect: { modifyPipeline: { name: "NHS", progressBonus: 2, satisfactionPenalty: 0.2 } },
+        revenueEffect: { modifyPipeline: { name: "Public Hospital", progressBonus: 2, satisfactionPenalty: 0.2 } },
         mood: -1 
       },
       { 
@@ -33855,7 +33855,7 @@ const NEWS = {
     "Estrutura regulatória de IA toma forma •",
     "Surgem casos de uso sensatos de IA •",
     "Empresas relatam ROI real com IA •",
-    "Pilotos de IA do NHS mostram potencial •",
+    "Pilotos de IA na rede pública mostram potencial •",
     "Setor de design de chips do Reino Unido cresce •"
   ],
   default: [
@@ -33943,10 +33943,10 @@ const NEWS = {
     "Polo tech da Baía de Cardiff se expande •",
     "Newcastle prova que os céticos estavam errados •",
     "Trajeto de Brighton a Londres é 'formador de caráter' •",
-    "Banco da Inglaterra observa o impacto da IA na inflação •",
-    "Regras do crédito fiscal de P&D da HMRC mudam de novo •",
-    "Pedido de subsídio da Innovate UK tem 47 páginas •",
-    "Papelada do EIS finalmente concluída •",
+    "Banco central observa o impacto da IA na inflação •",
+    "Regras do incentivo fiscal à P&D mudam de novo •",
+    "Pedido de fomento público tem 47 páginas •",
+    "Papelada do incentivo a investidores-anjo finalmente concluída •",
     "Impacto do Brexit sobre talentos ainda é incerto •",
     "Fundador britânico se muda para os EUA, Twitter debate •",
     "Greve de trens atrapalha a semana da tecnologia •",
@@ -33969,10 +33969,10 @@ const SHOCKS = {
     },
     {
       id: "pm_speech",
-      headline: "Prime Minister Mentions Your Startup",
-      text: "In a speech on the UK's AI ecosystem, the PM cited your company as an example of British innovation. Your inbox is flooded with interview requests and investor enquiries.",
+      headline: "National AI Summit Mentions Your Startup",
+      text: "In a keynote at a national AI summit, the speaker cited your company as an example of homegrown innovation. Your inbox is flooded with interview requests and investor enquiries.",
       type: "positive",
-      icon: "🇬🇧",
+      icon: "🎤",
       effects: { val: 100, mkt: 3, hr: 2 }
     }
   ],
@@ -34057,16 +34057,16 @@ const SHOCKS = {
     },
     {
       id: "data_privacy",
-      headline: "ICO Launches AI Data Usage Investigation",
-      text: "The Information Commissioner is scrutinising how AI companies use training data. Several startups have received enforcement notices.",
+      headline: "Data Protection Authority Launches AI Data Usage Investigation",
+      text: "The data protection authority is scrutinising how AI companies use training data. Several startups have received enforcement notices.",
       type: "negative",
       icon: "🔍",
       effects: { hr: -2, cash: -30 }
     },
     {
       id: "nhs_approval",
-      headline: "NHS Announces Fast-Track AI Approval Pathway",
-      text: "New regulations create an accelerated route for AI medical devices. Healthcare AI companies can now reach market faster.",
+      headline: "Health Authority Announces Fast-Track AI Review Pathway",
+      text: "New rules create an accelerated review route for AI medical devices. Healthcare AI companies can now reach market faster.",
       type: "positive",
       icon: "🏥",
       effects: { mkt: 3, val: 50 }

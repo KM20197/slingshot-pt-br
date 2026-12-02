@@ -301,6 +301,9 @@ edits.push({reason:'C3/D-2: reescalonamento de apresentação do modeFunder pass
 const c5HelpGame=require('./c5-help-game-patch.cjs').apply(html);
 html=c5HelpGame.html;
 edits.push({reason:'C5: 36 caminhos de ajuda e class Game com tokens institucionais neutralizados e moeda de apresentação em R$, preservando IDs, seletores, handlers, fórmulas, valores e ordem',...c5HelpGame.report});
+const c4Events=require('./c4-events-patch.cjs').apply(html);
+html=c4Events.html;
+edits.push({reason:'C4: 25 caminhos de NEWS, SHOCKS e REVENUE_MARKETING_EVENTS com tokens, resíduo semântico e endosso político neutralizados, preservando IDs, efeitos, custos, AP, ordem e seleção',...c4Events.report});
 fs.mkdirSync('artifacts/build-scripts',{recursive:true});
 let i=0;
 for(const m of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script\s*>/gi)) {

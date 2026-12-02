@@ -1,0 +1,409 @@
+{
+  "version": 1,
+  "scope": "C4",
+  "source": "source/index.original.html",
+  "generated": "index.html",
+  "base": "e06292f1a6bc21a1a1c0ea9d970ffc4156665d7a",
+  "entries": [
+    {
+      "group": "NEWS",
+      "paths": ["NEWS|stable.[16]"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.renderNews / ticker de notícias",
+      "justification": "Troca NHS por rede pública no ticker, preservando o bullet, o formato e o sentido de promessa dos pilotos.",
+      "replacements": [
+        {
+          "source": "Pilotos de IA do NHS mostram potencial •",
+          "target": "Pilotos de IA na rede pública mostram potencial •",
+          "value": "Pilotos de IA na rede pública mostram potencial •",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "group": "NEWS",
+      "paths": ["NEWS|uk.[12]"],
+      "category": "semantico",
+      "classification": "residuo_semantico_neutralizado",
+      "consumer": "Game.renderNews / ticker de notícias",
+      "justification": "Remove o resíduo semântico “Banco da Inglaterra” por banco central genérico, sem autoridade monetária real.",
+      "replacements": [
+        {
+          "source": "Banco da Inglaterra observa o impacto da IA na inflação •",
+          "target": "Banco central observa o impacto da IA na inflação •",
+          "value": "Banco central observa o impacto da IA na inflação •",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "group": "NEWS",
+      "paths": ["NEWS|uk.[13]"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.renderNews / ticker de notícias",
+      "justification": "Remove HMRC e o nome do incentivo fiscal real; mantém P&D e o sentido de mudança de regra.",
+      "replacements": [
+        {
+          "source": "Regras do crédito fiscal de P&D da HMRC mudam de novo •",
+          "target": "Regras do incentivo fiscal à P&D mudam de novo •",
+          "value": "Regras do incentivo fiscal à P&D mudam de novo •",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "group": "NEWS",
+      "paths": ["NEWS|uk.[14]"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.renderNews / ticker de notícias",
+      "justification": "Troca Innovate UK por fomento público genérico; preserva o número 47 e o tom de papelada.",
+      "replacements": [
+        {
+          "source": "Pedido de subsídio da Innovate UK tem 47 páginas •",
+          "target": "Pedido de fomento público tem 47 páginas •",
+          "value": "Pedido de fomento público tem 47 páginas •",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "group": "NEWS",
+      "paths": ["NEWS|uk.[15]"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.renderNews / ticker de notícias",
+      "justification": "Troca EIS por incentivo a investidores-anjo fictício; preserva o bullet e o tom de papelada.",
+      "replacements": [
+        {
+          "source": "Papelada do EIS finalmente concluída •",
+          "target": "Papelada do incentivo a investidores-anjo finalmente concluída •",
+          "value": "Papelada do incentivo a investidores-anjo finalmente concluída •",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "group": "SHOCKS",
+      "paths": ["SHOCKS|economic.[1].headline"],
+      "category": "politico",
+      "classification": "endosso_politico_neutralizado",
+      "consumer": "Game.triggerRandomShock / choque econômico positivo (ALL_SHOCKS)",
+      "justification": "Troca o cargo político por um summit nacional de IA, removendo endosso político e preservando o efeito positivo.",
+      "replacements": [
+        {
+          "source": "Prime Minister Mentions Your Startup",
+          "target": "National AI Summit Mentions Your Startup",
+          "value": "National AI Summit Mentions Your Startup",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "group": "SHOCKS",
+      "paths": ["SHOCKS|economic.[1].text"],
+      "category": "politico",
+      "classification": "endosso_politico_neutralizado",
+      "consumer": "Game.triggerRandomShock / choque econômico positivo (ALL_SHOCKS)",
+      "justification": "Remove UK, PM e British; mantém a exposição pública e os pedidos de entrevista.",
+      "replacements": [
+        {
+          "source": "In a speech on the UK's AI ecosystem, the PM cited your company as an example of British innovation. Your inbox is flooded with interview requests and investor enquiries.",
+          "target": "In a keynote at a national AI summit, the speaker cited your company as an example of homegrown innovation. Your inbox is flooded with interview requests and investor enquiries.",
+          "value": "In a keynote at a national AI summit, the speaker cited your company as an example of homegrown innovation. Your inbox is flooded with interview requests and investor enquiries.",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "group": "SHOCKS",
+      "paths": ["SHOCKS|economic.[1].icon"],
+      "category": "politico",
+      "classification": "endosso_politico_neutralizado",
+      "consumer": "Game.triggerRandomShock / choque econômico positivo (ALL_SHOCKS)",
+      "justification": "Troca a bandeira nacional por ícone de palestra, coerente com o texto e sem símbolo político.",
+      "replacements": [
+        {
+          "source": "type: \"positive\",\n      icon: \"🇬🇧\",\n      effects: { val: 100, mkt: 3, hr: 2 }",
+          "target": "type: \"positive\",\n      icon: \"🎤\",\n      effects: { val: 100, mkt: 3, hr: 2 }",
+          "value": "🎤",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "group": "SHOCKS",
+      "paths": ["SHOCKS|regulatory.[1].headline"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.triggerRandomShock / choque regulatório (ALL_SHOCKS)",
+      "justification": "Troca ICO por autoridade de proteção de dados genérica, sem órgão fiscalizador real.",
+      "replacements": [
+        {
+          "source": "ICO Launches AI Data Usage Investigation",
+          "target": "Data Protection Authority Launches AI Data Usage Investigation",
+          "value": "Data Protection Authority Launches AI Data Usage Investigation",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "group": "SHOCKS",
+      "paths": ["SHOCKS|regulatory.[1].text"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.triggerRandomShock / choque regulatório (ALL_SHOCKS)",
+      "justification": "Troca Information Commissioner por autoridade genérica; mantém a fiscalização fictícia sem conselho jurídico.",
+      "replacements": [
+        {
+          "source": "The Information Commissioner is scrutinising how AI companies use training data. Several startups have received enforcement notices.",
+          "target": "The data protection authority is scrutinising how AI companies use training data. Several startups have received enforcement notices.",
+          "value": "The data protection authority is scrutinising how AI companies use training data. Several startups have received enforcement notices.",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "group": "SHOCKS",
+      "paths": ["SHOCKS|regulatory.[2].headline"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.triggerRandomShock / choque regulatório (ALL_SHOCKS)",
+      "justification": "Troca NHS por autoridade sanitária genérica e “approval” por “review”, sem aprovação real.",
+      "replacements": [
+        {
+          "source": "NHS Announces Fast-Track AI Approval Pathway",
+          "target": "Health Authority Announces Fast-Track AI Review Pathway",
+          "value": "Health Authority Announces Fast-Track AI Review Pathway",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "group": "SHOCKS",
+      "paths": ["SHOCKS|regulatory.[2].text"],
+      "category": "coerencia",
+      "classification": "coerencia_de_choque",
+      "consumer": "Game.triggerRandomShock / choque regulatório (ALL_SHOCKS)",
+      "justification": "Ajusta “regulations/approval” para “rules/review”, coerente com a manchete neutralizada e sem benefício regulatório real.",
+      "replacements": [
+        {
+          "source": "New regulations create an accelerated route for AI medical devices. Healthcare AI companies can now reach market faster.",
+          "target": "New rules create an accelerated review route for AI medical devices. Healthcare AI companies can now reach market faster.",
+          "value": "New rules create an accelerated review route for AI medical devices. Healthcare AI companies can now reach market faster.",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "group": "REVENUE_MARKETING_EVENTS",
+      "paths": ["REVENUE_MARKETING_EVENTS|[7].intro"],
+      "category": "token",
+      "classification": "token_institucional_e_moeda",
+      "consumer": "Game.selectRevenueEvent / rev_nhs_pilot (healthcareProcurement)",
+      "justification": "Troca NHS Trust por hospital público e £100k por R$ 100k; retira “clinical data” e preserva os 6 meses e o contrato.",
+      "replacements": [
+        {
+          "source": "An NHS Trust wants a 6-month evaluation. If it goes well, they're talking £100k+ contract. The pilot itself is unpaid, but they'll provide invaluable clinical data and feedback.",
+          "target": "A public hospital wants a 6-month evaluation. If it goes well, they're talking a R$ 100k+ contract. The pilot itself is unpaid, but they'll provide valuable usage data and feedback.",
+          "value": "A public hospital wants a 6-month evaluation. If it goes well, they're talking a R$ 100k+ contract. The pilot itself is unpaid, but they'll provide valuable usage data and feedback.",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "group": "REVENUE_MARKETING_EVENTS",
+      "paths": ["REVENUE_MARKETING_EVENTS|[7].aside"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.selectRevenueEvent / rev_nhs_pilot (healthcareProcurement)",
+      "justification": "Troca NHS por compras públicas e “clinical insights” por insights operacionais; preserva a comparação maratona/sprint.",
+      "replacements": [
+        {
+          "source": "NHS procurement is marathon, not sprint. The clinical insights you'll gain are worth more than the pilot cost - if you're building for healthcare, you need this data.",
+          "target": "Public health procurement is a marathon, not a sprint. The operational insights you'll gain are worth more than the pilot cost - if you're building for healthcare, you need this data.",
+          "value": "Public health procurement is a marathon, not a sprint. The operational insights you'll gain are worth more than the pilot cost - if you're building for healthcare, you need this data.",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "group": "REVENUE_MARKETING_EVENTS",
+      "paths": ["REVENUE_MARKETING_EVENTS|[7].choices.[0].revenueEffect.addToPipeline.name"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.selectRevenueEvent / rev_nhs_pilot (healthcareProcurement)",
+      "justification": "Troca o nome do pipeline por hospital público; preserva value 25, closeIn 4 e a posição da escolha.",
+      "replacements": [
+        {
+          "source": "addToPipeline: { value: 25, closeIn: 4, name: \"NHS Trust Pilot\" }",
+          "target": "addToPipeline: { value: 25, closeIn: 4, name: \"Public Hospital Pilot\" }",
+          "value": "Public Hospital Pilot",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "group": "REVENUE_MARKETING_EVENTS",
+      "paths": ["REVENUE_MARKETING_EVENTS|[7].choices.[1].revenueEffect.addToPipeline.name"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.selectRevenueEvent / rev_nhs_pilot (healthcareProcurement)",
+      "justification": "Troca o nome do pipeline por hospital público; preserva value 25, closeIn 5 e a posição da escolha.",
+      "replacements": [
+        {
+          "source": "addToPipeline: { value: 25, closeIn: 5, name: \"NHS Trust Pilot\" }",
+          "target": "addToPipeline: { value: 25, closeIn: 5, name: \"Public Hospital Pilot\" }",
+          "value": "Public Hospital Pilot",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "group": "REVENUE_MARKETING_EVENTS",
+      "paths": ["REVENUE_MARKETING_EVENTS|[7].choices.[2].reaction"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.selectRevenueEvent / rev_nhs_pilot (healthcareProcurement)",
+      "justification": "Troca NHS por saúde pública; preserva a reação comercial e a posição da escolha.",
+      "replacements": [
+        {
+          "source": "reaction: \"Unusual in NHS. Shows commercial maturity.\", ",
+          "target": "reaction: \"Unusual in public health. Shows commercial maturity.\",",
+          "value": "Unusual in public health. Shows commercial maturity.",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "group": "REVENUE_MARKETING_EVENTS",
+      "paths": ["REVENUE_MARKETING_EVENTS|[7].choices.[2].revenueEffect.addCustomer.name"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.selectRevenueEvent / rev_nhs_pilot (healthcareProcurement)",
+      "justification": "Troca o nome do contrato por hospital público; preserva revenue 5, supportCost 8, contractLength 2 e a posição.",
+      "replacements": [
+        {
+          "source": "addCustomer: { revenue: 5, supportCost: 8, contractLength: 2, name: \"NHS Pilot Contract\" }",
+          "target": "addCustomer: { revenue: 5, supportCost: 8, contractLength: 2, name: \"Public Hospital Pilot Contract\" }",
+          "value": "Public Hospital Pilot Contract",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "group": "REVENUE_MARKETING_EVENTS",
+      "paths": ["REVENUE_MARKETING_EVENTS|[8].intro"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.selectRevenueEvent / rev_nice_evidence (healthcareProcurement)",
+      "justification": "Troca NICE por órgão de avaliação genérico e NHS por mercado público; preserva os meses de submissão.",
+      "replacements": [
+        {
+          "source": "NICE is developing guidance on AI in your clinical area. They've invited you to submit evidence. Comprehensive submission takes months but could open the entire NHS market.",
+          "target": "A health technology assessment body is developing guidance on AI in your area of care. They've invited you to submit evidence. A comprehensive submission takes months but could open the entire public health market.",
+          "value": "A health technology assessment body is developing guidance on AI in your area of care. They've invited you to submit evidence. A comprehensive submission takes months but could open the entire public health market.",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "group": "REVENUE_MARKETING_EVENTS",
+      "paths": ["REVENUE_MARKETING_EVENTS|[8].aside"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.selectRevenueEvent / rev_nice_evidence (healthcareProcurement)",
+      "justification": "Troca NICE/NHS por avaliação e sistema público genéricos; preserva a orientação estratégica.",
+      "replacements": [
+        {
+          "source": "Regulatory engagement is slow but strategic. NICE guidance shapes what the NHS buys for years. Your R&D team will learn from the rigorous evidence requirements.",
+          "target": "Regulatory engagement is slow but strategic. Health-technology guidance shapes what public health systems buy for years. Your R&D team will learn from the rigorous evidence requirements.",
+          "value": "Regulatory engagement is slow but strategic. Health-technology guidance shapes what public health systems buy for years. Your R&D team will learn from the rigorous evidence requirements.",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "group": "REVENUE_MARKETING_EVENTS",
+      "paths": ["REVENUE_MARKETING_EVENTS|[8].choices.[0].revenueEffect.addToPipeline.name"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.selectRevenueEvent / rev_nice_evidence (healthcareProcurement)",
+      "justification": "Troca NICE Pathway por Assessment Pathway; preserva value 100, closeIn 6, probability 0.4 e a posição.",
+      "replacements": [
+        {
+          "source": "addToPipeline: { value: 100, closeIn: 6, name: \"NICE Pathway\", probability: 0.4 }",
+          "target": "addToPipeline: { value: 100, closeIn: 6, name: \"Assessment Pathway\", probability: 0.4 }",
+          "value": "Assessment Pathway",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "group": "REVENUE_MARKETING_EVENTS",
+      "paths": ["REVENUE_MARKETING_EVENTS|[8].choices.[1].revenueEffect.addToPipeline.name"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.selectRevenueEvent / rev_nice_evidence (healthcareProcurement)",
+      "justification": "Troca NICE Pathway por Assessment Pathway; preserva value 60, closeIn 6, probability 0.5 e a posição.",
+      "replacements": [
+        {
+          "source": "addToPipeline: { value: 60, closeIn: 6, name: \"NICE Pathway\", probability: 0.5 }",
+          "target": "addToPipeline: { value: 60, closeIn: 6, name: \"Assessment Pathway\", probability: 0.5 }",
+          "value": "Assessment Pathway",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "group": "REVENUE_MARKETING_EVENTS",
+      "paths": ["REVENUE_MARKETING_EVENTS|[9].intro"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.selectRevenueEvent / rev_procurement_delay (healthcareProcurement)",
+      "justification": "Troca NHS trust por hospital público; preserva o mês 14, os 6 meses e a extensão não remunerada.",
+      "replacements": [
+        {
+          "source": "The NHS trust procurement process is grinding on. Month 14 of a process you were told would take 6 months. They want another pilot extension - unpaid.",
+          "target": "The public hospital procurement process is grinding on. Month 14 of a process you were told would take 6 months. They want another pilot extension - unpaid.",
+          "value": "The public hospital procurement process is grinding on. Month 14 of a process you were told would take 6 months. They want another pilot extension - unpaid.",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "group": "REVENUE_MARKETING_EVENTS",
+      "paths": ["REVENUE_MARKETING_EVENTS|[9].choices.[0].revenueEffect.modifyPipeline.name"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.selectRevenueEvent / rev_procurement_delay (healthcareProcurement)",
+      "justification": "Troca NHS por hospital público no modificador; preserva progressBonus 1 e a posição.",
+      "replacements": [
+        {
+          "source": "modifyPipeline: { name: \"NHS\", progressBonus: 1 }",
+          "target": "modifyPipeline: { name: \"Public Hospital\", progressBonus: 1 }",
+          "value": "Public Hospital",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "group": "REVENUE_MARKETING_EVENTS",
+      "paths": ["REVENUE_MARKETING_EVENTS|[9].choices.[1].revenueEffect.modifyPipeline.name"],
+      "category": "token",
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.selectRevenueEvent / rev_procurement_delay (healthcareProcurement)",
+      "justification": "Troca NHS por hospital público no modificador; preserva progressBonus 2, satisfactionPenalty 0.2 e a posição.",
+      "replacements": [
+        {
+          "source": "modifyPipeline: { name: \"NHS\", progressBonus: 2, satisfactionPenalty: 0.2 }",
+          "target": "modifyPipeline: { name: \"Public Hospital\", progressBonus: 2, satisfactionPenalty: 0.2 }",
+          "value": "Public Hospital",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

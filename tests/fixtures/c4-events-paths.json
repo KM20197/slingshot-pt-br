@@ -1,0 +1,340 @@
+{
+  "generatedFrom": "CAMINHOS_C.json (NEWS, SHOCKS e REVENUE_MARKETING_EVENTS) e textos/ícone de SHOCKS",
+  "scope": "C4",
+  "total": 25,
+  "uniquePaths": 25,
+  "groups": {
+    "NEWS": 5,
+    "SHOCKS": 7,
+    "REVENUE_MARKETING_EVENTS": 13
+  },
+  "rows": [
+    {
+      "root": "NEWS",
+      "path": "stable.[16]",
+      "tokens": [
+        "NHS"
+      ],
+      "line": 38397,
+      "status": "replacement",
+      "catalogueEntry": 0,
+      "replacementIndex": 0,
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.renderNews / ticker de notícias"
+    },
+    {
+      "root": "NEWS",
+      "path": "uk.[12]",
+      "tokens": [
+        "Banco da Inglaterra"
+      ],
+      "line": 38485,
+      "status": "replacement",
+      "catalogueEntry": 1,
+      "replacementIndex": 0,
+      "classification": "residuo_semantico_neutralizado",
+      "consumer": "Game.renderNews / ticker de notícias"
+    },
+    {
+      "root": "NEWS",
+      "path": "uk.[13]",
+      "tokens": [
+        "HMRC"
+      ],
+      "line": 38486,
+      "status": "replacement",
+      "catalogueEntry": 2,
+      "replacementIndex": 0,
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.renderNews / ticker de notícias"
+    },
+    {
+      "root": "NEWS",
+      "path": "uk.[14]",
+      "tokens": [
+        "Innovate UK"
+      ],
+      "line": 38487,
+      "status": "replacement",
+      "catalogueEntry": 3,
+      "replacementIndex": 0,
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.renderNews / ticker de notícias"
+    },
+    {
+      "root": "NEWS",
+      "path": "uk.[15]",
+      "tokens": [
+        "EIS"
+      ],
+      "line": 38488,
+      "status": "replacement",
+      "catalogueEntry": 4,
+      "replacementIndex": 0,
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.renderNews / ticker de notícias"
+    },
+    {
+      "root": "SHOCKS",
+      "path": "economic.[1].headline",
+      "tokens": [
+        "Prime Minister"
+      ],
+      "line": 38511,
+      "status": "replacement",
+      "catalogueEntry": 5,
+      "replacementIndex": 0,
+      "classification": "endosso_politico_neutralizado",
+      "consumer": "Game.triggerRandomShock / choque econômico positivo (ALL_SHOCKS)"
+    },
+    {
+      "root": "SHOCKS",
+      "path": "economic.[1].text",
+      "tokens": [
+        "UK",
+        "PM",
+        "British"
+      ],
+      "line": 38512,
+      "status": "replacement",
+      "catalogueEntry": 6,
+      "replacementIndex": 0,
+      "classification": "endosso_politico_neutralizado",
+      "consumer": "Game.triggerRandomShock / choque econômico positivo (ALL_SHOCKS)"
+    },
+    {
+      "root": "SHOCKS",
+      "path": "economic.[1].icon",
+      "tokens": [
+        "🇬🇧"
+      ],
+      "line": 38514,
+      "status": "replacement",
+      "catalogueEntry": 7,
+      "replacementIndex": 0,
+      "classification": "endosso_politico_neutralizado",
+      "consumer": "Game.triggerRandomShock / choque econômico positivo (ALL_SHOCKS)"
+    },
+    {
+      "root": "SHOCKS",
+      "path": "regulatory.[1].headline",
+      "tokens": [
+        "ICO"
+      ],
+      "line": 38599,
+      "status": "replacement",
+      "catalogueEntry": 8,
+      "replacementIndex": 0,
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.triggerRandomShock / choque regulatório (ALL_SHOCKS)"
+    },
+    {
+      "root": "SHOCKS",
+      "path": "regulatory.[1].text",
+      "tokens": [
+        "Information Commissioner"
+      ],
+      "line": 38600,
+      "status": "replacement",
+      "catalogueEntry": 9,
+      "replacementIndex": 0,
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.triggerRandomShock / choque regulatório (ALL_SHOCKS)"
+    },
+    {
+      "root": "SHOCKS",
+      "path": "regulatory.[2].headline",
+      "tokens": [
+        "NHS"
+      ],
+      "line": 38607,
+      "status": "replacement",
+      "catalogueEntry": 10,
+      "replacementIndex": 0,
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.triggerRandomShock / choque regulatório (ALL_SHOCKS)"
+    },
+    {
+      "root": "SHOCKS",
+      "path": "regulatory.[2].text",
+      "tokens": [],
+      "line": 38608,
+      "status": "replacement",
+      "catalogueEntry": 11,
+      "replacementIndex": 0,
+      "classification": "coerencia_de_choque",
+      "consumer": "Game.triggerRandomShock / choque regulatório (ALL_SHOCKS)"
+    },
+    {
+      "root": "REVENUE_MARKETING_EVENTS",
+      "path": "[7].intro",
+      "tokens": [
+        "NHS"
+      ],
+      "line": 37144,
+      "status": "replacement",
+      "catalogueEntry": 12,
+      "replacementIndex": 0,
+      "classification": "token_institucional_e_moeda",
+      "consumer": "Game.selectRevenueEvent / rev_nhs_pilot (healthcareProcurement)"
+    },
+    {
+      "root": "REVENUE_MARKETING_EVENTS",
+      "path": "[7].aside",
+      "tokens": [
+        "NHS"
+      ],
+      "line": 37145,
+      "status": "replacement",
+      "catalogueEntry": 13,
+      "replacementIndex": 0,
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.selectRevenueEvent / rev_nhs_pilot (healthcareProcurement)"
+    },
+    {
+      "root": "REVENUE_MARKETING_EVENTS",
+      "path": "[7].choices.[0].revenueEffect.addToPipeline.name",
+      "tokens": [
+        "NHS"
+      ],
+      "line": 37154,
+      "status": "replacement",
+      "catalogueEntry": 14,
+      "replacementIndex": 0,
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.selectRevenueEvent / rev_nhs_pilot (healthcareProcurement)"
+    },
+    {
+      "root": "REVENUE_MARKETING_EVENTS",
+      "path": "[7].choices.[1].revenueEffect.addToPipeline.name",
+      "tokens": [
+        "NHS"
+      ],
+      "line": 37164,
+      "status": "replacement",
+      "catalogueEntry": 15,
+      "replacementIndex": 0,
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.selectRevenueEvent / rev_nhs_pilot (healthcareProcurement)"
+    },
+    {
+      "root": "REVENUE_MARKETING_EVENTS",
+      "path": "[7].choices.[2].reaction",
+      "tokens": [
+        "NHS"
+      ],
+      "line": 37169,
+      "status": "replacement",
+      "catalogueEntry": 16,
+      "replacementIndex": 0,
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.selectRevenueEvent / rev_nhs_pilot (healthcareProcurement)"
+    },
+    {
+      "root": "REVENUE_MARKETING_EVENTS",
+      "path": "[7].choices.[2].revenueEffect.addCustomer.name",
+      "tokens": [
+        "NHS"
+      ],
+      "line": 37174,
+      "status": "replacement",
+      "catalogueEntry": 17,
+      "replacementIndex": 0,
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.selectRevenueEvent / rev_nhs_pilot (healthcareProcurement)"
+    },
+    {
+      "root": "REVENUE_MARKETING_EVENTS",
+      "path": "[8].intro",
+      "tokens": [
+        "NICE",
+        "NHS"
+      ],
+      "line": 37184,
+      "status": "replacement",
+      "catalogueEntry": 18,
+      "replacementIndex": 0,
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.selectRevenueEvent / rev_nice_evidence (healthcareProcurement)"
+    },
+    {
+      "root": "REVENUE_MARKETING_EVENTS",
+      "path": "[8].aside",
+      "tokens": [
+        "NICE",
+        "NHS"
+      ],
+      "line": 37185,
+      "status": "replacement",
+      "catalogueEntry": 19,
+      "replacementIndex": 0,
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.selectRevenueEvent / rev_nice_evidence (healthcareProcurement)"
+    },
+    {
+      "root": "REVENUE_MARKETING_EVENTS",
+      "path": "[8].choices.[0].revenueEffect.addToPipeline.name",
+      "tokens": [
+        "NICE"
+      ],
+      "line": 37194,
+      "status": "replacement",
+      "catalogueEntry": 20,
+      "replacementIndex": 0,
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.selectRevenueEvent / rev_nice_evidence (healthcareProcurement)"
+    },
+    {
+      "root": "REVENUE_MARKETING_EVENTS",
+      "path": "[8].choices.[1].revenueEffect.addToPipeline.name",
+      "tokens": [
+        "NICE"
+      ],
+      "line": 37204,
+      "status": "replacement",
+      "catalogueEntry": 21,
+      "replacementIndex": 0,
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.selectRevenueEvent / rev_nice_evidence (healthcareProcurement)"
+    },
+    {
+      "root": "REVENUE_MARKETING_EVENTS",
+      "path": "[9].intro",
+      "tokens": [
+        "NHS"
+      ],
+      "line": 37224,
+      "status": "replacement",
+      "catalogueEntry": 22,
+      "replacementIndex": 0,
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.selectRevenueEvent / rev_procurement_delay (healthcareProcurement)"
+    },
+    {
+      "root": "REVENUE_MARKETING_EVENTS",
+      "path": "[9].choices.[0].revenueEffect.modifyPipeline.name",
+      "tokens": [
+        "NHS"
+      ],
+      "line": 37234,
+      "status": "replacement",
+      "catalogueEntry": 23,
+      "replacementIndex": 0,
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.selectRevenueEvent / rev_procurement_delay (healthcareProcurement)"
+    },
+    {
+      "root": "REVENUE_MARKETING_EVENTS",
+      "path": "[9].choices.[1].revenueEffect.modifyPipeline.name",
+      "tokens": [
+        "NHS"
+      ],
+      "line": 37244,
+      "status": "replacement",
+      "catalogueEntry": 24,
+      "replacementIndex": 0,
+      "classification": "token_institucional_neutralizado",
+      "consumer": "Game.selectRevenueEvent / rev_procurement_delay (healthcareProcurement)"
+    }
+  ]
+}
